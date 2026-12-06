@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 01 Kelas X: Eksponen &amp; Logaritma (Kurikulum Nasional · Cambridge) | Khusni Academy</title>
+<meta name="description" content="Materi lengkap Matematika SMA Kelas X Bab 1 Eksponen dan Logaritma (Kurikulum Nasional Fase E) dengan pendekatan Cambridge (IGCSE 0580, Add Math 0606, AS 9709): pembuktian, bentuk akar, pertumbuhan-peluruhan, 3 lab interaktif, dan 24 soal bertingkat hingga OSN.">
+<meta name="author" content="Khusni Academy">
+<meta name="theme-color" content="#faf8f3">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23162d4c'/%3E%3Ctext x='50' y='69' font-size='56' font-family='Georgia, serif' font-weight='700' fill='%23faf8f3' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>try{if(localStorage.getItem("kam-tema")==="gelap")document.documentElement.setAttribute("data-tema","gelap");var _p=new URLSearchParams(location.search).get("lang"),_b=_p==="en"||_p==="id"?_p:localStorage.getItem("kam-bahasa");if(_b==="en"){document.documentElement.lang="en";document.documentElement.setAttribute("data-bahasa","en");document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending");},450);}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=20261206">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body data-page="bab1">
+
+<a class="skip-link" href="#konten" data-i18n="ui.skip">Langsung ke konten</a>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Beranda</a>
+      <div class="nav-drop">
+        <button class="nav-drop-btn active" type="button" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.materi">Kurikulum</span>
+          <svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <span class="nav-drop-label" data-i18n="nav.avail">Kelas X (Fase E) &mdash; Tersedia</span>
+          <div class="nav-drop-group">
+            <a class="active" href="bab1-eksponen-logaritma.html" data-i18n="nav.ch01">
+              <strong>Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+              <em>Hukum pangkat, bentuk akar, pertumbuhan-peluruhan &amp; logaritma + 3 Lab</em>
+            </a>
+          </div>
+          <div class="nav-drop-sep"></div>
+          <span class="nav-drop-label" data-i18n="nav.soonLabel">Tahap Berikutnya (Kelas X)</span>
+          <span class="nav-drop-soon" data-i18n="nav.ch02Soon">Bab 02 &middot; Barisan &amp; Deret <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch03Soon">Bab 03 &middot; Vektor &amp; Operasinya <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch04Soon">Bab 04 &middot; Trigonometri Dasar <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch05Soon">Bab 05 &middot; Fungsi Kuadrat &amp; SPLTV <i>Segera</i></span>
+        </div>
+      </div>
+      <a href="osn.html" data-i18n="nav.osn">OSN Matematika</a>
+      <a href="tokoh.html" data-i18n="nav.tokoh">Kisah &amp; Sejarah</a>
+      <a href="index.html#rujukan" data-i18n="nav.ref">Rujukan</a>
+    </div>
+    <div class="nav-cta">
+      <a class="nav-cta-olim" href="osn.html" data-i18n="nav.ctaOsn">&#9733; Fokus OSN MTK</a>
+      <div class="nav-tools">
+        <button class="tool-btn lang-btn" type="button" aria-label="Switch to English" title="Indonesia / English">
+          <span data-bahasa="id" class="aktif">ID</span><span class="lang-sep" aria-hidden="true">/</span><span data-bahasa="en">EN</span>
+        </button>
+        <button class="tool-btn glos-btn" type="button" aria-label="Buka Kamus Istilah Matematika ID–EN" data-i18n-aria="nav.glosAria" title="Kamus Matematika ID ↔ EN">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M9 7h6M9 11h4"/></svg>
+          <span class="glos-btn-lbl" data-i18n="nav.glos">Kamus</span>
+        </button>
+        <button class="tool-btn tema-btn" type="button" aria-pressed="false" aria-label="Aktifkan tema gelap">
+          <svg class="ikon-gelap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="ikon-terang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Buka menu" data-i18n-aria="nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== PAGE HERO ==================== -->
+<header class="page-hero" id="konten">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html" data-i18n="bc.home">Beranda</a><span>/</span>
+      <a href="index.html#materi" data-i18n="bc.kelasX">Kelas X (Fase E)</a><span>/</span>
+      <span data-i18n="b1.bc">Bab 01 &middot; Eksponen &amp; Logaritma</span>
+    </div>
+    <span class="eyebrow" data-i18n="b1.eye">Kelas X &middot; Bab 01 &middot; Kurikulum Nasional &amp; Cambridge</span>
+    <h1 data-i18n="b1.h1">Eksponen &amp; Logaritma: Bahasa Pertumbuhan dan Dualitas Invers</h1>
+    <p class="hero-sub" data-i18n="b1.sub">Menguasai pangkat bulat hingga rasional, ketelitian bentuk akar (<em>surds</em>), pemodelan pertumbuhan &amp; peluruhan, sifat logaritma dari prinsip pertama, linearisasi grafik Cambridge, hingga lompatan awal ke OSN Matematika.</p>
+    <div class="syllabus-strip">
+      <span class="syl-pill" data-i18n="b1.syl1">Kurikulum Merdeka · Fase E Bab 1</span>
+      <span class="syl-pill cambridge" data-i18n="b1.syl2">Cambridge IGCSE 0580 &amp; Add Math 0606</span>
+      <span class="syl-pill cambridge" data-i18n="b1.syl3">Cambridge AS Level 9709 (Pure 1/2)</span>
+      <span class="syl-pill osn" data-i18n="b1.syl4">Jembatan OSN Matematika</span>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== LESSON LAYOUT ==================== -->
+<section class="section">
+  <div class="container lesson-layout">
+    <aside class="lesson-nav" aria-label="Daftar isi Bab 1">
+      <div class="lesson-nav-title" data-i18n="b1.tocTitle">Isi Bab 01 &middot; Kelas X</div>
+      <a href="#pendahuluan" data-i18n="b1.toc1">1. Pendahuluan &amp; Notasi</a>
+      <a href="#eksponen" data-i18n="b1.toc2">2. Hukum Eksponen</a>
+      <a href="#bentuk-akar" data-i18n="b1.toc3">3. Bentuk Akar &amp; Lab 1</a>
+      <a href="#fungsi-eksponen" data-i18n="b1.toc4">4. Pertumbuhan &amp; Lab 2</a>
+      <a href="#logaritma" data-i18n="b1.toc5">5. Logaritma &amp; Linearisasi</a>
+      <a href="#dualitas" data-i18n="b1.toc6">6. Dualitas Grafik &amp; Lab 3</a>
+      <a href="#jembatan-osn" data-i18n="b1.toc7">7. Jembatan OSN MTK</a>
+      <a href="#bedah-soal" data-i18n="b1.toc8">8. Bedah Soal Cambridge</a>
+      <a href="#latihan" data-i18n="b1.toc9">9. Latihan 4 Tingkat (24)</a>
+      <a href="#teka-teki" data-i18n="b1.toc10">10. Temukan Kesalahan!</a>
+    </aside>
+
+    <div class="lesson">
+
+      <!-- ==================== 1. PENDAHULUAN & JEMBATAN NOTASI ==================== -->
+      <div class="lesson-section" id="pendahuluan">
+        <div class="epigraph">
+          <blockquote data-i18n="b1.epi.q">&ldquo;Tidak ada yang lebih melelahkan dalam praktik matematika selain perkalian dan pembagian bilangan besar; maka saya memikirkan cara menyingkirkan beban itu melalui logaritma.&rdquo;</blockquote>
+          <cite data-i18n="b1.epi.c">John Napier &middot; Mirifici Logarithmorum Canonis Descriptio (1614)</cite>
+        </div>
+
+        <h2 data-i18n="b1.s1.h">1. Pendahuluan &amp; Jembatan Notasi Nasional &harr; Cambridge</h2>
+        <p class="drop-cap" data-i18n="b1.s1.p1">Eksponen dan logaritma bukan dua bab yang terpisah &mdash; keduanya adalah <strong>dua sisi dari satu koin yang sama</strong>. Eksponen menjawab pertanyaan <em>&ldquo;jika bilangan $a$ dikalikan berulang sebanyak $c$ kali, berapa hasilnya?&rdquo;</em> ($a^c = b$), sedangkan logaritma membalik pertanyaannya: <em>&ldquo;pangkat berapa yang membuat $a$ menghasilkan $b$?&rdquo;</em> ($\log_a b = c$). Hampir seluruh fenomena berlipat ganda di alam &mdash; pembelahan sel, bunga majemuk, peluruhan radioaktif, skala gempa, hingga kompleksitas algoritma komputer &mdash; berbicara dalam bahasa dua fungsi ini.</p>
+
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b1.s1.objL">Capaian Pembelajaran (Nasional) &amp; Cambridge Objectives</span>
+          <ul>
+            <li data-i18n="b1.s1.o1"><strong>Menggeneralisasi sifat eksponen</strong> (pangkat bulat, nol, negatif, pecahan) beserta pembuktian konsistensinya.</li>
+            <li data-i18n="b1.s1.o2"><strong>Menyederhanakan &amp; merasionalkan bentuk akar (<em>surds</em>)</strong> dan mempertahankan jawaban dalam <em>exact form</em> (nilai eksak, bukan desimal dibulatkan).</li>
+            <li data-i18n="b1.s1.o3"><strong>Memodelkan masalah nyata</strong> dengan fungsi eksponen (pertumbuhan &amp; peluruhan) serta memecahkan persamaannya menggunakan logaritma.</li>
+            <li data-i18n="b1.s1.o4"><strong>Pendekatan Cambridge (0606 / 9709):</strong> Membaca dualitas grafik $a^x$ &amp; $\log_a x$, serta mengubah kurva eksponensial menjadi garis lurus (<em>linearisation</em>).</li>
+          </ul>
+        </div>
+
+        <h3 data-i18n="b1.s1.notH">Jembatan Notasi: Buku Indonesia vs Standar Cambridge</h3>
+        <p data-i18n="b1.s1.notP">Salah satu hambatan paling umum siswa Indonesia saat membaca soal Cambridge, buku luar negeri, atau naskah OSN internasional adalah perbedaan simbol. Kuasai padanan berikut sejak baris pertama:</p>
+
+        <div class="table-wrap">
+          <table class="math-table">
+            <thead>
+              <tr>
+                <th data-i18n="b1.t1.c1">Konsep</th>
+                <th data-i18n="b1.t1.c2">Kurikulum Nasional (ID)</th>
+                <th data-i18n="b1.t1.c3">Cambridge &amp; Internasional</th>
+                <th data-i18n="b1.t1.c4">Catatan Penting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="b1.t1.r1a">Logaritma basis $a$</td>
+                <td>$^a\log b$</td>
+                <td>$\log_a b$</td>
+                <td data-i18n="b1.t1.r1d">Maknanya 100% identik; di bab ini kita pakai $\log_a b$ agar siap global dan sesekali tunjukkan $^a\log b$.</td>
+              </tr>
+              <tr>
+                <td data-i18n="b1.t1.r2a">Logaritma basis $10$</td>
+                <td>$\log b$</td>
+                <td>$\lg b$ atau $\log_{10} b$</td>
+                <td data-i18n="b1.t1.r2d">Di Cambridge Add Math 0606, $\lg x$ selalu berarti $\log_{10} x$.</td>
+              </tr>
+              <tr>
+                <td data-i18n="b1.t1.r3a">Logaritma alami (basis $e$)</td>
+                <td>$\ln b$ ($^e\log b$)</td>
+                <td>$\ln b$ ($\log_e b$)</td>
+                <td data-i18n="b1.t1.r3d">$e \approx 2{,}71828\dots$ (bilangan Euler), pusat kalkulus &amp; pertumbuhan kontinu.</td>
+              </tr>
+              <tr>
+                <td data-i18n="b1.t1.r4a">Bentuk akar irasional</td>
+                <td data-i18n="b1.t1.r4b">Bentuk akar ($\sqrt{2}$, $3\sqrt{5}$)</td>
+                <td data-i18n="b1.t1.r4c"><em>Surd / Exact form</em></td>
+                <td data-i18n="b1.t1.r4d">Perintah <em>&ldquo;Find the exact value&rdquo;</em> berarti dilarang mengubah $\sqrt{3}$ menjadi $1{,}73$!</td>
+              </tr>
+              <tr>
+                <td data-i18n="b1.t1.r5a">Kata perintah soal</td>
+                <td data-i18n="b1.t1.r5b">Buktikan / Tentukan</td>
+                <td data-i18n="b1.t1.r5c"><em>Show that</em> / <em>Hence</em></td>
+                <td data-i18n="b1.t1.r5d"><em>&ldquo;Hence&rdquo;</em> berarti wajib menggunakan hasil dari bagian sebelumnya, bukan mengulang dari nol.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ==================== 2. HUKUM EKSPONEN ==================== -->
+      <div class="lesson-section" id="eksponen">
+        <h2 data-i18n="b1.s2.h">2. Eksponen &amp; Pembuktian Hukum Pangkat dari Prinsip Pertama</h2>
+        <p data-i18n="b1.s2.p1">Untuk bilangan real $a$ dan bilangan bulat positif $n$, eksponen didefinisikan sebagai perkalian berulang sebanyak $n$ faktor: $a^n = \underbrace{a \times a \times \dots \times a}_{n \text{ faktor}}$. Dari satu definisi sederhana ini, langsung terlihat mengapa $a^m \cdot a^n = a^{m+n}$: kita hanya menggabungkan $m$ faktor $a$ dengan $n$ faktor $a$ menjadi $m+n$ faktor.</p>
+
+        <h3 data-i18n="b1.s2.extH">Perluasan Logis ke Pangkat Nol, Negatif, dan Pecahan</h3>
+        <p data-i18n="b1.s2.extP">Ciri khas pendekatan Cambridge adalah <strong>Prinsip Keajegan Hukum Aljabar</strong> (<em>Principle of Permanence of Equivalent Forms</em>): saat kita memperluas pangkat ke luar bilangan bulat positif, kita mendefinisikannya sedemikian rupa sehingga hukum $a^m \cdot a^n = a^{m+n}$ dan $(a^m)^n = a^{mn}$ tetap berlaku tanpa pengecualian:</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s2.proofL">Penurunan 3 Definisi Kunci (untuk $a \neq 0$)</span>
+          <p data-i18n="b1.s2.pr1"><strong>1. Pangkat Nol ($a^0 = 1$):</strong> Agar $a^m \cdot a^0 = a^{m+0} = a^m$, maka $a^0 = \dfrac{a^m}{a^m} = 1$.</p>
+          <p data-i18n="b1.s2.pr2"><strong>2. Pangkat Negatif ($a^{-n} = \frac{1}{a^n}$):</strong> Agar $a^n \cdot a^{-n} = a^{n-n} = a^0 = 1$, maka $a^{-n}$ harus merupakan invers perkalian dari $a^n$, yaitu $\dfrac{1}{a^n}$.</p>
+          <p data-i18n="b1.s2.pr3"><strong>3. Pangkat Pecahan ($a^{1/n} = \sqrt[n]{a}$):</strong> Agar $\left(a^{1/n}\right)^n = a^{(1/n)\cdot n} = a^1 = a$, maka $a^{1/n}$ adalah bilangan yang bila dipangkatkan $n$ menghasilkan $a$, yakni $\sqrt[n]{a}$ (untuk $a > 0$ agar terdefinisi tunggal di $\mathbb{R}$).</p>
+        </div>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s2.lawL">Ringkasan 7 Hukum Eksponen (Laws of Indices)</span>
+          $$a^m \cdot a^n = a^{m+n} \qquad \frac{a^m}{a^n} = a^{m-n} \quad (a \neq 0) \qquad (a^m)^n = a^{mn}$$
+          $$(ab)^m = a^m b^m \qquad \left(\frac{a}{b}\right)^m = \frac{a^m}{b^m} \quad (b \neq 0)$$
+          $$a^0 = 1 \quad (a \neq 0) \qquad a^{-n} = \frac{1}{a^n} \qquad a^{\frac{m}{n}} = \sqrt[n]{a^m} = \left(\sqrt[n]{a}\right)^m \quad (a &gt; 0)$$
+        </div>
+
+        <div class="box example">
+          <span class="box-label" data-i18n="b1.s2.exL">Contoh Bertingkat &middot; Penyederhanaan &amp; Persamaan Eksponen</span>
+          <p data-i18n="b1.s2.ex1"><strong>(a)</strong> Hitung nilai eksak dari $81^{-3/4} \times 27^{2/3}$:<br>
+          Ubah ke basis prima terkecil ($3$): $(3^4)^{-3/4} \times (3^3)^{2/3} = 3^{-3} \times 3^2 = 3^{-1} = \dfrac{1}{3}$.</p>
+          <p data-i18n="b1.s2.ex2"><strong>(b) Gaya Cambridge:</strong> Selesaikan $4^x = 8\sqrt{2}$:<br>
+          Samakan basis ke $2$: $(2^2)^x = 2^3 \cdot 2^{1/2} \implies 2^{2x} = 2^{7/2} \implies 2x = \dfrac{7}{2} \implies x = \dfrac{7}{4}$.</p>
+        </div>
+
+        <div class="box warn">
+          <span class="box-label" data-i18n="b1.s2.wL">Awas, Jebakan Klasik Eksponen!</span>
+          <ul>
+            <li data-i18n="b1.s2.w1"><strong>$(a + b)^n \neq a^n + b^n$:</strong> Pangkat hanya terdistribusi terhadap <em>perkalian dan pembagian</em>, bukan penjumlahan! $(2 + 3)^2 = 25 \neq 4 + 9 = 13$.</li>
+            <li data-i18n="b1.s2.w2"><strong>$-3^2$ vs $(-3)^2$:</strong> Pangkat bekerja lebih dahulu dari tanda minus di depan: $-3^2 = -(3^2) = -9$, sedangkan $(-3)^2 = 9$.</li>
+            <li data-i18n="b1.s2.w3"><strong>$(a^m)^n$ vs $a^{m^n}$:</strong> $(2^3)^2 = 2^6 = 64$, tetapi $2^{3^2} = 2^9 = 512$ (menara pangkat dievaluasi dari atas ke bawah!).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ==================== 3. BENTUK AKAR & LAB 1 ==================== -->
+      <div class="lesson-section" id="bentuk-akar">
+        <h2 data-i18n="b1.s3.h">3. Bentuk Akar (<em>Surds</em>), Irasionalitas &amp; Rasionalisasi</h2>
+        <p data-i18n="b1.s3.p1">Tidak semua akar menghasilkan bilangan rasional. $\sqrt{9} = 3$ adalah bilangan rasional, sedangkan $\sqrt{2}, \sqrt{3}, \sqrt{5}$ adalah <strong>bilangan irasional</strong> yang desimalnya tak pernah berhenti dan tak pernah berulang &mdash; dalam kurikulum Cambridge disebut <strong><em>surd</em></strong>. Dalam matematika serius, kita mempertahankan bentuk eksak seperti $2\sqrt{3}$ daripada menaksirnya menjadi $3{,}46$.</p>
+
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b1.s3.irrL">Pembuktian Klasik Cambridge &middot; Mengapa $\sqrt{2}$ Irasional? (Kontradiksi)</span>
+          <p data-i18n="b1.s3.irr1">Andaikan $\sqrt{2}$ rasional, maka dapat ditulis sebagai pecahan paling sederhana $\sqrt{2} = \dfrac{p}{q}$ dengan $p, q \in \mathbb{Z}^+$ dan $\gcd(p, q) = 1$ (tidak punya faktor persekutuan selain $1$).</p>
+          <p data-i18n="b1.s3.irr2">Kuadratkan kedua ruas: $2 = \dfrac{p^2}{q^2} \implies p^2 = 2q^2$. Karena $p^2$ genap, maka $p$ pasti genap; tulis $p = 2k$. Substitusikan: $(2k)^2 = 2q^2 \implies 4k^2 = 2q^2 \implies q^2 = 2k^2$, sehingga $q$ juga genap!</p>
+          <p data-i18n="b1.s3.irr3">Artinya $p$ dan $q$ sama-sama habis dibagi $2$ &mdash; <strong>kontradiksi</strong> dengan asumsi $\gcd(p, q) = 1$. Terbukti $\sqrt{2} \notin \mathbb{Q}$. $\blacksquare$</p>
+        </div>
+
+        <h3 data-i18n="b1.s3.ratH">Merasionalkan Penyebut &amp; Akar Ganda</h3>
+        <p data-i18n="b1.s3.ratP">Untuk menghilangkan akar di penyebut, kita mengalikan pembilang dan penyebut dengan <strong>sekawan</strong> (<em>conjugate</em>) memanfaatkan identitas selisih kuadrat $(p + \sqrt{q})(p - \sqrt{q}) = p^2 - q$:</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s3.fL">Rumus Rasionalisasi &amp; Akar Ganda</span>
+          $$\frac{c}{\sqrt{a}} = \frac{c\sqrt{a}}{a} \qquad\qquad \frac{c}{p \pm \sqrt{q}} = \frac{c(p \mp \sqrt{q})}{p^2 - q}$$
+          $$\sqrt{(a + b) \pm 2\sqrt{ab}} = \sqrt{a} \pm \sqrt{b} \qquad (a \ge b &gt; 0)$$
+        </div>
+
+        <div class="box example">
+          <span class="box-label" data-i18n="b1.s3.exL">Contoh Akar Ganda (Pengayaan Cambridge &amp; OSN)</span>
+          <p data-i18n="b1.s3.ex1">Sederhanakan $\sqrt{7 + 4\sqrt{3}}$: ubah $4\sqrt{3}$ agar muncul koefisien $2$ di depan akar, yakni $4\sqrt{3} = 2\sqrt{12}$. Cari dua bilangan yang jumlahnya $7$ dan hasil kalinya $12$ ($4$ dan $3$). Maka:<br>
+          $\sqrt{7 + 2\sqrt{12}} = \sqrt{4} + \sqrt{3} = 2 + \sqrt{3}$.</p>
+        </div>
+
+        <!-- LAB 1: EKSPLORATOR BENTUK AKAR & RASIONALISASI -->
+        <div class="widget-card reveal" id="widget-surd">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b1.lab1.tag">Laboratorium Interaktif 01</span>
+            <h3 data-i18n="b1.lab1.h">Eksplorator Bentuk Akar &amp; Rasionalisasi Sekawan</h3>
+            <p data-i18n="b1.lab1.p">Pilih bilangan bulat $N$ untuk memecah faktor primanya dan melihat kuadrat sempurna keluar dari tanda akar secara visual, atau beralih ke mode <strong>Rasionalisasi Sekawan</strong> untuk menyaksikan identitas $(p+\sqrt{q})(p-\sqrt{q}) = p^2 - q$ bekerja langkah demi langkah.</p>
+          </div>
+          <div class="widget-body" id="mount-surd">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 4. FUNGSI EKSPONEN & LAB 2 ==================== -->
+      <div class="lesson-section" id="fungsi-eksponen">
+        <h2 data-i18n="b1.s4.h">4. Fungsi Eksponen, Pertumbuhan &amp; Peluruhan Eksponensial</h2>
+        <p data-i18n="b1.s4.p1">Fungsi eksponen dasar didefinisikan sebagai $f(x) = k \cdot a^x$ dengan $k \neq 0$, basis $a &gt; 0$, dan $a \neq 1$. Mengapa basis tidak boleh negatif atau $1$? Jika $a = 1$, fungsinya menjadi garis datar konstan $f(x) = k$; jika $a &lt; 0$, nilai seperti $(-2)^{1/2}$ keluar dari himpunan bilangan real $\mathbb{R}$.</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s4.fL">Karakteristik Grafik $f(x) = a^x$ ($a &gt; 0, a \neq 1$)</span>
+          <ul>
+            <li data-i18n="b1.s4.c1"><strong>Domain:</strong> $x \in \mathbb{R}$ &nbsp;|&nbsp; <strong>Range:</strong> $y &gt; 0$ (kurva selalu di atas sumbu-$x$).</li>
+            <li data-i18n="b1.s4.c2"><strong>Titik potong sumbu-$y$:</strong> selalu melalui $(0, 1)$ karena $a^0 = 1$.</li>
+            <li data-i18n="b1.s4.c3"><strong>Asimtot datar:</strong> sumbu-$x$ (garis $y = 0$); kurva mendekatinya tanpa pernah menyentuh.</li>
+            <li data-i18n="b1.s4.c4"><strong>Kemonotonan:</strong> jika $a &gt; 1$ fungsi <em>monoton naik</em> (pertumbuhan); jika $0 &lt; a &lt; 1$ fungsi <em>monoton turun</em> (peluruhan).</li>
+          </ul>
+        </div>
+
+        <h3 data-i18n="b1.s4.modH">Pemodelan Kontekstual (Kurikulum Merdeka &amp; Cambridge)</h3>
+        <div class="grid-2" style="margin:1.1rem 0 1.4rem;">
+          <div class="card" style="padding:1.3rem;">
+            <span class="story-kicker" data-i18n="b1.s4.gK">Pertumbuhan ($a &gt; 1$)</span>
+            <h4 style="margin-bottom:0.55rem;" data-i18n="b1.s4.gH">Bakteri &amp; Bunga Majemuk</h4>
+            <p style="font-family:var(--font-read);font-size:0.95rem;" data-i18n="b1.s4.gP">Jika kuantitas awal $N_0$ bertambah $r$ per periode, maka $N(t) = N_0(1 + r)^t$. Untuk bunga majemuk $n$ kali setahun: $A = P\left(1 + \frac{r}{n}\right)^{nt}$, dan saat $n \to \infty$ lahirlah bilangan Euler $A = Pe^{rt}$!</p>
+          </div>
+          <div class="card" style="padding:1.3rem;">
+            <span class="story-kicker" data-i18n="b1.s4.dK">Peluruhan ($0 &lt; a &lt; 1$)</span>
+            <h4 style="margin-bottom:0.55rem;" data-i18n="b1.s4.dH">Waktu Paruh &amp; Penyusutan</h4>
+            <p style="font-family:var(--font-read);font-size:0.95rem;" data-i18n="b1.s4.dP">Jika massa awal $M_0$ menyusut menjadi separuhnya setiap waktu paruh $T_{1/2}$, maka $M(t) = M_0\left(\frac{1}{2}\right)^{t/T_{1/2}}$. Model yang sama memprediksi penurunan harga kendaraan atau kadar obat dalam darah.</p>
+          </div>
+        </div>
+
+        <!-- LAB 2: LABORATORIUM PERTUMBUHAN & PELURUHAN EKSPONENSIAL -->
+        <div class="widget-card reveal" id="widget-expmodel">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b1.lab2.tag">Laboratorium Interaktif 02</span>
+            <h3 data-i18n="b1.lab2.h">Laboratorium Pertumbuhan &amp; Peluruhan Eksponensial</h3>
+            <p data-i18n="b1.lab2.p">Pilih skenario nyata (Bakteri, Bunga Majemuk, Peluruhan Karbon-14, Depresiasi Aset, atau $e^x$), lalu ubah nilai awal $N_0$, faktor pertumbuhan $a$, serta geser waktu $t$ untuk mengamati kurva, waktu ganda ($T_2$), atau waktu paruh ($T_{1/2}$) secara langsung.</p>
+          </div>
+          <div class="widget-body" id="mount-expmodel">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 5. LOGARITMA & LINEARISASI ==================== -->
+      <div class="lesson-section" id="logaritma">
+        <h2 data-i18n="b1.s5.h">5. Logaritma: Invers Eksponen, Pembuktian Sifat &amp; Linearisasi Cambridge</h2>
+        <p data-i18n="b1.s5.p1">Bayangkan kamu tahu populasi bakteri berlipat ganda tiap jam ($2^t$), dan sekarang jumlahnya sudah $10$ kali lipat. Jam ke berapa tepatnya hal itu terjadi? Persamaan $2^t = 10$ tidak dapat diselesaikan dengan aljabar biasa &mdash; kita butuh operasi invers dari eksponen, yaitu <strong>logaritma</strong>:</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s5.defL">Definisi Formal Logaritma</span>
+          $$a^c = b \iff \log_a b = c \quad (\text{notasi ID: } {}^a\log b = c)$$
+          <p style="text-align:center;margin-top:0.5rem;" data-i18n="b1.s5.cond">Dengan syarat ketat: <strong>basis</strong> $a &gt; 0,\; a \neq 1$ dan <strong>numerus</strong> $b &gt; 0$.</p>
+        </div>
+
+        <h3 data-i18n="b1.s5.prH">Pembuktian Sifat-Sifat Logaritma dari Hukum Eksponen</h3>
+        <p data-i18n="b1.s5.prP">Jangan pernah menghafal sifat logaritma secara buta! Setiap hukum logaritma hanyalah cerminan langsung dari hukum eksponen. Mari buktikan tiga sifat terpenting:</p>
+
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b1.s5.prL">Bukti Langsung (Cambridge First-Principles Proof)</span>
+          <p data-i18n="b1.s5.p1a">Misalkan $u = \log_a x$ dan $v = \log_a y$. Menurut definisi, $a^u = x$ dan $a^v = y$.</p>
+          <p data-i18n="b1.s5.p1b"><strong>1. Sifat Perkalian:</strong> $x \cdot y = a^u \cdot a^v = a^{u+v}$. Ubah kembali ke bentuk logaritma: $\log_a(xy) = u + v = \log_a x + \log_a y$.</p>
+          <p data-i18n="b1.s5.p1c"><strong>2. Sifat Pangkat:</strong> $x^n = (a^u)^n = a^{nu} \implies \log_a(x^n) = nu = n\log_a x$.</p>
+          <p data-i18n="b1.s5.p1d"><strong>3. Perubahan Basis:</strong> Dari $a^u = x$, ambil $\log_c$ di kedua ruas: $\log_c(a^u) = \log_c x \implies u\log_c a = \log_c x \implies \log_a x = \dfrac{\log_c x}{\log_c a}$. $\blacksquare$</p>
+        </div>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b1.s5.allL">Katalog Lengkap Sifat Logaritma ($a, c &gt; 0; a, c \neq 1; x, y &gt; 0$)</span>
+          $$\log_a 1 = 0 \qquad \log_a a = 1 \qquad a^{\log_a x} = x$$
+          $$\log_a(xy) = \log_a x + \log_a y \qquad \log_a\!\left(\frac{x}{y}\right) = \log_a x - \log_a y \qquad \log_a(x^n) = n\log_a x$$
+          $$\log_{a^k}(x^n) = \frac{n}{k}\log_a x \qquad \log_a b = \frac{\log_c b}{\log_c a} = \frac{1}{\log_b a} \qquad \log_a b \cdot \log_b c = \log_a c$$
+        </div>
+
+        <div class="box warn">
+          <span class="box-label" data-i18n="b1.s5.wL">Kesalahan Paling Sering di Ujian!</span>
+          <ul>
+            <li data-i18n="b1.s5.w1">$\log_a(x + y) \neq \log_a x + \log_a y$ &mdash; logaritma mengubah <em>perkalian</em> menjadi penjumlahan, bukan penjumlahan menjadi penjumlahan.</li>
+            <li data-i18n="b1.s5.w2">$\dfrac{\log_a x}{\log_a y} \neq \log_a(x - y)$ &mdash; pembagian dua logaritma berbasis sama adalah sifat perubahan basis: $\dfrac{\log_a x}{\log_a y} = \log_y x$!</li>
+            <li data-i18n="b1.s5.w3"><strong>Selalu cek syarat numerus ($b &gt; 0$):</strong> Akar persamaan kuadrat yang lahir saat menyelesaikan persamaan logaritma sering kali menghasilkan akar semu (<em>extraneous root</em>) yang membuat numerus negatif.</li>
+          </ul>
+        </div>
+
+        <h3 data-i18n="b1.s5.linH">Ciri Khas Cambridge (Add Math 0606 &amp; AS 9709): Linearisasi Data Eksponensial</h3>
+        <p data-i18n="b1.s5.linP">Di laboratorium sains maupun ujian Cambridge, data eksperimen sering membentuk kurva melengkung $y = Ab^x$ atau hukum pangkat $y = Ax^n$. Dengan mata telanjang, sulit memastikan apakah titik-titik data benar-benar mengikuti model eksponensial. Solusi elegan Cambridge: <strong>ambil logaritma kedua ruas untuk mengubah kurva menjadi garis lurus $Y = mX + c$!</strong></p>
+
+        <div class="table-wrap">
+          <table class="math-table">
+            <thead>
+              <tr>
+                <th data-i18n="b1.t2.c1">Model Melengkung</th>
+                <th data-i18n="b1.t2.c2">Transformasi Logaritma</th>
+                <th data-i18n="b1.t2.c3">Sumbu Plot ($Y$ vs $X$)</th>
+                <th data-i18n="b1.t2.c4">Gradien ($m$) &amp; Titik Potong ($c$)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>$y = A \cdot b^x$</td>
+                <td>$\ln y = (\ln b)\,x + \ln A$</td>
+                <td data-i18n="b1.t2.r1c">$\ln y$ terhadap $x$ (semi-log)</td>
+                <td>$m = \ln b \Rightarrow b = e^m$;&nbsp; $c = \ln A \Rightarrow A = e^c$</td>
+              </tr>
+              <tr>
+                <td>$y = A \cdot x^n$</td>
+                <td>$\lg y = n\,\lg x + \lg A$</td>
+                <td data-i18n="b1.t2.r2c">$\lg y$ terhadap $\lg x$ (log-log)</td>
+                <td>$m = n$;&nbsp; $c = \lg A \Rightarrow A = 10^c$</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ==================== 6. DUALITAS GRAFIK & LAB 3 ==================== -->
+      <div class="lesson-section" id="dualitas">
+        <h2 data-i18n="b1.s6.h">6. Dualitas Grafik $y = a^x$ dan $y = \log_a x$</h2>
+        <p data-i18n="b1.s6.p1">Karena $g(x) = \log_a x$ adalah fungsi invers dari $f(x) = a^x$, maka seluruh sifat geometrisnya saling bertukar tempat secara sempurna melalui pencerminan terhadap garis identitas <strong>$y = x$</strong>: domain menjadi range, titik $(0, 1)$ menjadi $(1, 0)$, dan asimtot datar $y = 0$ berubah menjadi asimtot tegak $x = 0$.</p>
+
+        <!-- LAB 3: DUALITAS EKSPONEN & LOGARITMA -->
+        <div class="widget-card reveal" id="widget-duality">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b1.lab3.tag">Laboratorium Interaktif 03 &middot; Signature Lab</span>
+            <h3 data-i18n="b1.lab3.h">Laboratorium Dualitas $y = a^x$ &amp; $y = \log_a x$</h3>
+            <p data-i18n="b1.lab3.p">Geser <strong>basis $a$</strong> dan titik uji $x_0$ untuk melihat titik $(x_0, a^{x_0})$ bercermin tegak lurus melintasi garis $y = x$ menjadi $(a^{x_0}, x_0)$. Coba preset <strong>$a = 0{,}5$</strong> dan lihat bagaimana kedua kurva justru saling berpotongan tepat di garis $y = x$!</p>
+          </div>
+          <div class="widget-body" id="mount-duality">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 7. JEMBATAN OSN MATEMATIKA ==================== -->
+      <div class="lesson-section" id="jembatan-osn">
+        <h2 data-i18n="b1.s7.h">7. Jembatan ke OSN Matematika dari Bab 1</h2>
+        <p data-i18n="b1.s7.p1">Di tingkat OSN-K hingga OSN-P, materi Eksponen &amp; Logaritma kelas X jarang muncul sebagai hitungan rutin &mdash; melainkan dikawinkan dengan ketaksamaan, teori bilangan, dan trik teleskopik. Kuasai empat pola klasik berikut:</p>
+
+        <div class="box olim-box">
+          <span class="box-label" data-i18n="b1.s7.bL">&#9733; 4 Senjata Olimpiade Berbasis Bab 1</span>
+          <ul>
+            <li data-i18n="b1.s7.l1"><strong>Trik Teleskopik Rantai Logaritma:</strong> Memanfaatkan $\log_a b \cdot \log_b c = \log_a c$ dan $\frac{1}{\log_a N} = \log_N a$ untuk meruntuhkan perkalian atau penjumlahan panjang dalam satu baris.</li>
+            <li data-i18n="b1.s7.l2"><strong>Siklus Digit Satuan &amp; Aritmetika Modulo:</strong> Pangkat $a^n \pmod{10}$ selalu berulang dengan periode paling besar $4$ (contoh: $7^1, 7^2, 7^3, 7^4 \equiv 7, 9, 3, 1$). Ini jembatan langsung ke Teorema Fermat &amp; Euler!</li>
+            <li data-i18n="b1.s7.l3"><strong>Rumus Legendre ($v_p(n!)$):</strong> Pangkat tertinggi bilangan prima $p$ yang membagi $n!$ adalah $\sum_{k \ge 1} \left\lfloor \dfrac{n}{p^k} \right\rfloor$ &mdash; kunci menghitung banyaknya angka nol di akhir $n!$.</li>
+            <li data-i18n="b1.s7.l4"><strong>Ketaksamaan AM-GM pada Eksponen:</strong> Karena $a^x &gt; 0$, maka $a^x + a^{-x} \ge 2\sqrt{a^x \cdot a^{-x}} = 2$ selalu berlaku untuk setiap $x \in \mathbb{R}$, dengan kesamaan hanya di $x = 0$.</li>
+          </ul>
+          <p style="margin-top:0.8rem;"><a href="osn.html" data-i18n="b1.s7.more" style="color:var(--medal);font-weight:700;text-decoration:underline;text-underline-offset:3px;">Lanjutkan latihan pembuktian penuh di Pusat OSN Matematika &rarr;</a></p>
+        </div>
+      </div>
+
+      <!-- ==================== 8. BEDAH SOAL TERSTRUKTUR ==================== -->
+      <div class="lesson-section" id="bedah-soal">
+        <h2 data-i18n="b1.s8.h">8. Bedah Soal Terstruktur (Nasional, Cambridge &amp; OSN)</h2>
+        <p data-i18n="b1.s8.p">Sebelum membuka solusi, cobalah corat-coret di kertasmu sendiri minimal 3 menit. Klik tombol di bawah tiap soal untuk menampilkan langkah pembuktian lengkapnya.</p>
+
+        <!-- Kasus 1 -->
+        <div class="walkthrough-card">
+          <div class="wt-head">
+            <span class="wt-badge" data-i18n="b1.wt1.b">Kasus 1 &middot; Kurikulum Nasional Kontekstual</span>
+          </div>
+          <p class="wt-problem" data-i18n="b1.wt1.q">Rani menabung $\text{Rp}10.000.000$ di rekening dengan bunga majemuk $10\%$ per tahun. Berapa tahun waktu yang dibutuhkan agar saldo tabungannya tepat menjadi dua kali lipat ($\text{Rp}20.000.000$)? (Diketahui $\log 2 \approx 0{,}3010$ dan $\log 1{,}1 \approx 0{,}0414$).</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.wt1.sol">
+            <ol>
+              <li>Gunakan model bunga majemuk $A(t) = P(1 + r)^t$ dengan $P = 10^7$, $r = 0{,}1$, dan target $A(t) = 2 \times 10^7$.</li>
+              <li>Sederhanakan: $10^7(1{,}1)^t = 2 \times 10^7 \implies (1{,}1)^t = 2$.</li>
+              <li>Ambil logaritma basis $10$ di kedua ruas: $t\log(1{,}1) = \log 2 \implies t = \dfrac{\log 2}{\log 1{,}1} \approx \dfrac{0{,}3010}{0{,}0414} \approx \mathbf{7{,}27\text{ tahun}}$.</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 2 -->
+        <div class="walkthrough-card">
+          <div class="wt-head">
+            <span class="wt-badge claret" data-i18n="b1.wt2.b">Kasus 2 &middot; Gaya Cambridge Add Math 0606</span>
+          </div>
+          <p class="wt-problem" data-i18n="b1.wt2.q">Selesaikan persamaan eksponen $2^{2x+1} - 9 \cdot 2^x + 4 = 0$ secara eksak tanpa kalkulator.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.wt2.sol">
+            <ol>
+              <li>Pecah $2^{2x+1} = 2^1 \cdot 2^{2x} = 2(2^x)^2$, sehingga persamaan menjadi $2(2^x)^2 - 9(2^x) + 4 = 0$.</li>
+              <li>Misalkan $u = 2^x$ (perhatikan syarat $u &gt; 0$): $2u^2 - 9u + 4 = 0 \implies (2u - 1)(u - 4) = 0$.</li>
+              <li>Diperoleh $u = \dfrac{1}{2}$ atau $u = 4$ (keduanya positif, valid!).</li>
+              <li>Kembalikan ke $x$: $2^x = 2^{-1} \Rightarrow \mathbf{x = -1}$ atau $2^x = 2^2 \Rightarrow \mathbf{x = 2}$.</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 3 -->
+        <div class="walkthrough-card">
+          <div class="wt-head">
+            <span class="wt-badge claret" data-i18n="b1.wt3.b">Kasus 3 &middot; Gaya Cambridge AS Level 9709 (Linearisasi)</span>
+          </div>
+          <p class="wt-problem" data-i18n="b1.wt3.q">Variabel $x$ dan $y$ dihubungkan oleh persamaan $y = Ab^x$. Ketika grafik $\ln y$ terhadap $x$ digambar, terbentuk garis lurus melalui titik $(0;\; 1{,}2)$ dan $(4;\; 3{,}6)$. Tentukan nilai eksak $A$ dan $b$ dalam bentuk $e^k$.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.wt3.sol">
+            <ol>
+              <li>Ambil $\ln$ di kedua ruas: $\ln y = \ln(Ab^x) = \ln A + (\ln b)\,x$. Ini berbentuk garis lurus $Y = mX + c$ dengan $Y = \ln y$, $X = x$, $m = \ln b$, dan $c = \ln A$.</li>
+              <li>Titik $(0;\; 1{,}2)$ langsung memberi titik potong sumbu-$Y$: $\ln A = 1{,}2 \implies \mathbf{A = e^{1{,}2}}$ ($\approx 3{,}32$).</li>
+              <li>Hitung gradien: $\ln b = \dfrac{3{,}6 - 1{,}2}{4 - 0} = \dfrac{2{,}4}{4} = 0{,}6 \implies \mathbf{b = e^{0{,}6}}$ ($\approx 1{,}82$).</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 4 -->
+        <div class="walkthrough-card">
+          <div class="wt-head">
+            <span class="wt-badge gold" data-i18n="b1.wt4.b">Kasus 4 &middot; Gaya OSN-K Matematika</span>
+          </div>
+          <p class="wt-problem" data-i18n="b1.wt4.q">Diketahui $3^x + 3^{-x} = 4$. Tanpa mencari nilai $x$, tentukan nilai eksak dari $9^x + 9^{-x}$ dan $27^x + 27^{-x}$.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.wt4.sol">
+            <ol>
+              <li>Misalkan $t = 3^x$, maka $t + t^{-1} = 4$. Perhatikan bahwa $9^x = t^2$ dan $27^x = t^3$.</li>
+              <li>Kuadratkan: $(t + t^{-1})^2 = t^2 + 2 + t^{-2} = 16 \implies 9^x + 9^{-x} = 16 - 2 = \mathbf{14}$.</li>
+              <li>Gunakan identitas kubik $(t + t^{-1})^3 = t^3 + t^{-3} + 3(t + t^{-1})$: $4^3 = (27^x + 27^{-x}) + 3(4) \implies 27^x + 27^{-x} = 64 - 12 = \mathbf{52}$.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 9. ARENA LATIHAN 4 TINGKAT (24 SOAL) ==================== -->
+      <div class="lesson-section" id="latihan">
+        <h2 data-i18n="b1.s9.h">9. Arena Latihan Bertingkat (24 Soal &middot; Tersimpan Otomatis)</h2>
+        <p data-i18n="b1.s9.p">Uji pemahamanmu naik bertahap dari <strong>Dasar (Kurikulum Nasional)</strong>, <strong>Menengah (Cambridge Core)</strong>, <strong>Mahir (Cambridge Extended 0606/9709)</strong>, hingga <strong>Olimpiade (OSN-K/P)</strong>. Skor dan progresmu otomatis tersimpan di peramban ini.</p>
+
+        <div class="quiz-arena" data-quiz-group="bab1">
+          <div class="tier-tabs" role="tablist">
+            <button class="tier-tab active" type="button" data-tier="dasar" data-i18n="quiz.tier1"><span class="dot"></span>Dasar (6)</button>
+            <button class="tier-tab" type="button" data-tier="menengah" data-i18n="quiz.tier2"><span class="dot"></span>Cambridge Core (6)</button>
+            <button class="tier-tab" type="button" data-tier="mahir" data-i18n="quiz.tier3"><span class="dot"></span>Cambridge Extended (6)</button>
+            <button class="tier-tab" type="button" data-tier="osn" data-i18n="quiz.tier4"><span class="dot"></span>OSN Matematika (6)</button>
+          </div>
+
+          <!-- TIER 1: DASAR -->
+          <div class="tier-panel active" data-tier-panel="dasar">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-d1">
+              <div class="quiz-head"><span class="quiz-number">01</span><p class="quiz-question" data-i18n="q.d1.q">Untuk $a, b \neq 0$, bentuk paling sederhana dari $\dfrac{(2a^3 b^{-2})^2}{4a^4 b^{-5}}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$a^2 b^{-1}$</button>
+                <button class="quiz-option" data-option="B">$a^2 b$</button>
+                <button class="quiz-option" data-option="C">$2a^2 b$</button>
+                <button class="quiz-option" data-option="D">$a^2 b^{-9}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d1.fb"><strong class="fb-status"></strong>Pembilang menjadi $2^2 a^{3\cdot 2} b^{-2\cdot 2} = 4a^6 b^{-4}$. Bagi dengan $4a^4 b^{-5}$: $\frac{4}{4} a^{6-4} b^{-4-(-5)} = a^2 b^1 = a^2 b$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-d2">
+              <div class="quiz-head"><span class="quiz-number">02</span><p class="quiz-question" data-i18n="q.d2.q">Nilai eksak dari $27^{2/3} + 16^{-3/4} - 8^0$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{57}{8}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{73}{8}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{65}{8}$</button>
+                <button class="quiz-option" data-option="D">$8$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d2.fb"><strong class="fb-status"></strong>$27^{2/3} = (3^3)^{2/3} = 9$, $16^{-3/4} = (2^4)^{-3/4} = 2^{-3} = \frac{1}{8}$, dan $8^0 = 1$. Maka $9 + \frac{1}{8} - 1 = 8 + \frac{1}{8} = \frac{65}{8}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-d3">
+              <div class="quiz-head"><span class="quiz-number">03</span><p class="quiz-question" data-i18n="q.d3.q">Bentuk sederhana dari $\sqrt{75} + 2\sqrt{12} - \sqrt{48}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$5\sqrt{3}$</button>
+                <button class="quiz-option" data-option="B">$3\sqrt{3}$</button>
+                <button class="quiz-option" data-option="C">$7\sqrt{3}$</button>
+                <button class="quiz-option" data-option="D">$5\sqrt{6}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d3.fb"><strong class="fb-status"></strong>Keluarkan kuadrat sempurna: $\sqrt{75}=5\sqrt{3}$, $2\sqrt{12}=2(2\sqrt{3})=4\sqrt{3}$, dan $\sqrt{48}=4\sqrt{3}$. Hasilnya $5\sqrt{3}+4\sqrt{3}-4\sqrt{3}=5\sqrt{3}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-d4">
+              <div class="quiz-head"><span class="quiz-number">04</span><p class="quiz-question" data-i18n="q.d4.q">Nilai dari $\log_2 32 + \log_3\!\left(\dfrac{1}{27}\right) - \log_5 1$ (atau $^2\log 32 + {}^3\log\frac{1}{27} - {}^5\log 1$) adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$1$</button>
+                <button class="quiz-option" data-option="B">$2$</button>
+                <button class="quiz-option" data-option="C">$8$</button>
+                <button class="quiz-option" data-option="D">$-2$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d4.fb"><strong class="fb-status"></strong>$\log_2(2^5) = 5$, $\log_3(3^{-3}) = -3$, dan $\log_5 1 = 0$. Jumlahnya $5 + (-3) - 0 = 2$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b1-d5">
+              <div class="quiz-head"><span class="quiz-number">05</span><p class="quiz-question" data-i18n="q.d5.q">Bentuk rasional dari $\dfrac{6}{\sqrt{5} - \sqrt{2}}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$2(\sqrt{5} - \sqrt{2})$</button>
+                <button class="quiz-option" data-option="B">$3(\sqrt{5} + \sqrt{2})$</button>
+                <button class="quiz-option" data-option="C">$\sqrt{5} + \sqrt{2}$</button>
+                <button class="quiz-option" data-option="D">$2(\sqrt{5} + \sqrt{2})$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d5.fb"><strong class="fb-status"></strong>Kalikan sekawan $\frac{\sqrt{5}+\sqrt{2}}{\sqrt{5}+\sqrt{2}}$: $\frac{6(\sqrt{5}+\sqrt{2})}{5-2} = \frac{6(\sqrt{5}+\sqrt{2})}{3} = 2(\sqrt{5}+\sqrt{2})$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-d6">
+              <div class="quiz-head"><span class="quiz-number">06</span><p class="quiz-question" data-i18n="q.d6.q">Kultur bakteri berawal dari $500$ sel dan membelah dua kali lipat setiap $30\text{ menit}$. Jumlah bakteri setelah $2\text{ jam}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$2.000$</button>
+                <button class="quiz-option" data-option="B">$4.000$</button>
+                <button class="quiz-option" data-option="C">$8.000$</button>
+                <button class="quiz-option" data-option="D">$16.000$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.d6.fb"><strong class="fb-status"></strong>Dalam $2\text{ jam} = 120\text{ menit}$ terjadi $120/30 = 4$ kali pembelahan. Maka $N = 500 \times 2^4 = 500 \times 16 = 8.000$ sel.</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya untuk menajamkan penalaranmu.</div>
+          </div>
+
+          <!-- TIER 2: CAMBRIDGE CORE -->
+          <div class="tier-panel" data-tier-panel="menengah">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-m1">
+              <div class="quiz-head"><span class="quiz-number">07</span><p class="quiz-question" data-i18n="q.m1.q">Nilai $x$ yang memenuhi persamaan eksponen $9^{x-1} = \dfrac{1}{27^{2-x}}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$x = 2$</button>
+                <button class="quiz-option" data-option="B">$x = -4$</button>
+                <button class="quiz-option" data-option="C">$x = 4$</button>
+                <button class="quiz-option" data-option="D">$x = \dfrac{8}{5}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m1.fb"><strong class="fb-status"></strong>Ubah ke basis $3$: $3^{2(x-1)} = 3^{-3(2-x)} \implies 2x - 2 = -6 + 3x \implies x = 4$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-m2">
+              <div class="quiz-head"><span class="quiz-number">08</span><p class="quiz-question" data-i18n="q.m2.q">Zat radioaktif bermassa awal $160\text{ gram}$ memiliki waktu paruh $6\text{ hari}$. Massa zat yang tersisa setelah $24\text{ hari}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$10\text{ gram}$</button>
+                <button class="quiz-option" data-option="B">$20\text{ gram}$</button>
+                <button class="quiz-option" data-option="C">$40\text{ gram}$</button>
+                <button class="quiz-option" data-option="D">$5\text{ gram}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m2.fb"><strong class="fb-status"></strong>Banyak periode waktu paruh $= 24/6 = 4$. Jadi $M = 160 \cdot \left(\frac{1}{2}\right)^4 = \frac{160}{16} = 10\text{ gram}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-m3">
+              <div class="quiz-head"><span class="quiz-number">09</span><p class="quiz-question" data-i18n="q.m3.q">Titik potong sumbu-$x$ dan persamaan asimtot datar grafik $f(x) = 3 \cdot 2^x - 6$ berturut-turut adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$(0, -3)$ dan $y = 0$</button>
+                <button class="quiz-option" data-option="B">$(1, 0)$ dan $y = -6$</button>
+                <button class="quiz-option" data-option="C">$(2, 0)$ dan $y = -6$</button>
+                <button class="quiz-option" data-option="D">$(1, 0)$ dan $y = 3$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m3.fb"><strong class="fb-status"></strong>Saat $x \to -\infty$, $2^x \to 0$ sehingga asimtot datar adalah $y = -6$. Memotong sumbu-$x$ saat $3\cdot 2^x - 6 = 0 \implies 2^x = 2 \implies x = 1$, yaitu $(1, 0)$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b1-m4">
+              <div class="quiz-head"><span class="quiz-number">10</span><p class="quiz-question" data-i18n="q.m4.q">Diketahui $\log_2 3 = p$ dan $\log_3 5 = q$. Nyatakan $\log_6 15$ dalam $p$ dan $q$.</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{p+q}{p+1}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{1+pq}{p+1}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{p(1+q)}{q+1}$</button>
+                <button class="quiz-option" data-option="D">$\dfrac{p(1+q)}{p+1}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m4.fb"><strong class="fb-status"></strong>Ubah ke basis $3$ (angka yang muncul di kedua informasi): $\log_6 15 = \frac{\log_3(3\cdot 5)}{\log_3(3\cdot 2)} = \frac{1 + q}{1 + 1/p} = \frac{p(1+q)}{p+1}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-m5">
+              <div class="quiz-head"><span class="quiz-number">11</span><p class="quiz-question" data-i18n="q.m5.q">Himpunan penyelesaian persamaan $\log_2(x - 1) + \log_2(x + 1) = 3$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\{-3, 3\}$</button>
+                <button class="quiz-option" data-option="B">$\{3\}$</button>
+                <button class="quiz-option" data-option="C">$\{2, 4\}$</button>
+                <button class="quiz-option" data-option="D">$\{\sqrt{7}\}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m5.fb"><strong class="fb-status"></strong>Gabungkan: $\log_2(x^2 - 1) = 3 \implies x^2 - 1 = 8 \implies x = \pm 3$. Namun syarat numerus $x - 1 &gt; 0$ mewajibkan $x &gt; 1$, sehingga $x = -3$ ditolak! Hanya $\{3\}$ yang sah.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-m6">
+              <div class="quiz-head"><span class="quiz-number">12</span><p class="quiz-question" data-i18n="q.m6.q">Bentuk sederhana dari akar ganda $\sqrt{11 - 2\sqrt{24}}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$2\sqrt{2} - \sqrt{3}$</button>
+                <button class="quiz-option" data-option="B">$\sqrt{3} - 2\sqrt{2}$</button>
+                <button class="quiz-option" data-option="C">$\sqrt{6} - \sqrt{5}$</button>
+                <button class="quiz-option" data-option="D">$3 - \sqrt{2}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.m6.fb"><strong class="fb-status"></strong>Cari $a + b = 11$ dan $ab = 24$, yaitu $a = 8, b = 3$. Karena hasil akar harus non-negatif, ambil $\sqrt{8} - \sqrt{3} = 2\sqrt{2} - \sqrt{3} &gt; 0$.</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya untuk menajamkan penalaranmu.</div>
+          </div>
+
+          <!-- TIER 3: CAMBRIDGE EXTENDED (0606 / 9709) -->
+          <div class="tier-panel" data-tier-panel="mahir">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-h1">
+              <div class="quiz-head"><span class="quiz-number">13</span><p class="quiz-question" data-i18n="q.h1.q">Jumlah semua akar real $x_1 + x_2$ dari persamaan $3^{2x+1} - 28 \cdot 3^x + 9 = 0$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$3$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{28}{3}$</button>
+                <button class="quiz-option" data-option="C">$1$</button>
+                <button class="quiz-option" data-option="D">$-1$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h1.fb"><strong class="fb-status"></strong>Misal $u = 3^x$: $3u^2 - 28u + 9 = 0 \implies (3u-1)(u-9) = 0 \implies u = \frac{1}{3}$ ($x=-1$) atau $u = 9$ ($x=2$). Jadi $x_1 + x_2 = 1$. Cara cepat Vieta: $3^{x_1+x_2} = u_1 u_2 = \frac{9}{3} = 3^1 \Rightarrow x_1 + x_2 = 1$!</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-h2">
+              <div class="quiz-head"><span class="quiz-number">14</span><p class="quiz-question" data-i18n="q.h2.q">[Cambridge 9709] Nilai eksak $x$ yang memenuhi persamaan $2^{x+1} = 5^x$ dalam logaritma alami adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{\ln 2}{\ln(5/2)}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{\ln 2}{\ln(2/5)}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{\ln 5}{\ln 2 - 1}$</button>
+                <button class="quiz-option" data-option="D">$\ln\!\left(\dfrac{5}{2}\right)$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h2.fb"><strong class="fb-status"></strong>Ambil $\ln$ kedua ruas: $(x+1)\ln 2 = x\ln 5 \implies \ln 2 = x(\ln 5 - \ln 2) = x\ln(5/2) \implies x = \frac{\ln 2}{\ln(5/2)}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b1-h3">
+              <div class="quiz-head"><span class="quiz-number">15</span><p class="quiz-question" data-i18n="q.h3.q">[Cambridge 0606] Variabel $x, y$ memenuhi $y = Ax^n$. Grafik $\lg y$ terhadap $\lg x$ berupa garis lurus melalui $(0, 2)$ dan $(3, 8)$. Nilai $A$ dan $n$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$A = 2,\; n = 2$</button>
+                <button class="quiz-option" data-option="B">$A = 10,\; n = 3$</button>
+                <button class="quiz-option" data-option="C">$A = 100,\; n = 3$</button>
+                <button class="quiz-option" data-option="D">$A = 100,\; n = 2$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h3.fb"><strong class="fb-status"></strong>$\lg y = \lg A + n\lg x$. Titik potong $(0, 2)$ memberi $\lg A = 2 \implies A = 10^2 = 100$, sedangkan gradien memberi $n = \frac{8-2}{3-0} = 2$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-h4">
+              <div class="quiz-head"><span class="quiz-number">16</span><p class="quiz-question" data-i18n="q.h4.q">Hasil kali semua nilai $x &gt; 0$ ($x \neq 1$) yang memenuhi $\log_x 4 + \log_4 x = \dfrac{5}{2}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$16$</button>
+                <button class="quiz-option" data-option="B">$20$</button>
+                <button class="quiz-option" data-option="C">$32$</button>
+                <button class="quiz-option" data-option="D">$64$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h4.fb"><strong class="fb-status"></strong>Misal $u = \log_4 x$: $\frac{1}{u} + u = \frac{5}{2} \implies 2u^2 - 5u + 2 = 0 \implies u = \frac{1}{2}$ ($x = 2$) atau $u = 2$ ($x = 16$). Hasil kalinya $2 \times 16 = 32$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-h5">
+              <div class="quiz-head"><span class="quiz-number">17</span><p class="quiz-question" data-i18n="q.h5.q">Himpunan penyelesaian pertidaksamaan $\log_{1/2}(2x - 4) \ge -2$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$x \ge 4$</button>
+                <button class="quiz-option" data-option="B">$2 &lt; x \le 4$</button>
+                <button class="quiz-option" data-option="C">$x \le 4$</button>
+                <button class="quiz-option" data-option="D">$2 \le x \le 4$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h5.fb"><strong class="fb-status"></strong>Syarat numerus: $2x - 4 &gt; 0 \Rightarrow x &gt; 2$. Karena basis $0 &lt; \frac{1}{2} &lt; 1$, tanda berbalik saat eksponensiasi: $2x - 4 \le (1/2)^{-2} = 4 \Rightarrow x \le 4$. Irisannya $2 &lt; x \le 4$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-h6">
+              <div class="quiz-head"><span class="quiz-number">18</span><p class="quiz-question" data-i18n="q.h6.q">Fungsi invers $f^{-1}(x)$ dari $f(x) = 2^{x-1} + 3$ beserta daerah asalnya adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$1 + \log_2(x - 3),\; x &gt; 3$</button>
+                <button class="quiz-option" data-option="B">$-1 + \log_2(x - 3),\; x &gt; 3$</button>
+                <button class="quiz-option" data-option="C">$1 + \log_2(x + 3),\; x &gt; -3$</button>
+                <button class="quiz-option" data-option="D">$3 + \log_2(x - 1),\; x &gt; 1$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.h6.fb"><strong class="fb-status"></strong>Dari $y = 2^{x-1} + 3$, peroleh $y - 3 = 2^{x-1} \implies x - 1 = \log_2(y - 3) \implies f^{-1}(x) = 1 + \log_2(x - 3)$ dengan domain $x &gt; 3$ (range dari $f$).</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya untuk menajamkan penalaranmu.</div>
+          </div>
+
+          <!-- TIER 4: OSN MATEMATIKA -->
+          <div class="tier-panel" data-tier-panel="osn">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-o1">
+              <div class="quiz-head"><span class="quiz-number">19</span><p class="quiz-question" data-i18n="q.o1.q">[OSN-K] Nilai eksak dari $\log_2 3 \cdot \log_3 4 \cdot \log_4 5 \cdots \log_{63} 64$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$5$</button>
+                <button class="quiz-option" data-option="B">$6$</button>
+                <button class="quiz-option" data-option="C">$32$</button>
+                <button class="quiz-option" data-option="D">$63$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o1.fb"><strong class="fb-status"></strong>Pakai sifat rantai $\log_a b \cdot \log_b c = \log_a c$: seluruh bilangan tengah dari $3$ sampai $63$ saling mencoret, menyisakan $\log_2 64 = \log_2(2^6) = 6$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b1-o2">
+              <div class="quiz-head"><span class="quiz-number">20</span><p class="quiz-question" data-i18n="q.o2.q">[OSN-K] Digit satuan (angka terakhir) dari $7^{2026}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$1$</button>
+                <button class="quiz-option" data-option="B">$3$</button>
+                <button class="quiz-option" data-option="C">$7$</button>
+                <button class="quiz-option" data-option="D">$9$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o2.fb"><strong class="fb-status"></strong>Digit satuan $7^n$ berulang setiap $4$ langkah: $7, 9, 3, 1$. Karena $2026 = 4 \times 506 + 2$, maka digit satuan $7^{2026}$ sama dengan digit satuan $7^2 = 49$, yaitu $9$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b1-o3">
+              <div class="quiz-head"><span class="quiz-number">21</span><p class="quiz-question" data-i18n="q.o3.q">[OSN-K · Legendre] Banyaknya angka nol berurutan di akhir bilangan $100!$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$20$</button>
+                <button class="quiz-option" data-option="B">$22$</button>
+                <button class="quiz-option" data-option="C">$24$</button>
+                <button class="quiz-option" data-option="D">$25$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o3.fb"><strong class="fb-status"></strong>Banyak angka nol ditentukan oleh banyaknya faktor $5$ (karena faktor $2$ selalu berlimpah): $v_5(100!) = \lfloor 100/5 \rfloor + \lfloor 100/25 \rfloor = 20 + 4 = 24$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-o4">
+              <div class="quiz-head"><span class="quiz-number">22</span><p class="quiz-question" data-i18n="q.o4.q">[OSN-K · AM-GM] Nilai minimum dari $g(x) = 4^x + 4^{1-x}$ untuk $x \in \mathbb{R}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$4$</button>
+                <button class="quiz-option" data-option="B">$2$</button>
+                <button class="quiz-option" data-option="C">$5$</button>
+                <button class="quiz-option" data-option="D">$8$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o4.fb"><strong class="fb-status"></strong>Karena $4^x &gt; 0$ dan $4^{1-x} = \frac{4}{4^x} &gt; 0$, ketaksamaan AM-GM memberi $4^x + \frac{4}{4^x} \ge 2\sqrt{4^x \cdot \frac{4}{4^x}} = 2\sqrt{4} = 4$, tercapai pada $x = \frac{1}{2}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b1-o5">
+              <div class="quiz-head"><span class="quiz-number">23</span><p class="quiz-question" data-i18n="q.o5.q">[OSN-K] Nilai dari $\dfrac{1}{\log_2 30} + \dfrac{1}{\log_3 30} + \dfrac{1}{\log_5 30}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$1$</button>
+                <button class="quiz-option" data-option="B">$3$</button>
+                <button class="quiz-option" data-option="C">$\log 30$</button>
+                <button class="quiz-option" data-option="D">$\dfrac{1}{30}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o5.fb"><strong class="fb-status"></strong>Balik tiap suku dengan $\frac{1}{\log_a b} = \log_b a$: menjadi $\log_{30} 2 + \log_{30} 3 + \log_{30} 5 = \log_{30}(2 \cdot 3 \cdot 5) = \log_{30} 30 = 1$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b1-o6">
+              <div class="quiz-head"><span class="quiz-number">24</span><p class="quiz-question" data-i18n="q.o6.q">[OSN-P Pemanasan] Jika $a, b &gt; 0$ memenuhi $a^b = b^a$ dan $b = 2a$, maka nilai $a$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\sqrt{2}$</button>
+                <button class="quiz-option" data-option="B">$2$</button>
+                <button class="quiz-option" data-option="C">$4$</button>
+                <button class="quiz-option" data-option="D">$e$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q.o6.fb"><strong class="fb-status"></strong>Substitusi $b = 2a$: $a^{2a} = (2a)^a$. Pangkatkan kedua ruas dengan $\frac{1}{a}$ (valid karena $a &gt; 0$): $a^2 = 2a \implies a = 2$ (dan $b = 4$; memang $2^4 = 4^2 = 16$).</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q.doneOsn"><strong>Luar biasa! Semua soal Olimpiade Bab 1 selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Siap menantang Arena Bukti penuh di <a href="osn.html#arena-osn" style="color:var(--signal);font-weight:700;text-decoration:underline;">Pusat OSN Matematika &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 10. TEKA-TEKI KESALAHAN PEMBUKTIAN ==================== -->
+      <div class="lesson-section" id="teka-teki">
+        <h2 data-i18n="b1.s10.h">10. Teka-Teki: Temukan Kesalahan Pembuktian (<em>Spot the Fallacy!</em>)</h2>
+        <p data-i18n="b1.s10.p">Cara terbaik agar tak pernah lagi terjebak domain atau tanda pertidaksamaan adalah membongkar &ldquo;bukti palsu&rdquo; yang kelihatannya masuk akal. Di baris mana trik terlarang disembunyikan?</p>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b1.fal1.b">Falasi 01 &middot; &ldquo;Bukti&rdquo; bahwa $3 &lt; 2$</span></div>
+          <p class="wt-problem" data-i18n="b1.fal1.q">Mulai dari pernyataan benar $\dfrac{1}{8} &lt; \dfrac{1}{4}$. Tulis sebagai $\left(\dfrac{1}{2}\right)^3 &lt; \left(\dfrac{1}{2}\right)^2$. Ambil logaritma basis $10$: $3\log\!\left(\dfrac{1}{2}\right) &lt; 2\log\!\left(\dfrac{1}{2}\right)$. Bagi kedua ruas dengan $\log\!\left(\dfrac{1}{2}\right)$, diperoleh $3 &lt; 2$! Di mana letak kesalahannya?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.fal.btn">Bongkar Kesalahan Pembuktian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.fal1.ans">
+            <strong>Kesalahannya di langkah terakhir!</strong> Karena $\frac{1}{2} &lt; 1$, nilai $\log_{10}\!\left(\frac{1}{2}\right) \approx -0{,}301$ adalah <strong>bilangan negatif</strong>! Membagi pertidaksamaan dengan bilangan negatif <em>wajib membalik tanda</em>, sehingga hasilnya yang benar adalah $3 &gt; 2$.
+          </div>
+        </div>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b1.fal2.b">Falasi 02 &middot; &ldquo;Bukti&rdquo; bahwa $1 = -1$</span></div>
+          <p class="wt-problem" data-i18n="b1.fal2.q">$1 = \sqrt{1} = \sqrt{(-1)\cdot(-1)} = \sqrt{-1}\cdot\sqrt{-1} = (\sqrt{-1})^2 = -1$. Kelihatannya setiap langkah memakai aturan akar yang sah. Mengapa hasilnya mustahil?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.fal.btn">Bongkar Kesalahan Pembuktian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.fal2.ans">
+            <strong>Aturan $\sqrt{ab} = \sqrt{a}\cdot\sqrt{b}$ HANYA berlaku di bilangan real jika $a \ge 0$ dan $b \ge 0$!</strong> Memecah $\sqrt{(-1)(-1)}$ menjadi $\sqrt{-1}\cdot\sqrt{-1}$ melanggar syarat domain akar real. Inilah mengapa kurikulum Cambridge selalu mewajibkan penulisan syarat $a, b \ge 0$ pada setiap teorema bentuk akar.
+          </div>
+        </div>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b1.fal3.b">Falasi 03 &middot; &ldquo;Bukti&rdquo; bahwa $2 = 1$ lewat $\log 1$</span></div>
+          <p class="wt-problem" data-i18n="b1.fal3.q">Diketahui $1^2 = 1^1$. Ambil $\log$ di kedua ruas: $2\log 1 = 1\log 1$. Coret $\log 1$ dari kedua ruas, maka $2 = 1$! Mengapa langkah pencoretan ini ilegal?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b1.fal.btn">Bongkar Kesalahan Pembuktian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b1.fal3.ans">
+            <strong>Karena $\log 1 = 0$!</strong> Mencoret $\log 1$ dari kedua ruas sebenarnya berarti <strong>membagi dengan nol</strong>, operasi yang terlarang dalam matematika. Hal yang sama juga menjelaskan mengapa basis eksponen $a = 1$ dilarang dalam definisi fungsi eksponen injektif ($1^x = 1^y$ tidak menyiratkan $x = y$).
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGER -->
+      <nav class="lesson-pager" aria-label="Navigasi halaman">
+        <a class="pager-card" href="index.html">
+          <span data-i18n="b1.pg1s">&larr; Kembali ke Beranda</span>
+          <strong data-i18n="b1.pg1b">Peta Kurikulum SMA</strong>
+        </a>
+        <a class="pager-card next" href="osn.html">
+          <span data-i18n="b1.pg2s">Jalur Prestasi &rarr;</span>
+          <strong data-i18n="b1.pg2b">&#9733; Pusat Fokus OSN Matematika</strong>
+        </a>
+      </nav>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span></a>
+        <p data-i18n="foot.desc">Ruang belajar Matematika SMA bilingual (Kurikulum Nasional &middot; Pendekatan Cambridge) dan persiapan OSN Matematika &mdash; dirancang dengan ketelitian pembuktian, sejarah gagasan, dan laboratorium visual.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4 data-i18n="foot.col1">Kurikulum SMA</h4>
+          <a href="bab1-eksponen-logaritma.html" data-i18n="foot.ch01">Bab 01 (X) &middot; Eksponen &amp; Logaritma</a>
+          <span data-i18n="foot.ch02Soon">Bab 02 (X) &middot; Barisan &amp; Deret (Segera)</span>
+          <span data-i18n="foot.ch03Soon">Bab 03 (X) &middot; Vektor &amp; Trigonometri (Segera)</span>
+          <span data-i18n="foot.xiSoon">Kelas XI &amp; XII &middot; Tahap Berikutnya</span>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col2">Olimpiade &amp; Pengayaan</h4>
+          <a href="osn.html" data-i18n="foot.osn">Pusat OSN Matematika (OSN&ndash;IMO)</a>
+          <a href="osn.html#osn-planner" data-i18n="foot.planner">Perencana Jadwal OSN</a>
+          <a href="osn.html#arena-osn" data-i18n="foot.arena">Arena Soal Pembuktian OSN</a>
+          <a href="tokoh.html" data-i18n="foot.tokoh">Kisah &amp; Sejarah Matematika</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col3">Tentang</h4>
+          <span>Khusni Academy &middot; Matematika</span>
+          <span data-i18n="foot.free">Gratis &amp; Bilingual (ID &amp; EN)</span>
+          <a href="https://khusniacademy.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="foot.phys">Portal Fisika SMA &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Khusni Academy.</span>
+      <span data-i18n="foot.tagline">Menalar dengan jernih, membuktikan dengan elegan.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" aria-label="Kembali ke atas" data-i18n-aria="ui.backTop">&uarr;</button>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script src="i18n/common.js?v=20261206"></script>
+<script src="i18n/bab1.js?v=20261206"></script>
+<script src="script.js?v=20261206"></script>
+</body>
+</html>

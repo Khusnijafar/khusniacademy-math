@@ -1,0 +1,10 @@
+{
+  "name": "Khusni Academy — Matematika SMA",
+  "short_name": "KA Matematika",
+  "description": "Ruang belajar Matematika SMA bilingual (Kurikulum Nasional · Pendekatan Cambridge) dan persiapan OSN Matematika.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#162d4c",
+  "lang": "id"
+}

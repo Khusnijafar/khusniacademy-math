@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khusni Academy — Matematika SMA Kurikulum Nasional · Pendekatan Cambridge &amp; OSN MTK</title>
+<meta name="description" content="Ruang belajar Matematika SMA gratis &amp; bilingual (ID/EN) memadukan Kurikulum Nasional (Fase E–F) dengan pendekatan pembuktian Cambridge (IGCSE, Add Math 0606, AS Level 9709) serta jalur khusus persiapan OSN Matematika.">
+<meta name="keywords" content="matematika SMA, kurikulum nasional, pendekatan cambridge, eksponen dan logaritma kelas X, OSN matematika SMA, belajar matematika bilingual, Khusni Academy">
+<meta name="author" content="Khusni Academy">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#faf8f3">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23162d4c'/%3E%3Ctext x='50' y='69' font-size='56' font-family='Georgia, serif' font-weight='700' fill='%23faf8f3' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>try{if(localStorage.getItem("kam-tema")==="gelap")document.documentElement.setAttribute("data-tema","gelap");var _p=new URLSearchParams(location.search).get("lang"),_b=_p==="en"||_p==="id"?_p:localStorage.getItem("kam-bahasa");if(_b==="en"){document.documentElement.lang="en";document.documentElement.setAttribute("data-bahasa","en");document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending");},450);}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=20261206">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body data-page="index">
+
+<a class="skip-link" href="#konten" data-i18n="ui.skip">Langsung ke konten</a>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span>
+    </a>
+
+    <div class="nav-links">
+      <a class="active" href="index.html" data-i18n="nav.home">Beranda</a>
+      <div class="nav-drop">
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.materi">Kurikulum</span>
+          <svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <span class="nav-drop-label" data-i18n="nav.avail">Kelas X (Fase E) &mdash; Tersedia</span>
+          <div class="nav-drop-group">
+            <a href="bab1-eksponen-logaritma.html" data-i18n="nav.ch01">
+              <strong>Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+              <em>Hukum pangkat, bentuk akar, pertumbuhan-peluruhan &amp; logaritma + 3 Lab</em>
+            </a>
+          </div>
+          <div class="nav-drop-sep"></div>
+          <span class="nav-drop-label" data-i18n="nav.soonLabel">Tahap Berikutnya (Kelas X)</span>
+          <span class="nav-drop-soon" data-i18n="nav.ch02Soon">Bab 02 &middot; Barisan &amp; Deret <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch03Soon">Bab 03 &middot; Vektor &amp; Operasinya <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch04Soon">Bab 04 &middot; Trigonometri Dasar <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch05Soon">Bab 05 &middot; Fungsi Kuadrat &amp; SPLTV <i>Segera</i></span>
+        </div>
+      </div>
+      <a href="osn.html" data-i18n="nav.osn">OSN Matematika</a>
+      <a href="tokoh.html" data-i18n="nav.tokoh">Kisah &amp; Sejarah</a>
+      <a href="#rujukan" data-i18n="nav.ref">Rujukan</a>
+    </div>
+
+    <div class="nav-cta">
+      <a class="nav-cta-olim" href="osn.html" data-i18n="nav.ctaOsn">&#9733; Fokus OSN MTK</a>
+      <div class="nav-tools">
+        <button class="tool-btn lang-btn" type="button" aria-label="Switch to English" title="Indonesia / English">
+          <span data-bahasa="id" class="aktif">ID</span><span class="lang-sep" aria-hidden="true">/</span><span data-bahasa="en">EN</span>
+        </button>
+        <button class="tool-btn glos-btn" type="button" aria-label="Buka Kamus Istilah Matematika ID–EN" data-i18n-aria="nav.glosAria" title="Kamus Matematika ID ↔ EN">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M9 7h6M9 11h4"/></svg>
+          <span class="glos-btn-lbl" data-i18n="nav.glos">Kamus</span>
+        </button>
+        <button class="tool-btn tema-btn" type="button" aria-pressed="false" aria-label="Aktifkan tema gelap">
+          <svg class="ikon-gelap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="ikon-terang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Buka menu" data-i18n-aria="nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<header class="hero" id="konten">
+  <div class="container">
+    <div class="hero-text">
+      <span class="eyebrow" data-i18n="idx.eyebrow">Kurikulum Nasional &middot; Pendekatan Cambridge &middot; OSN MTK</span>
+      <h1 data-i18n="idx.h1">Memahami Matematika dari <em>Akar Pembuktian</em>, Bukan Sekadar Hafalan</h1>
+      <p class="hero-sub" data-i18n="idx.sub">Ruang belajar Matematika SMA bilingual yang memadukan silabus <strong>Kurikulum Nasional (Fase E&ndash;F)</strong> dengan ketajaman inkuiri dan pembuktian <strong>Kurikulum Cambridge</strong> (IGCSE, Add Math 0606 &amp; AS Level 9709) &mdash; dilengkapi laboratorium grafik interaktif serta jalur khusus persiapan <strong>OSN Matematika</strong>.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="bab1-eksponen-logaritma.html" data-i18n="idx.cta1">Mulai Bab 1 Kelas X: Eksponen &amp; Logaritma &rarr;</a>
+        <a class="btn btn-gold" href="osn.html" data-i18n="idx.cta2">&#9733; Jelajahi Jalur OSN MTK</a>
+      </div>
+      <div class="badge-row">
+        <span data-i18n="idx.b1">Bilingual ID &amp; EN</span>
+        <span data-i18n="idx.b2">Kurikulum Nasional + Cambridge</span>
+        <span data-i18n="idx.b3">3 Laboratorium Interaktif</span>
+        <span data-i18n="idx.b4">Jalur Fokus OSN MTK</span>
+      </div>
+    </div>
+
+    <figure class="hero-plate">
+      <div class="plate-head">
+        <span data-i18n="idx.plateL">PLATE I &middot; DUALITAS INVERS</span>
+        <span data-i18n="idx.plateR">KELAS X &middot; BAB 01</span>
+      </div>
+      <svg viewBox="0 0 460 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram simetri cermin antara kurva eksponen y = 2^x dan kurva logaritma y = log_2(x) terhadap garis y = x" data-i18n-aria="idx.heroSvgAria">
+        <!-- Grid halus -->
+        <g stroke="var(--ink-line-soft)" stroke-width="1">
+          <line x1="38" y1="84" x2="424" y2="84"/>
+          <line x1="38" y1="128" x2="424" y2="128"/>
+          <line x1="38" y1="172" x2="424" y2="172"/>
+          <line x1="38" y1="216" x2="424" y2="216"/>
+          <line x1="38" y1="304" x2="424" y2="304"/>
+          <line x1="38" y1="348" x2="424" y2="348"/>
+          <line x1="82" y1="30" x2="82" y2="365"/>
+          <line x1="126" y1="30" x2="126" y2="365"/>
+          <line x1="214" y1="30" x2="214" y2="365"/>
+          <line x1="258" y1="30" x2="258" y2="365"/>
+          <line x1="302" y1="30" x2="302" y2="365"/>
+          <line x1="346" y1="30" x2="346" y2="365"/>
+          <line x1="390" y1="30" x2="390" y2="365"/>
+        </g>
+
+        <!-- Sumbu x & y -->
+        <line x1="32" y1="260" x2="432" y2="260" stroke="var(--garis-kuat)" stroke-width="1.6"/>
+        <polygon points="436,260 426,255.5 426,264.5" fill="var(--garis-kuat)"/>
+        <line x1="170" y1="370" x2="170" y2="24" stroke="var(--garis-kuat)" stroke-width="1.6"/>
+        <polygon points="170,19 165.5,29 174.5,29" fill="var(--garis-kuat)"/>
+        <text x="424" y="276" font-family="var(--font-mono)" font-size="11" fill="var(--chalk-mute)">x</text>
+        <text x="155" y="34" font-family="var(--font-mono)" font-size="11" fill="var(--chalk-mute)">y</text>
+        <text x="156" y="274" font-family="var(--font-mono)" font-size="10" fill="var(--chalk-mute)">0</text>
+
+        <!-- Garis cermin y = x -->
+        <line x1="68" y1="362" x2="384" y2="46" stroke="var(--chalk-mute)" stroke-width="1.35" stroke-dasharray="5 5" opacity="0.72"/>
+        <text x="352" y="52" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="var(--chalk-mute)">y = x</text>
+
+        <!-- Kurva Eksponen y = 2^x (exact coords: x=-2.5..2.3, origin (170,260), scale 44) -->
+        <path class="draw-line" style="stroke-dasharray:520;stroke-dashoffset:520;animation-delay:.12s"
+              d="M 60 252.2 C 92 250, 114 242, 126 238 C 148 230, 160 222, 170 216 C 188 205, 202 190, 214 172 C 232 145, 246 116, 258 84 C 264 68, 268 55, 271.2 43.3"
+              stroke="var(--signal)" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+
+        <!-- Kurva Logaritma y = log_2(x) (exact mirror across y = x) -->
+        <path class="draw-line" style="stroke-dasharray:520;stroke-dashoffset:520;animation-delay:.42s"
+              d="M 177.8 370 C 180 338, 188 316, 192 304 C 200 282, 208 270, 214 260 C 225 242, 240 228, 258 216 C 285 198, 314 184, 346 172 C 362 166, 375 162, 386.5 158.8"
+              stroke="var(--medal)" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+
+        <!-- Segmen refleksi tegak lurus antara (1,2) dan (2,1) -->
+        <g class="fade-in-late" style="animation-delay:1.1s">
+          <line x1="214" y1="172" x2="258" y2="216" stroke="var(--claret)" stroke-width="1.5" stroke-dasharray="3 3"/>
+          <!-- Tanda siku-siku kecil di titik tengah (236, 194) -->
+          <path d="M 230 188 L 236 182 L 242 188" stroke="var(--claret)" stroke-width="1.2" fill="none"/>
+
+          <!-- Titik potong sumbu (0,1) dan (1,0) -->
+          <circle cx="170" cy="216" r="5" fill="var(--signal)"/>
+          <circle cx="214" cy="260" r="5" fill="var(--medal)"/>
+          <!-- Titik cermin (1,2) dan (2,1) -->
+          <circle cx="214" cy="172" r="5.5" fill="var(--signal)" stroke="var(--ink-raised)" stroke-width="1.8"/>
+          <circle cx="258" cy="216" r="5.5" fill="var(--medal)" stroke="var(--ink-raised)" stroke-width="1.8"/>
+
+          <!-- Label fungsi & koordinat -->
+          <text x="278" y="60" font-family="var(--font-display)" font-style="italic" font-size="14" font-weight="600" fill="var(--signal)">f(x) = 2&#x02E3;</text>
+          <text x="342" y="148" font-family="var(--font-display)" font-style="italic" font-size="14" font-weight="600" fill="var(--medal)">f&#x207B;&#x00B9;(x) = log&#x2082; x</text>
+          <text x="122" y="211" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--signal)">(0, 1)</text>
+          <text x="203" y="279" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--medal)">(1, 0)</text>
+          <text x="166" y="164" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--signal)">(1, 2)</text>
+          <text x="266" y="228" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--medal)">(2, 1)</text>
+        </g>
+      </svg>
+      <figcaption class="plate-foot">
+        <b>Fig. 1.0</b>
+        <span data-i18n="idx.plateCap">Setiap titik $(p, q)$ pada grafik $y = a^x$ bercermin menjadi $(q, p)$ pada $y = \log_a x$ &mdash; inti dualitas Eksponen &amp; Logaritma.</span>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ==================== STRIP STATISTIK ==================== -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="stat-item"><span class="stat-num" data-count="1">1</span><span class="stat-label" data-i18n="idx.stat1">Bab Kelas X Aktif &amp; Mendalam (Bertahap)</span></div>
+    <div class="stat-item"><span class="stat-num" data-count="3">3</span><span class="stat-label" data-i18n="idx.stat2">Laboratorium Matematika Interaktif</span></div>
+    <div class="stat-item"><span class="stat-num" data-count="32" data-suffix="+">32+</span><span class="stat-label" data-i18n="idx.stat3">Soal Bertingkat (Nasional, Cambridge &amp; OSN)</span></div>
+    <div class="stat-item"><span class="stat-num" data-count="56">56</span><span class="stat-label" data-i18n="idx.stat4">Istilah Kamus Bilingual (ID &harr; EN)</span></div>
+  </div>
+</section>
+
+<!-- ==================== FILOSOFI CAMBRIDGE + NASIONAL ==================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="idx.phil.eye">Filosofi Akademik</span>
+      <h2 data-i18n="idx.phil.h2">Kurikulum Nasional yang Diperdalam dengan Cara Berpikir Cambridge</h2>
+      <p data-i18n="idx.phil.p">Kurikulum Nasional memberi konteks yang dekat dengan siswa Indonesia, sedangkan pendekatan Cambridge melatih ketelitian pembuktian, pemodelan, dan cara membaca masalah secara sistematis.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="card feature-card reveal">
+        <div class="icon-box"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg></div>
+        <h4 data-i18n="idx.phil.c1h">Pembuktian Prinsip Pertama</h4>
+        <p data-i18n="idx.phil.c1p">Mengapa $a^0 = 1$? Mengapa basis logaritma tidak boleh $1$? Setiap sifat diturunkan langkah demi langkah agar rumus tak pernah terasa seperti sihir.</p>
+      </div>
+
+      <div class="card feature-card reveal">
+        <div class="icon-box gold"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div>
+        <h4 data-i18n="idx.phil.c2h">Bilingual &amp; Jembatan Notasi</h4>
+        <p data-i18n="idx.phil.c2p">Tukar bahasa <strong>ID / EN</strong> kapan saja dan kenali jembatan notasi seperti $^a\log b$ (Nasional) vs $\log_a b$ (Cambridge) serta kata perintah ujian.</p>
+      </div>
+
+      <div class="card feature-card reveal">
+        <div class="icon-box"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M3 17l5-5 4 4 7-8"/><path d="M3 21h18"/></svg></div>
+        <h4 data-i18n="idx.phil.c3h">Laboratorium Visual Interaktif</h4>
+        <p data-i18n="idx.phil.c3p">Geser basis $a$, amati peluruhan karbon-14, urai pohon faktor bentuk akar, hingga saksikan cermin $y=x$ mempertemukan $a^x$ dan $\log_a x$.</p>
+      </div>
+
+      <div class="card feature-card reveal">
+        <div class="icon-box gold"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4Z"/></svg></div>
+        <h4 data-i18n="idx.phil.c4h">Jalur Fokus OSN Matematika</h4>
+        <p data-i18n="idx.phil.c4p">Dilengkapi jembatan olimpiade di setiap bab plus pusat khusus OSN: 4 pilar (Aljabar, Teori Bilangan, Geometri, Kombinatorika), perencana jadwal, dan arena bukti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== UJI INTUISI SEBELUM RUMUS ==================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow gold" data-i18n="idx.ged.eye">Inkuiri Cambridge &middot; Uji Intuisi</span>
+      <h2 data-i18n="idx.ged.h2">Tiga Paradoks Eksponen &amp; Logaritma Sebelum Menyentuh Rumus</h2>
+      <p data-i18n="idx.ged.p">Pendekatan Cambridge selalu dimulai dari rasa ingin tahu dan intuisi. Pilih satu pertanyaan klasik di bawah ini, lalu tebak jawabannya sebelum membuka penjelasan matematisnya.</p>
+    </div>
+
+    <div class="gedanken-wrap reveal" data-gedanken-group>
+      <div class="gedanken-tabs" role="tablist">
+        <button class="gedanken-tab active" type="button" data-target="kertas" data-i18n="idx.ged.t1">1. Melipat Kertas ke Bulan</button>
+        <button class="gedanken-tab" type="button" data-target="nol" data-i18n="idx.ged.t2">2. Mengapa a&#x2070; = 1?</button>
+        <button class="gedanken-tab" type="button" data-target="gempa" data-i18n="idx.ged.t3">3. Gempa 8 SR vs 4 SR</button>
+      </div>
+
+      <!-- Panel 1: Melipat Kertas -->
+      <div class="gedanken-panel active" data-panel="kertas">
+        <div class="gedanken-card">
+          <div class="gedanken-illus">
+            <svg viewBox="0 0 300 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi pertumbuhan eksponensial ketebalan kertas yang dilipat berulang kali menuju Bulan">
+              <rect x="20" y="168" width="260" height="4" rx="2" fill="var(--garis-kuat)"/>
+              <rect x="40" y="158" width="44" height="8" rx="2" fill="var(--signal-soft)" stroke="var(--signal)" stroke-width="1.5"/>
+              <rect x="102" y="138" width="44" height="28" rx="2" fill="var(--signal-soft)" stroke="var(--signal)" stroke-width="1.5"/>
+              <rect x="164" y="92" width="44" height="74" rx="2" fill="var(--signal-soft)" stroke="var(--signal)" stroke-width="1.6"/>
+              <rect x="226" y="28" width="44" height="138" rx="2" fill="var(--medal-soft)" stroke="var(--medal)" stroke-width="1.8"/>
+              <circle cx="248" cy="20" r="10" fill="var(--medal)" opacity="0.22"/>
+              <circle cx="248" cy="20" r="6" fill="var(--medal)"/>
+              <text x="62" y="190" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--chalk-mute)">n=1</text>
+              <text x="124" y="190" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--chalk-mute)">n=10</text>
+              <text x="186" y="190" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--chalk-mute)">n=25</text>
+              <text x="248" y="190" text-anchor="middle" font-family="var(--font-mono)" font-size="10" font-weight="700" fill="var(--medal)">n=42</text>
+              <text x="30" y="42" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--signal)">h(n) = 0,1 &times; 2&#x207F; mm</text>
+            </svg>
+          </div>
+          <div class="gedanken-body">
+            <span class="story-kicker" data-i18n="idx.ged.p1k">Ledakan Eksponensial</span>
+            <h3 data-i18n="idx.ged.p1h">Berapa Kali Lipatan Kertas untuk Mencapai Bulan?</h3>
+            <p data-i18n="idx.ged.p1a">Selembar kertas buku tulis tipisnya hanya $0{,}1\text{ mm}$. Bayangkan secara matematis kamu bisa melipatnya dua kali lipat terus-menerus tanpa robek. Jarak Bumi ke Bulan sekitar $384{,}400\text{ km}$.</p>
+            <p data-i18n="idx.ged.p1b"><strong>Pertanyaan:</strong> Kira-kira butuh berapa kali lipatan agar tumpukannya menyentuh Bulan &mdash; ribuan kali, jutaan kali, atau kurang dari 50 kali?</p>
+            <button type="button" class="btn btn-outline btn-sm gedanken-reveal-btn" data-i18n="idx.ged.btn">Ungkap Penjelasan Matematis &rarr;</button>
+            <div class="gedanken-answer" hidden data-i18n="idx.ged.p1ans">
+              <strong>Hanya 42 kali lipatan!</strong> Karena setiap lipatan menggandakan ketebalan ($2^n$), setelah 42 lipatan tingginya menjadi $0{,}1 \times 2^{42}\text{ mm} \approx 4{,}398 \times 10^{11}\text{ mm} = 439{,}804\text{ km}$ &mdash; melampaui jarak Bumi ke Bulan! Otak manusia terbiasa berpikir <em>linear</em>, sehingga hampir selalu meremehkan kekuatan fungsi eksponen (<a href="bab1-eksponen-logaritma.html#fungsi-eksponen">pelajari di Bab 1</a>).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Mengapa a^0 = 1 -->
+      <div class="gedanken-panel" data-panel="nol">
+        <div class="gedanken-card">
+          <div class="gedanken-illus">
+            <svg viewBox="0 0 300 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pola pembagian berulang untuk membuktikan 2 pangkat 0 sama dengan 1">
+              <rect x="24" y="20" width="252" height="170" rx="10" fill="var(--ink-raised)" stroke="var(--ink-line)" stroke-width="1.2"/>
+              <text x="54" y="54" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--chalk)">2&#x00B3; = 8</text>
+              <text x="54" y="88" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--chalk)">2&#x00B2; = 4</text>
+              <text x="54" y="122" font-family="var(--font-mono)" font-size="13" font-weight="600" fill="var(--chalk)">2&#x00B9; = 2</text>
+              <text x="54" y="160" font-family="var(--font-mono)" font-size="14" font-weight="700" fill="var(--medal)">2&#x2070; = ?</text>
+              <path d="M 155 48 C 195 52, 195 78, 155 82" stroke="var(--signal)" stroke-width="1.6" fill="none"/>
+              <path d="M 155 82 C 195 86, 195 112, 155 116" stroke="var(--signal)" stroke-width="1.6" fill="none"/>
+              <path d="M 155 116 C 195 122, 195 150, 155 154" stroke="var(--medal)" stroke-width="1.8" stroke-dasharray="4 3" fill="none"/>
+              <text x="195" y="70" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--signal)">&divide; 2</text>
+              <text x="195" y="104" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--signal)">&divide; 2</text>
+              <text x="195" y="140" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--medal)">&divide; 2 &rarr; 1</text>
+            </svg>
+          </div>
+          <div class="gedanken-body">
+            <span class="story-kicker" data-i18n="idx.ged.p2k">Konsistensi Struktur Aljabar</span>
+            <h3 data-i18n="idx.ged.p2h">Kalau $a^n$ Berarti Perkalian Berulang, Mengapa $5^0$ Bukan $0$?</h3>
+            <p data-i18n="idx.ged.p2a">Sering kali kita diajarkan bahwa $5^3 = 5 \times 5 \times 5$. Kalau begitu, mengalikan angka $5$ sebanyak "nol kali" terasa seperti menghasilkan nol. Mengapa seluruh matematikawan sepakat $a^0 = 1$ (untuk $a \neq 0$)?</p>
+            <p data-i18n="idx.ged.p2b"><strong>Pertanyaan:</strong> Hukum aljabar apa yang akan runtuh jika kita memaksa $5^0 = 0$?</p>
+            <button type="button" class="btn btn-outline btn-sm gedanken-reveal-btn" data-i18n="idx.ged.btn">Ungkap Penjelasan Matematis &rarr;</button>
+            <div class="gedanken-answer" hidden data-i18n="idx.ged.p2ans">
+              <strong>Hukum dasar $a^m \cdot a^n = a^{m+n}$ akan runtuh!</strong> Jika kita ingin hukum penjumlahan pangkat tetap utuh, maka $a^n \cdot a^0 = a^{n+0} = a^n$. Untuk $a \neq 0$, satu-satunya bilangan yang jika dikalikan $a^n$ menghasilkan $a^n$ adalah identitas perkalian, yaitu <strong>$1$</strong> (bukan $0$). Secara setara, $\frac{a^n}{a^n} = a^{n-n} = a^0 = 1$ (<a href="bab1-eksponen-logaritma.html#eksponen">lihat pembuktiannya di Bab 1</a>).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Gempa Skala Richter -->
+      <div class="gedanken-panel" data-panel="gempa">
+        <div class="gedanken-card">
+          <div class="gedanken-illus">
+            <svg viewBox="0 0 300 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Perbandingan skala logaritmik seismograf antara gempa 4 SR dan 8 SR">
+              <line x1="20" y1="70" x2="280" y2="70" stroke="var(--ink-line)" stroke-width="1"/>
+              <path d="M 24 70 L 65 70 L 72 64 L 80 76 L 88 65 L 96 74 L 104 70 L 276 70" stroke="var(--signal)" stroke-width="2" fill="none"/>
+              <text x="26" y="48" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--signal)">M = 4,0 (10&#x2074;)</text>
+
+              <line x1="20" y1="150" x2="280" y2="150" stroke="var(--ink-line)" stroke-width="1"/>
+              <path d="M 24 150 L 60 150 L 70 105 L 82 192 L 95 96 L 108 196 L 120 112 L 132 182 L 144 134 L 154 150 L 276 150" stroke="var(--claret)" stroke-width="2.2" fill="none"/>
+              <text x="155" y="132" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="var(--claret)">M = 8,0 (10&#x2078;)</text>
+              <text x="155" y="178" font-family="var(--font-mono)" font-size="10.5" font-weight="700" fill="var(--medal)">Amplitudo = 10.000&times;!</text>
+            </svg>
+          </div>
+          <div class="gedanken-body">
+            <span class="story-kicker" data-i18n="idx.ged.p3k">Makna Skala Logaritma</span>
+            <h3 data-i18n="idx.ged.p3h">Mengapa Gempa 8 SR Jauh Lebih Dahsyat daripada 2&times; Gempa 4 SR?</h3>
+            <p data-i18n="idx.ged.p3a">Di berita, angka $8$ tampak hanya dua kali lipat dari angka $4$. Namun secara nyata, gempa bermagnitudo $4{,}0$ hanya terasa getaran ringan, sedangkan gempa $8{,}0$ mampu meluluhlantakkan kota.</p>
+            <p data-i18n="idx.ged.p3b"><strong>Pertanyaan:</strong> Berapa kali lebih besar amplitudo gelombang seismik pada gempa $8{,}0$ dibandingkan gempa $4{,}0$?</p>
+            <button type="button" class="btn btn-outline btn-sm gedanken-reveal-btn" data-i18n="idx.ged.btn">Ungkap Penjelasan Matematis &rarr;</button>
+            <div class="gedanken-answer" hidden data-i18n="idx.ged.p3ans">
+              <strong>Sepuluh ribu kali ($10.000\times$) lebih besar amplitudonya</strong> &mdash; dan sekitar <strong>$1{,}000{,}000\times$</strong> lebih besar energinya! Skala Richter bersifat <em>logaritmik basis 10</em>: $M = \log_{10}(I/I_0)$. Kenaikan $+4$ pada skala logaritma berarti perkalian $10^4 = 10.000$ pada intensitas getaran. Begitulah cara logaritma meringkas rentang alam yang raksasa ke angka $1\text{–}10$ (<a href="bab1-eksponen-logaritma.html#logaritma">pelajari Logaritma di Bab 1</a>).
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== KISAH SEJARAH & TANTANGAN 30 DETIK ==================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="grid-2" style="align-items:start; gap:2rem;">
+      <div class="story-box reveal" style="margin:0;">
+        <span class="story-kicker" data-i18n="idx.story.k">&#10022; Kisah di Balik Gagasan</span>
+        <h4 data-i18n="idx.story.h">Bagaimana Logaritma &ldquo;Menggandakan Umur Para Astronom&rdquo;?</h4>
+        <p data-i18n="idx.story.p1">Pada abad ke-16, astronom seperti Johannes Kepler harus mengalikan dan membagi bilangan tujuh digit dengan tangan demi menghitung orbit planet. Satu kesalahan hitung kecil bisa membuang kerja berbulan-bulan.</p>
+        <p data-i18n="idx.story.p2">Tahun 1614, bangsawan Skotlandia <strong>John Napier</strong> menerbitkan gagasan revolusioner: dengan memetakan bilangan ke pangkatnya (<em>logaritma</em>), perkalian raksasa berubah menjadi <strong>penjumlahan sederhana</strong> ($\log(xy) = \log x + \log y$). Dua abad kemudian, Pierre-Simon Laplace menulis bahwa penemuan logaritma telah <em>&ldquo;menggandakan usia kerja para astronom&rdquo;</em>.</p>
+        <p style="margin-top:0.85rem;"><a href="tokoh.html" data-i18n="idx.story.link" style="color:var(--signal);font-weight:700;text-decoration:underline;text-underline-offset:3px;">Baca 6 kisah penemu besar matematika lainnya &rarr;</a></p>
+      </div>
+
+      <div class="reveal">
+        <div class="quiz-card" data-answer="B" data-qid="idx-warm1" style="margin-bottom:0.8rem;">
+          <span class="quiz-tag" data-i18n="idx.qt.tag">Tantangan Cepat &middot; Gaya Cambridge &amp; OSN</span>
+          <div class="quiz-head">
+            <span class="quiz-number">?</span>
+            <p class="quiz-question" data-i18n="idx.qt.q">Tanpa kalkulator, manakah yang lebih besar nilainya antara $2^{300}$ dan $3^{200}$, serta mengapa?</p>
+          </div>
+          <div class="quiz-options">
+            <button class="quiz-option" data-option="A" data-i18n="idx.qt.oA">$2^{300}$ lebih besar, karena pangkatnya $300 &gt; 200$</button>
+            <button class="quiz-option" data-option="B" data-i18n="idx.qt.oB">$3^{200}$ lebih besar, karena $(3^2)^{100} = 9^{100} &gt; 8^{100}$</button>
+            <button class="quiz-option" data-option="C" data-i18n="idx.qt.oC">Sama besar, karena $2 \times 300 = 3 \times 200$</button>
+            <button class="quiz-option" data-option="D" data-i18n="idx.qt.oD">Tidak bisa ditentukan tanpa tabel logaritma</button>
+          </div>
+          <div class="quiz-feedback" hidden data-i18n="idx.qt.fb"><strong class="fb-status"></strong>Kuncinya adalah menyamakan pangkat memakai sifat $(a^m)^n = a^{mn}$! Tulis $2^{300} = (2^3)^{100} = 8^{100}$ dan $3^{200} = (3^2)^{100} = 9^{100}$. Karena $9 &gt; 8$ dan pangkat $100 &gt; 0$, maka jelas $3^{200} &gt; 2^{300}$. Trik memfaktorkan FPB eksponen ini adalah senjata klasik Cambridge &amp; OSN-K!</div>
+        </div>
+        <p style="font-size:0.9rem;color:var(--chalk-mute);" data-i18n="idx.qt.more">Ingin menguasai teknik manipulasi pangkat &amp; logaritma seperti ini? <a href="bab1-eksponen-logaritma.html" style="color:var(--signal);font-weight:700;text-decoration:underline;text-underline-offset:3px;">Masuk ke Bab 1 Kelas X &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PETA KURIKULUM BERTAHAP ==================== -->
+<section class="section" id="materi" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="idx.map.eye">Peta Kurikulum SMA &middot; Pengembangan Bertahap</span>
+      <h2 data-i18n="idx.map.h2">Kurikulum Nasional Fase E&ndash;F Berstandar Cambridge</h2>
+      <p data-i18n="idx.map.p">Materi disusun secara bertahap agar setiap bab benar-benar matang &mdash; lengkap dengan pembuktian, jembatan notasi Cambridge, simulasi visual, dan soal bertingkat. <strong>Saat ini fokus penuh tersedia pada Bab 1 Kelas X &amp; Jalur OSN Matematika.</strong></p>
+    </div>
+
+    <div class="grade-tabs reveal" role="tablist" data-grade-tabs>
+      <button class="grade-tab active" type="button" data-grade="x" data-i18n="idx.tabX">Kelas X &middot; Fase E (Aktif)</button>
+      <button class="grade-tab" type="button" data-grade="xi" data-i18n="idx.tabXI">Kelas XI &middot; Fase F (Rencana)</button>
+      <button class="grade-tab" type="button" data-grade="xii" data-i18n="idx.tabXII">Kelas XII &middot; Fase F+ (Rencana)</button>
+    </div>
+
+    <!-- PANEL KELAS X -->
+    <div class="grade-panel active" data-grade-panel="x">
+      <div class="grid-3">
+        <div class="card subject-card featured reveal">
+          <div class="subject-top">
+            <span class="subject-num" data-i18n="idx.x1.num">KELAS X &middot; BAB 01</span>
+            <span class="badge live" data-i18n="idx.x1.badge">Tersedia + 3 Lab</span>
+          </div>
+          <h3 data-i18n="idx.x1.h">Eksponen &amp; Logaritma</h3>
+          <p data-i18n="idx.x1.p">Pembuktian hukum pangkat dari prinsip pertama, bentuk akar &amp; rasionalisasi, fungsi eksponen (pertumbuhan &amp; peluruhan), definisi &amp; sifat logaritma, linearisasi grafik Cambridge, hingga jembatan OSN.</p>
+          <div class="subject-tags">
+            <span>IGCSE 0580</span><span>Add Math 0606</span><span>AS 9709</span>
+          </div>
+          <a class="subject-link" href="bab1-eksponen-logaritma.html" data-i18n="idx.x1.link">Pelajari Bab 01 Selengkapnya &rarr;</a>
+        </div>
+
+        <div class="card subject-card gold-accent reveal" style="background:var(--ink-parchment);">
+          <div class="subject-top">
+            <span class="subject-num" style="color:var(--medal)" data-i18n="idx.xosn.num">JALUR KHUSUS</span>
+            <span class="badge gold" data-i18n="idx.xosn.badge">Aktif &middot; Fokus OSN</span>
+          </div>
+          <h3 data-i18n="idx.xosn.h">Pusat Persiapan OSN Matematika</h3>
+          <p data-i18n="idx.xosn.p">Peta 4 pilar (Aljabar, Teori Bilangan, Geometri, Kombinatorika), perencana jadwal interaktif, rak buku medalis, 8 soal arena bukti berpetunjuk, dan checklist kesiapan OSN-K hingga IMO.</p>
+          <div class="subject-tags">
+            <span>OSN-K</span><span>OSN-P</span><span>Nasional</span><span>IMO</span>
+          </div>
+          <a class="subject-link" href="osn.html" style="color:var(--medal);" data-i18n="idx.xosn.link">Buka Jalur OSN MTK &rarr;</a>
+        </div>
+
+        <div class="card subject-card disabled reveal">
+          <div class="subject-top">
+            <span class="subject-num" data-i18n="idx.x2.num">KELAS X &middot; BAB 02</span>
+            <span class="badge soon" data-i18n="idx.soon">Tahap 2</span>
+          </div>
+          <h3 data-i18n="idx.x2.h">Barisan &amp; Deret</h3>
+          <p data-i18n="idx.x2.p">Barisan aritmetika, geometri, deret tak hingga konvergen, notasi sigma, serta pemodelan anuitas dan induksi pola.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+
+        <div class="card subject-card disabled reveal">
+          <div class="subject-top">
+            <span class="subject-num" data-i18n="idx.x3.num">KELAS X &middot; BAB 03</span>
+            <span class="badge soon" data-i18n="idx.soon">Segera</span>
+          </div>
+          <h3 data-i18n="idx.x3.h">Vektor &amp; Operasinya</h3>
+          <p data-i18n="idx.x3.p">Vektor posisi di $\mathbb{R}^2$ dan $\mathbb{R}^3$, penjumlahan geometris, komponen, serta perkalian titik (<em>dot product</em>).</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+
+        <div class="card subject-card disabled reveal">
+          <div class="subject-top">
+            <span class="subject-num" data-i18n="idx.x4.num">KELAS X &middot; BAB 04</span>
+            <span class="badge soon" data-i18n="idx.soon">Segera</span>
+          </div>
+          <h3 data-i18n="idx.x4.h">Trigonometri Dasar</h3>
+          <p data-i18n="idx.x4.p">Perbandingan trigonometri pada segitiga siku-siku, lingkaran satuan, identitas dasar, dan aplikasi sudut elevasi.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+
+        <div class="card subject-card disabled reveal">
+          <div class="subject-top">
+            <span class="subject-num" data-i18n="idx.x5.num">KELAS X &middot; BAB 05&ndash;08</span>
+            <span class="badge soon" data-i18n="idx.soon">Segera</span>
+          </div>
+          <h3 data-i18n="idx.x5.h">SPLTV, Fungsi Kuadrat, Statistika &amp; Peluang</h3>
+          <p data-i18n="idx.x5.p">Sistem linear tiga variabel, parabola &amp; diskriminan, ukuran pemusatan-penyebaran data, serta kaidah peluang kejadian majemuk.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL KELAS XI -->
+    <div class="grade-panel" data-grade-panel="xi">
+      <div class="grid-3">
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XI &middot; FASE F</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xi1.h">Komposisi Fungsi &amp; Fungsi Invers</h3>
+          <p data-i18n="idx.xi1.p">Domain-kodomain ketat, injektif-bijektif, fungsi invers aljabar &amp; simetri grafik (Cambridge AS Pure 1).</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XI &middot; FASE F</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xi2.h">Lingkaran &amp; Geometri Analitik</h3>
+          <p data-i18n="idx.xi2.p">Teorema sudut keliling, garis singgung persekutuan, serta persamaan lingkaran &amp; kedudukan titik.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XI &middot; FASE F</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xi3.h">Polinomial, Matriks &amp; Statistika Bivariat</h3>
+          <p data-i18n="idx.xi3.p">Teorema Sisa &amp; Faktor, skema Horner, transformasi matriks, serta regresi linear dan korelasi.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL KELAS XII -->
+    <div class="grade-panel" data-grade-panel="xii">
+      <div class="grid-3">
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XII &middot; FASE F+</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xii1.h">Transformasi Fungsi &amp; Geometri</h3>
+          <p data-i18n="idx.xii1.p">Translasi, refleksi, dilatasi, rotasi fungsi serta komposisi transformasi pada bidang Kartesius.</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XII &middot; FASE F+</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xii2.h">Kalkulus: Limit, Turunan &amp; Integral</h3>
+          <p data-i18n="idx.xii2.p">Definisi limit, diferensiasi prinsip pertama, optimasi kurva, luas daerah, dan volume benda putar (Cambridge Pure 1&ndash;3).</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+        <div class="card subject-card disabled">
+          <div class="subject-top"><span class="subject-num">KELAS XII &middot; FASE F+</span><span class="badge soon" data-i18n="idx.planned">Direncanakan</span></div>
+          <h3 data-i18n="idx.xii3.h">Kombinatorika &amp; Distribusi Probabilitas</h3>
+          <p data-i18n="idx.xii3.p">Permutasi, kombinasi, binomial Newton, serta distribusi binomial dan normal (Cambridge Probability &amp; Statistics 1).</p>
+          <span class="subject-link" data-i18n="idx.soonLink">Segera dikembangkan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECTION KHUSUS FOKUS OSN MTK ==================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="olim-showcase reveal">
+      <div>
+        <span class="eyebrow gold" data-i18n="idx.olim.eye">&#9733; Jalur Khusus Prestasi &middot; OSN Matematika</span>
+        <h2 data-i18n="idx.olim.h2">Ingin Fokus Menembus OSN Matematika hingga IMO?</h2>
+        <p data-i18n="idx.olim.p">Olimpiade Matematika bukan soal menghitung paling cepat, melainkan melatih <strong>ketajaman penalaran dan seni membuktikan</strong>. Kami menyediakan ruang khusus bagi siswa SMA yang ingin membangun pondasi empat pilar OSN secara terarah sejak kelas X.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="osn.html" data-i18n="idx.olim.btn1">Buka Pusat OSN Matematika &rarr;</a>
+          <a class="btn-outline-light" href="osn.html#osn-planner" data-i18n="idx.olim.btn2">Susun Jadwal Belajar OSN</a>
+        </div>
+      </div>
+
+      <div class="olim-ladder">
+        <span class="olim-ladder-title" data-i18n="idx.olim.ltitle">4 Pilar Inti &amp; Tangga Seleksi OSN</span>
+        <div class="olim-rung"><b data-i18n="idx.olim.r1b">Aljabar</b><span data-i18n="idx.olim.r1s">Polinomial, ketaksamaan AM-GM/Cauchy, persamaan fungsional, pangkat &amp; logaritma</span></div>
+        <div class="olim-rung"><b data-i18n="idx.olim.r2b">Teori Bil.</b><span data-i18n="idx.olim.r2s">Keterbagian, aritmetika modulo, Fermat-Euler, Diophantine &amp; rumus Legendre</span></div>
+        <div class="olim-rung"><b data-i18n="idx.olim.r3b">Geometri</b><span data-i18n="idx.olim.r3s">Pengejaran sudut, segiempat tali busur, kuasa titik, Ceva-Menelaus &amp; kesebangunan</span></div>
+        <div class="olim-rung"><b data-i18n="idx.olim.r4b">Kombinat.</b><span data-i18n="idx.olim.r4s">Prinsip Sarang Merpati, bijeksi, invarian, ekstremal &amp; teori graf dasar</span></div>
+        <div class="olim-rung"><b data-i18n="idx.olim.r5b">Jenjang</b><span data-i18n="idx.olim.r5s">OSN-K (Isian Singkat) &rarr; OSN-P &rarr; OSN Nasional (Bukti) &rarr; Pelatnas &amp; IMO</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RUJUKAN KELAS DUNIA ==================== -->
+<section class="section" id="rujukan" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="idx.ref.eye">Jendela Matematika Dunia</span>
+      <h2 data-i18n="idx.ref.h2">Rujukan Gratis Terbaik Pendamping Belajarmu</h2>
+      <p data-i18n="idx.ref.p">Padukan pemahaman di Khusni Academy dengan enam rujukan matematika berstandar Cambridge dan Olimpiade berikut ini.</p>
+    </div>
+
+    <div class="grid-3">
+      <a class="ext-card reveal" href="https://undergroundmathematics.org/" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain">undergroundmathematics.org</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>Underground Mathematics (Cambridge)</h4>
+        <p data-i18n="idx.r1.p">Dikembangkan langsung oleh Fakultas Matematika University of Cambridge untuk melatih koneksi antarkonsep, eksplorasi inkuiri, dan soal mendalam tingkat A-Level.</p>
+        <span class="ext-meta" data-i18n="idx.r1.m">University of Cambridge &middot; Pendekatan Inkuiri</span>
+      </a>
+
+      <a class="ext-card reveal" href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain">desmos.com</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>Desmos Graphing Calculator</h4>
+        <p data-i18n="idx.r2.p">Kalkulator grafik daring terbaik untuk memvisualisasikan fungsi eksponen, logaritma, transformasi kurva, dan parameter slider secara presisi.</p>
+        <span class="ext-meta" data-i18n="idx.r2.m">Eksplorasi Grafik &middot; Semua Level</span>
+      </a>
+
+      <a class="ext-card reveal" href="https://artofproblemsolving.com/wiki/" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain gold">artofproblemsolving.com</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>Art of Problem Solving (AoPS)</h4>
+        <p data-i18n="idx.r3.p">Komunitas dan ensiklopedia soal olimpiade matematika terbesar di dunia &mdash; dari AMC, AIME, hingga arsip IMO dengan diskusi solusi beragam.</p>
+        <span class="ext-meta" data-i18n="idx.r3.m">Olimpiade &middot; OSN-K hingga IMO</span>
+      </a>
+
+      <a class="ext-card reveal" href="https://www.3blue1brown.com/" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain">3blue1brown.com</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>3Blue1Brown (Grant Sanderson)</h4>
+        <p data-i18n="idx.r4.p">Esai visual brilian yang membedah makna mendalam bilangan $e$, fungsi eksponen, logaritma, aljabar linear, hingga kalkulus.</p>
+        <span class="ext-meta" data-i18n="idx.r4.m">Intuisi Visual &middot; Wajib Tonton</span>
+      </a>
+
+      <a class="ext-card reveal" href="https://ktom-tomi.or.id/" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain gold">ktom-tomi.or.id</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>KTOM &mdash; Tim Olimpiade Matematika Indonesia</h4>
+        <p data-i18n="idx.r5.p">Kontes Terbuka Olimpiade Matematika bulanan gratis yang dikelola alumni IMO Indonesia &mdash; ajang simulasi rutin terbaik menuju OSN.</p>
+        <span class="ext-meta" data-i18n="idx.r5.m">Komunitas Resmi Indonesia &middot; Latihan Bulanan</span>
+      </a>
+
+      <a class="ext-card reveal" href="https://www.imo-official.org/problems.aspx" target="_blank" rel="noopener noreferrer">
+        <div class="ext-head"><span class="ext-domain gold">imo-official.org</span><span class="ext-arrow" aria-hidden="true">&#8599;</span></div>
+        <h4>IMO Official Problem Archive</h4>
+        <p data-i18n="idx.r6.p">Arsip resmi naskah soal International Mathematical Olympiad sejak 1959 dalam puluhan bahasa (termasuk Bahasa Indonesia dan Inggris).</p>
+        <span class="ext-meta" data-i18n="idx.r6.m">Arsip Resmi Dunia &middot; Tingkat Lanjut</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section class="section" id="faq" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="idx.faq.eye">Tanya Jawab</span>
+      <h2 data-i18n="idx.faq.h2">Pertanyaan yang Sering Diajukan</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary><span data-i18n="idx.faq.q1">Apa maksudnya Kurikulum Nasional dengan Pendekatan Kurikulum Cambridge?</span><span class="faq-icon">+</span></summary>
+        <div class="faq-body"><p data-i18n="idx.faq.a1">Urutan bab dan capaian kompetensi mengikuti <strong>Kurikulum Nasional (Kurikulum Merdeka Fase E&ndash;F)</strong> sehingga langsung relevan untuk ulangan, rapor, dan SNBT. Namun cara penyampaiannya menerapkan standar <strong>Cambridge (IGCSE 0580, Additional Math 0606, dan AS Level 9709)</strong>: menurunkan rumus dari prinsip pertama, menekankan nilai eksak (<em>exact form</em>), pemodelan dan linearisasi data, serta melatih kata perintah ujian internasional.</p></div>
+      </details>
+      <details>
+        <summary><span data-i18n="idx.faq.q2">Mengapa saat ini baru Bab 1 Kelas X yang tersedia penuh?</span><span class="faq-icon">+</span></summary>
+        <div class="faq-body"><p data-i18n="idx.faq.a2">Website ini dirancang secara <strong>bertahap dan mendalam</strong> agar setiap bab bukan sekadar ringkasan rumus tipis, melainkan dilengkapi pembuktian utuh, 3 laboratorium visual interaktif, jembatan notasi bilingual, bedah soal Cambridge, dan 24+ soal bertingkat. Setelah Bab 1 Kelas X (Eksponen &amp; Logaritma) matang, Bab 2 (Barisan &amp; Deret) dan bab-bab berikutnya akan menyusul secara berkala.</p></div>
+      </details>
+      <details>
+        <summary><span data-i18n="idx.faq.q3">Bagaimana cara memakai fitur Bilingual (ID / EN) dan Kamus Istilah?</span><span class="faq-icon">+</span></summary>
+        <div class="faq-body"><p data-i18n="idx.faq.a3">Klik tombol <strong>ID / EN</strong> di pojok kanan atas kapan saja untuk menukar seluruh penjelasan materi, laboratorium interaktif, soal kuis, hingga panduan OSN antara Bahasa Indonesia dan Bahasa Inggris secara instan tanpa menghapus progres belajarmu. Klik tombol <strong>Kamus</strong> untuk membuka 56 istilah Matematika ID &harr; EN secara berdampingan.</p></div>
+      </details>
+      <details>
+        <summary><span data-i18n="idx.faq.q4">Apakah ada perbedaan notasi logaritma antara buku Indonesia dan Cambridge?</span><span class="faq-icon">+</span></summary>
+        <div class="faq-body"><p data-i18n="idx.faq.a4">Ya! Buku sekolah Indonesia umumnya menulis basis di kiri atas ($^a\log b$), sedangkan kurikulum Cambridge dan literatur internasional menulis basis di kanan bawah ($\log_a b$). Di <a href="bab1-eksponen-logaritma.html#pendahuluan">Bab 1: Jembatan Notasi</a>, kami mengajarkan keduanya berdampingan agar kamu nyaman menghadapi ujian nasional maupun internasional.</p></div>
+      </details>
+      <details>
+        <summary><span data-i18n="idx.faq.q5">Saya baru Kelas X, apakah bisa langsung memulai persiapan OSN Matematika?</span><span class="faq-icon">+</span></summary>
+        <div class="faq-body"><p data-i18n="idx.faq.a5">Justru Kelas X adalah titik berangkat paling ideal! OSN Matematika tidak mewajibkan kalkulus universitas, melainkan ketajaman pada 4 pilar: Aljabar, Teori Bilangan, Geometri, dan Kombinatorika. Buka halaman <a href="osn.html">Pusat OSN Matematika</a> untuk menyusun jadwal harian dan mencoba 8 soal pembuktian bertahap.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA PENUTUP ==================== -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="card reveal" style="text-align:center; padding:3rem 2rem; background:linear-gradient(180deg, var(--ink-parchment), var(--ink-raised)); border-color:rgba(154,113,24,0.3);">
+      <span class="eyebrow gold" style="justify-content:center;" data-i18n="idx.cta.eye">Mulai Hari Ini</span>
+      <h2 style="margin-bottom:0.85rem;" data-i18n="idx.cta.h2">Satu Pembuktian yang Dipahami Utuh Mengalahkan Seratus Rumus Hafalan</h2>
+      <p style="max-width:56ch; margin:0 auto 1.8rem; font-family:var(--font-read); font-size:1.06rem;" data-i18n="idx.cta.p">Mulai perjalanan Matematika SMA-mu dari Bab 1 Kelas X dengan tiga laboratorium interaktif, atau susun strategi jangka panjang menuju medali OSN Matematika.</p>
+      <div class="hero-actions" style="justify-content:center;">
+        <a class="btn btn-primary" href="bab1-eksponen-logaritma.html" data-i18n="idx.cta.b1">Buka Bab 1: Eksponen &amp; Logaritma &rarr;</a>
+        <a class="btn btn-gold" href="osn.html" data-i18n="idx.cta.b2">Masuk Jalur OSN MTK</a>
+        <a class="btn btn-outline" href="tokoh.html" data-i18n="idx.cta.b3">Kisah Penemu Matematika</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span></a>
+        <p data-i18n="foot.desc">Ruang belajar Matematika SMA bilingual (Kurikulum Nasional &middot; Pendekatan Cambridge) dan persiapan OSN Matematika &mdash; dirancang dengan ketelitian pembuktian, sejarah gagasan, dan laboratorium visual.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4 data-i18n="foot.col1">Kurikulum SMA</h4>
+          <a href="bab1-eksponen-logaritma.html" data-i18n="foot.ch01">Bab 01 (X) &middot; Eksponen &amp; Logaritma</a>
+          <span data-i18n="foot.ch02Soon">Bab 02 (X) &middot; Barisan &amp; Deret (Segera)</span>
+          <span data-i18n="foot.ch03Soon">Bab 03 (X) &middot; Vektor &amp; Trigonometri (Segera)</span>
+          <span data-i18n="foot.xiSoon">Kelas XI &amp; XII &middot; Tahap Berikutnya</span>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col2">Olimpiade &amp; Pengayaan</h4>
+          <a href="osn.html" data-i18n="foot.osn">Pusat OSN Matematika (OSN&ndash;IMO)</a>
+          <a href="osn.html#osn-planner" data-i18n="foot.planner">Perencana Jadwal OSN</a>
+          <a href="osn.html#arena-osn" data-i18n="foot.arena">Arena Soal Pembuktian OSN</a>
+          <a href="tokoh.html" data-i18n="foot.tokoh">Kisah &amp; Sejarah Matematika</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col3">Tentang</h4>
+          <span>Khusni Academy &middot; Matematika</span>
+          <span data-i18n="foot.free">Gratis &amp; Bilingual (ID &amp; EN)</span>
+          <a href="https://khusniacademy.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="foot.phys">Portal Fisika SMA &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Khusni Academy.</span>
+      <span data-i18n="foot.tagline">Menalar dengan jernih, membuktikan dengan elegan.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" aria-label="Kembali ke atas" data-i18n-aria="ui.backTop">&uarr;</button>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script src="i18n/common.js?v=20261206"></script>
+<script src="i18n/index.js?v=20261206"></script>
+<script src="script.js?v=20261206"></script>
+</body>
+</html>

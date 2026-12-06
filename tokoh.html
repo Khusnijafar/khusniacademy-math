@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kisah &amp; Sejarah Gagasan Matematika — Dari Al-Khwarizmi hingga Ramanujan | Khusni Academy</title>
+<meta name="description" content="Menelusuri drama intelektual di balik lahirnya aljabar, bentuk akar irasional, logaritma Napier, bilangan Euler, aritmetika modulo Gauss, dan keindahan intuisi Ramanujan.">
+<meta name="author" content="Khusni Academy">
+<meta name="theme-color" content="#faf8f3">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23162d4c'/%3E%3Ctext x='50' y='69' font-size='56' font-family='Georgia, serif' font-weight='700' fill='%23faf8f3' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>try{if(localStorage.getItem("kam-tema")==="gelap")document.documentElement.setAttribute("data-tema","gelap");var _p=new URLSearchParams(location.search).get("lang"),_b=_p==="en"||_p==="id"?_p:localStorage.getItem("kam-bahasa");if(_b==="en"){document.documentElement.lang="en";document.documentElement.setAttribute("data-bahasa","en");document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending");},450);}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=20261206">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body data-page="tokoh">
+
+<a class="skip-link" href="#konten" data-i18n="ui.skip">Langsung ke konten</a>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Beranda</a>
+      <div class="nav-drop">
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.materi">Kurikulum</span>
+          <svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <span class="nav-drop-label" data-i18n="nav.avail">Kelas X (Fase E) &mdash; Tersedia</span>
+          <div class="nav-drop-group">
+            <a href="bab1-eksponen-logaritma.html" data-i18n="nav.ch01">
+              <strong>Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+              <em>Hukum pangkat, bentuk akar, pertumbuhan-peluruhan &amp; logaritma + 3 Lab</em>
+            </a>
+          </div>
+          <div class="nav-drop-sep"></div>
+          <span class="nav-drop-label" data-i18n="nav.soonLabel">Tahap Berikutnya (Kelas X)</span>
+          <span class="nav-drop-soon" data-i18n="nav.ch02Soon">Bab 02 &middot; Barisan &amp; Deret <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch03Soon">Bab 03 &middot; Vektor &amp; Operasinya <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch04Soon">Bab 04 &middot; Trigonometri Dasar <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch05Soon">Bab 05 &middot; Fungsi Kuadrat &amp; SPLTV <i>Segera</i></span>
+        </div>
+      </div>
+      <a href="osn.html" data-i18n="nav.osn">OSN Matematika</a>
+      <a class="active" href="tokoh.html" data-i18n="nav.tokoh">Kisah &amp; Sejarah</a>
+      <a href="index.html#rujukan" data-i18n="nav.ref">Rujukan</a>
+    </div>
+    <div class="nav-cta">
+      <a class="nav-cta-olim" href="osn.html" data-i18n="nav.ctaOsn">&#9733; Fokus OSN MTK</a>
+      <div class="nav-tools">
+        <button class="tool-btn lang-btn" type="button" aria-label="Switch to English" title="Indonesia / English">
+          <span data-bahasa="id" class="aktif">ID</span><span class="lang-sep" aria-hidden="true">/</span><span data-bahasa="en">EN</span>
+        </button>
+        <button class="tool-btn glos-btn" type="button" aria-label="Buka Kamus Istilah Matematika ID–EN" data-i18n-aria="nav.glosAria" title="Kamus Matematika ID ↔ EN">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M9 7h6M9 11h4"/></svg>
+          <span class="glos-btn-lbl" data-i18n="nav.glos">Kamus</span>
+        </button>
+        <button class="tool-btn tema-btn" type="button" aria-pressed="false" aria-label="Aktifkan tema gelap">
+          <svg class="ikon-gelap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="ikon-terang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Buka menu" data-i18n-aria="nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<header class="page-hero" id="konten">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html" data-i18n="bc.home">Beranda</a><span>/</span>
+      <span data-i18n="tok.bc">Kisah &amp; Sejarah Matematika</span>
+    </div>
+    <span class="eyebrow" data-i18n="tok.eye">Sejarah Gagasan &middot; Humaniora Matematika</span>
+    <h1 data-i18n="tok.h1">Para Arsitek di Balik Simbol yang Kita Pelajari</h1>
+    <p class="hero-sub" data-i18n="tok.sub">Setiap rumus di buku SMA pernah lahir dari kebingungan, krisis intelektual, dan keberanian berpikir seorang manusia. Kenali enam tokoh agung yang membentuk Bab 1 Kelas X dan dunia Olimpiade Matematika.</p>
+  </div>
+</header>
+
+<!-- ==================== KOLEKSI TOKOH ==================== -->
+<section class="section">
+  <div class="container">
+    <div class="filter-bar reveal" data-filter-group="tokoh-grid">
+      <button type="button" class="filter-btn active" data-filter="all" data-i18n="tok.fAll">Semua Tokoh (6)</button>
+      <button type="button" class="filter-btn" data-filter="bab1" data-i18n="tok.f1">Eksponen, Akar &amp; Logaritma</button>
+      <button type="button" class="filter-btn" data-filter="osn" data-i18n="tok.f2">Fondasi Aljabar &amp; OSN</button>
+    </div>
+
+    <div class="grid-2" id="tokoh-grid-list">
+      <!-- 1. John Napier -->
+      <article class="card tokoh-card reveal" data-cat="bab1">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">JN</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t1.era">Skotlandia &middot; 1550&ndash;1617 &middot; Pencipta Logaritma</span>
+            <h3>John Napier &amp; Henry Briggs</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$\log(xy) = \log x + \log y$$</div>
+        <p data-i18n="tok.t1.p">Selama 20 tahun menyusun tabel hitung di kastil Merchiston, Napier mencari cara mengubah perkalian tujuh digit yang melelahkan menjadi penjumlahan. Bersama Henry Briggs yang menyederhanakannya ke basis $10$ ($\log_{10}$), penemuan logaritma mempercepat revolusi astronomi Kepler dan navigasi samudra.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t1.q">&ldquo;Logaritma telah menggandakan usia kerja para astronom.&rdquo; &mdash; Pierre-Simon Laplace</blockquote>
+      </article>
+
+      <!-- 2. Leonhard Euler -->
+      <article class="card tokoh-card reveal" data-cat="bab1">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">LE</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t2.era">Swiss &middot; 1707&ndash;1783 &middot; Sang Maestro Analisis</span>
+            <h3>Leonhard Euler</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$e = \lim_{n \to \infty}\left(1 + \frac{1}{n}\right)^n \approx 2{,}71828 \qquad e^{i\pi} + 1 = 0$$</div>
+        <p data-i18n="tok.t2.p">Euler menamai konstanta $e$, memperkenalkan notasi fungsi $f(x)$, dan menghubungkan pertumbuhan majemuk kontinu langsung ke logaritma alami $\ln x$. Meski kehilangan penglihatan di akhir hidupnya, ia tetap mendiktekan ratusan makalah dengan ingatan aljabar yang hampir mustahil ditandingi.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t2.q">&ldquo;Bacalah Euler, bacalah Euler &mdash; dialah guru bagi kita semua.&rdquo; &mdash; Laplace</blockquote>
+      </article>
+
+      <!-- 3. Hippasus & Pythagoras -->
+      <article class="card tokoh-card reveal" data-cat="bab1">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">&radic;2</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t3.era">Yunani Kuno &middot; c. 500 SM &middot; Krisis Bentuk Akar</span>
+            <h3>Mazhab Pythagoras &amp; Hippasus</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$\sqrt{2} \neq \frac{p}{q} \quad (\forall\, p, q \in \mathbb{Z}^+)$$</div>
+        <p data-i18n="tok.t3.p">Kaum Pythagorean meyakini seluruh alam semesta dapat dinyatakan sebagai rasio bilangan bulat. Ketika Hippasus membuktikan bahwa diagonal persegi bersisi $1$ ($\sqrt{2}$) tak mungkin ditulis sebagai pecahan $\frac{p}{q}$, lahirlah bilangan irasional (<em>surds</em>) sekaligus salah satu pembuktian kontradiksi terindah sepanjang masa.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t3.q">&ldquo;Bilangan mengatur alam semesta &mdash; dan ternyata ia jauh lebih luas daripada pecahan.&rdquo;</blockquote>
+      </article>
+
+      <!-- 4. Al-Khwarizmi -->
+      <article class="card tokoh-card reveal" data-cat="osn">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">AK</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t4.era">Baghdad &middot; c. 780&ndash;850 &middot; Bapak Aljabar</span>
+            <h3>Muhammad ibn Musa al-Khwarizmi</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$ax^2 + bx = c \;\longrightarrow\; \text{Al-Jabr wal-Muqabalah}$$</div>
+        <p data-i18n="tok.t4.p">Dari Baitul Hikmah di Baghdad, karyanya <em>Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabalah</em> melahirkan kata &ldquo;Aljabar&rdquo;, sementara pelafalan Latin namanya melahirkan kata &ldquo;Algoritma&rdquo;. Ia mengajarkan bahwa persamaan dapat diselesaikan lewat prosedur sistematis dan pembuktian geometris.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t4.q">&ldquo;Apa yang paling mudah dan bermanfaat dalam hitung-hitungan disusun dengan metode yang jernih.&rdquo;</blockquote>
+      </article>
+
+      <!-- 5. Carl Friedrich Gauss -->
+      <article class="card tokoh-card reveal" data-cat="osn">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">CG</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t5.era">Jerman &middot; 1777&ndash;1855 &middot; Pangeran Matematika</span>
+            <h3>Carl Friedrich Gauss</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$a \equiv b \pmod{m} \qquad 1 + 2 + \dots + n = \frac{n(n+1)}{2}$$</div>
+        <p data-i18n="tok.t5.p">Pada usia 21 tahun, Gauss menyelesaikan mahakarya <em>Disquisitiones Arithmeticae</em> yang memperkenalkan notasi kongruensi modulo ($\equiv$) &mdash; bahasa utama pilar Teori Bilangan di OSN Matematika hingga hari ini. Ia membuktikan bahwa ketelitian pola lebih kuat dari hitungan kasar.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t5.q">&ldquo;Matematika adalah ratu dari segala ilmu, dan Teori Bilangan adalah ratu dari matematika.&rdquo;</blockquote>
+      </article>
+
+      <!-- 6. Srinivasa Ramanujan -->
+      <article class="card tokoh-card reveal" data-cat="osn">
+        <div class="tokoh-head">
+          <div class="tokoh-monogram">SR</div>
+          <div>
+            <span class="tokoh-era" data-i18n="tok.t6.era">India &amp; Cambridge &middot; 1887&ndash;1920 &middot; Keindahan Intuisi</span>
+            <h3>Srinivasa Ramanujan</h3>
+          </div>
+        </div>
+        <div class="tokoh-formula">$$\sqrt{1 + 2\sqrt{1 + 3\sqrt{1 + 4\sqrt{\cdots}}}} = 3$$</div>
+        <p data-i18n="tok.t6.p">Belajar mandiri di India lalu diundang G. H. Hardy ke Trinity College, Cambridge, Ramanujan meninggalkan ribuan identitas ajaib tentang akar bersarang, partisi bilangan, dan deret tak hingga. Kisahnya menjadi pengingat abadi bahwa cinta terhadap pola angka dapat menembus batas ruang dan waktu.</p>
+        <blockquote class="tokoh-quote" data-i18n="tok.t6.q">&ldquo;Sebuah persamaan bagiku tiada artinya, kecuali bila ia menyingkapkan gagasan keindahan.&rdquo;</blockquote>
+      </article>
+    </div>
+
+    <nav class="lesson-pager" aria-label="Navigasi halaman">
+      <a class="pager-card" href="bab1-eksponen-logaritma.html">
+        <span data-i18n="tok.pg1s">&larr; Materi Kelas X</span>
+        <strong data-i18n="tok.pg1b">Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+      </a>
+      <a class="pager-card next" href="osn.html">
+        <span data-i18n="tok.pg2s">Jalur Olimpiade &rarr;</span>
+        <strong data-i18n="tok.pg2b">&#9733; Pusat Fokus OSN Matematika</strong>
+      </a>
+    </nav>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span></a>
+        <p data-i18n="foot.desc">Ruang belajar Matematika SMA bilingual (Kurikulum Nasional &middot; Pendekatan Cambridge) dan persiapan OSN Matematika &mdash; dirancang dengan ketelitian pembuktian, sejarah gagasan, dan laboratorium visual.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4 data-i18n="foot.col1">Kurikulum SMA</h4>
+          <a href="bab1-eksponen-logaritma.html" data-i18n="foot.ch01">Bab 01 (X) &middot; Eksponen &amp; Logaritma</a>
+          <span data-i18n="foot.ch02Soon">Bab 02 (X) &middot; Barisan &amp; Deret (Segera)</span>
+          <span data-i18n="foot.ch03Soon">Bab 03 (X) &middot; Vektor &amp; Trigonometri (Segera)</span>
+          <span data-i18n="foot.xiSoon">Kelas XI &amp; XII &middot; Tahap Berikutnya</span>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col2">Olimpiade &amp; Pengayaan</h4>
+          <a href="osn.html" data-i18n="foot.osn">Pusat OSN Matematika (OSN&ndash;IMO)</a>
+          <a href="osn.html#osn-planner" data-i18n="foot.planner">Perencana Jadwal OSN</a>
+          <a href="osn.html#arena-osn" data-i18n="foot.arena">Arena Soal Pembuktian OSN</a>
+          <a href="tokoh.html" data-i18n="foot.tokoh">Kisah &amp; Sejarah Matematika</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col3">Tentang</h4>
+          <span>Khusni Academy &middot; Matematika</span>
+          <span data-i18n="foot.free">Gratis &amp; Bilingual (ID &amp; EN)</span>
+          <a href="https://khusniacademy.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="foot.phys">Portal Fisika SMA &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Khusni Academy.</span>
+      <span data-i18n="foot.tagline">Menalar dengan jernih, membuktikan dengan elegan.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" aria-label="Kembali ke atas" data-i18n-aria="ui.backTop">&uarr;</button>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script src="i18n/common.js?v=20261206"></script>
+<script src="i18n/tokoh.js?v=20261206"></script>
+<script src="script.js?v=20261206"></script>
+</body>
+</html>
