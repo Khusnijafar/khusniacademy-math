@@ -1,0 +1,189 @@
+{
+  "duration": 146.336,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "en": "1. Twin Concepts",
+      "id": "1. Konsep Kembar",
+      "end": 20.1
+    },
+    {
+      "scene": 2,
+      "start": 20.1,
+      "en": "2. Laws of Indices",
+      "id": "2. Hukum Eksponen",
+      "end": 48.202
+    },
+    {
+      "scene": 3,
+      "start": 48.202,
+      "en": "3. Surds & Exact Form",
+      "id": "3. Bentuk Akar Eksak",
+      "end": 72.076
+    },
+    {
+      "scene": 4,
+      "start": 72.076,
+      "en": "4. Growth & Decay",
+      "id": "4. Tumbuh & Luruh",
+      "end": 99.107
+    },
+    {
+      "scene": 5,
+      "start": 99.107,
+      "en": "5. Inverse Duality",
+      "id": "5. Dualitas Invers",
+      "end": 125.322
+    },
+    {
+      "scene": 6,
+      "start": 125.322,
+      "en": "6. Linearisation & OSN",
+      "id": "6. Linearisasi & OSN",
+      "end": 146.336
+    }
+  ],
+  "cues": [
+    {
+      "id": 1,
+      "scene": 1,
+      "start": 0.65,
+      "end": 9.232,
+      "en": "Welcome to Khusni Academy. Exponents and logarithms are not two separate topics — they are two faces of the very same mathematical coin.",
+      "id_text": "Selamat datang di Khusni Academy. Eksponen dan logaritma bukan dua topik terpisah — keduanya adalah dua sisi dari satu koin matematika yang sama.",
+      "scene_en": "1. Twin Concepts",
+      "scene_id": "1. Konsep Kembar"
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "start": 9.682,
+      "end": 19.6,
+      "en": "An exponent asks: multiply a base c times, what value do we get? A logarithm reverses that question: which exponent produces our target number?",
+      "id_text": "Eksponen bertanya: kalikan basis sebanyak c kali, berapa hasilnya? Logaritma membaliknya: pangkat berapakah yang menghasilkan bilangan tujuan kita?"
+    },
+    {
+      "id": 3,
+      "scene": 2,
+      "start": 20.45,
+      "end": 28.998,
+      "en": "In the Cambridge approach, we never memorize exponent rules blindly. Every law flows from one principle: keeping index addition unbroken.",
+      "id_text": "Dalam pendekatan Cambridge, kita tidak menghafal aturan pangkat secara buta. Setiap hukum lahir dari satu prinsip: menjaga hukum penjumlahan pangkat tetap utuh.",
+      "scene_en": "2. Laws of Indices",
+      "scene_id": "2. Hukum Eksponen"
+    },
+    {
+      "id": 4,
+      "scene": 2,
+      "start": 29.448,
+      "end": 40.991,
+      "en": "Watch what happens as we step down powers of two: 8, 4, 2 — dividing by 2 each time forces 2⁰ = 1, and negative powers to become reciprocals.",
+      "id_text": "Amati saat pangkat dua turun bertahap: 8, 4, 2 — membagi 2 di tiap langkah memaksa 2⁰ = 1, dan pangkat negatif menjadi kebalikannya (1/aⁿ)."
+    },
+    {
+      "id": 5,
+      "scene": 2,
+      "start": 41.441,
+      "end": 47.702,
+      "en": "And fractional powers bridge exponents with roots, linking a^(1/n) directly to the n-th root of a.",
+      "id_text": "Sedangkan pangkat pecahan menjembatani eksponen dengan bentuk akar, menghubungkan a^(1/n) langsung ke akar pangkat n dari a."
+    },
+    {
+      "id": 6,
+      "scene": 3,
+      "start": 48.552,
+      "end": 54.787,
+      "en": "Some roots, like √2, are irrational surds whose decimals never terminate or repeat.",
+      "id_text": "Beberapa akar, seperti √2, adalah bilangan irasional (surd) yang desimalnya tak pernah berhenti dan tak pernah berulang.",
+      "scene_en": "3. Surds & Exact Form",
+      "scene_id": "3. Bentuk Akar Eksak"
+    },
+    {
+      "id": 7,
+      "scene": 3,
+      "start": 55.237,
+      "end": 64.017,
+      "en": "Rather than rounding them away, Cambridge mathematics preserves exact form — pulling square factors out of √72 to reveal 6√2.",
+      "id_text": "Alih-alih membulatkannya, matematika Cambridge mempertahankan nilai eksak — mengeluarkan faktor kuadrat dari √72 menjadi 6√2."
+    },
+    {
+      "id": 8,
+      "scene": 3,
+      "start": 64.467,
+      "end": 71.576,
+      "en": "And when a surd sits in a denominator, multiplying by its conjugate clears the root cleanly via a difference of two squares.",
+      "id_text": "Saat bentuk akar berada di penyebut, mengalikannya dengan sekawan melenyapkan akar secara bersih lewat selisih dua kuadrat."
+    },
+    {
+      "id": 9,
+      "scene": 4,
+      "start": 72.426,
+      "end": 78.999,
+      "en": "When the variable moves into the exponent, we enter the realm of rapid compounding: exponential growth and decay.",
+      "id_text": "Saat variabel berpindah ke posisi pangkat, kita memasuki dunia pelipatgandaan cepat: pertumbuhan dan peluruhan eksponensial.",
+      "scene_en": "4. Growth & Decay",
+      "scene_id": "4. Tumbuh & Luruh"
+    },
+    {
+      "id": 10,
+      "scene": 4,
+      "start": 79.449,
+      "end": 89.018,
+      "en": "Whenever the base exceeds 1 (a > 1), quantities multiply relentlessly — from bacterial division and compound interest to folding paper 42 times past the Moon.",
+      "id_text": "Bila basis lebih dari 1 (a > 1), kuantitas berlipat ganda cepat — dari pembelahan bakteri dan bunga majemuk hingga kertas dilipat 42 kali melampaui Bulan."
+    },
+    {
+      "id": 11,
+      "scene": 4,
+      "start": 89.468,
+      "end": 98.607,
+      "en": "When 0 < a < 1, the curve decays smoothly toward a horizontal asymptote (y = 0), modeling radioactive half-life and depreciation.",
+      "id_text": "Ketika 0 < a < 1, kurva meluruh halus mendekati asimtot datar (y = 0), memodelkan waktu paruh radioaktif dan penyusutan aset."
+    },
+    {
+      "id": 12,
+      "scene": 5,
+      "start": 99.457,
+      "end": 105.973,
+      "en": "Now behold the most elegant visual truth of this chapter: inverse duality across the mirror line y = x.",
+      "id_text": "Sekarang saksikan kebenaran visual paling elegan di bab ini: dualitas invers terhadap garis cermin y = x.",
+      "scene_en": "5. Inverse Duality",
+      "scene_id": "5. Dualitas Invers"
+    },
+    {
+      "id": 13,
+      "scene": 5,
+      "start": 106.423,
+      "end": 116.398,
+      "en": "Because logarithms undo exponents, reflecting every point on y = 2ˣ across y = x traces the exact curve y = log₂(x).",
+      "id_text": "Karena logaritma membalik eksponen, mencerminkan setiap titik pada y = 2ˣ terhadap y = x langsung membentuk kurva y = log₂(x)."
+    },
+    {
+      "id": 14,
+      "scene": 5,
+      "start": 116.848,
+      "end": 124.822,
+      "en": "(0, 1) reflects to (1, 0), the horizontal asymptote y = 0 turns vertical (x = 0), and domain trades places perfectly with range.",
+      "id_text": "Titik (0, 1) bercermin menjadi (1, 0), asimtot datar y = 0 berubah tegak (x = 0), dan domain bertukar tempat sempurna dengan range."
+    },
+    {
+      "id": 15,
+      "scene": 6,
+      "start": 125.672,
+      "end": 135.822,
+      "en": "In Cambridge A-Level math, logarithms also straighten curved data y = Abˣ into ln y = ln A + (ln b)x, revealing constants from gradient and intercept.",
+      "id_text": "Dalam Cambridge A-Level, logaritma juga meluruskan data melengkung y = Abˣ menjadi garis lurus ln y = ln A + (ln b)x, menyingkap konstanta dari gradien & titik potong.",
+      "scene_en": "6. Linearisation & OSN",
+      "scene_id": "6. Linearisasi & OSN"
+    },
+    {
+      "id": 16,
+      "scene": 6,
+      "start": 136.272,
+      "end": 144.936,
+      "en": "Now explore the 3 interactive laboratories below, test your intuition, and take these foundations all the way to the OSN Mathematics Olympiad.",
+      "id_text": "Sekarang jelajahi 3 laboratorium interaktif di bawah, uji intuisimu, dan bawa fondasi ini melesat menuju OSN Matematika."
+    }
+  ]
+}

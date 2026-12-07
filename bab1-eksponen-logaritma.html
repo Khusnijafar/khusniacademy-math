@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 <script>try{if(localStorage.getItem("kam-tema")==="gelap")document.documentElement.setAttribute("data-tema","gelap");var _p=new URLSearchParams(location.search).get("lang"),_b=_p==="en"||_p==="id"?_p:localStorage.getItem("kam-bahasa");if(_b==="en"){document.documentElement.lang="en";document.documentElement.setAttribute("data-bahasa","en");document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending");},450);}}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=20261207">
+<link rel="stylesheet" href="style.css?v=20261207b">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 </head>
 <body data-page="bab1">
@@ -101,6 +101,7 @@
     <aside class="lesson-nav" aria-label="Daftar isi Bab 1">
       <div class="lesson-nav-title" data-i18n="b1.tocTitle">Isi Bab 01 &middot; Kelas X</div>
       <a href="#pendahuluan" data-i18n="b1.toc1">1. Pendahuluan &amp; Notasi</a>
+      <a href="#video-penjelasan" data-i18n="b1.tocVid">&ensp;&#9654; Video Penjelasan (EN)</a>
       <a href="#eksponen" data-i18n="b1.toc2">2. Hukum Eksponen</a>
       <a href="#bentuk-akar" data-i18n="b1.toc3">3. Bentuk Akar &amp; Lab 1</a>
       <a href="#fungsi-eksponen" data-i18n="b1.toc4">4. Pertumbuhan &amp; Lab 2</a>
@@ -123,6 +124,62 @@
 
         <h2 data-i18n="b1.s1.h">1. Pendahuluan &amp; Jembatan Notasi Nasional &harr; Cambridge</h2>
         <p class="drop-cap" data-i18n="b1.s1.p1">Eksponen dan logaritma bukan dua bab yang terpisah &mdash; keduanya adalah <strong>dua sisi dari satu koin yang sama</strong>. Eksponen menjawab pertanyaan <em>&ldquo;jika bilangan $a$ dikalikan berulang sebanyak $c$ kali, berapa hasilnya?&rdquo;</em> ($a^c = b$), sedangkan logaritma membalik pertanyaannya: <em>&ldquo;pangkat berapa yang membuat $a$ menghasilkan $b$?&rdquo;</em> ($\log_a b = c$). Hampir seluruh fenomena berlipat ganda di alam &mdash; pembelahan sel, bunga majemuk, peluruhan radioaktif, skala gempa, hingga kompleksitas algoritma komputer &mdash; berbicara dalam bahasa dua fungsi ini.</p>
+
+        <!-- VIDEO PENJELASAN BILINGUAL (ENGLISH AUDIO + CUSTOM ID/EN CAPTIONS) -->
+        <div class="video-theater reveal" id="video-penjelasan" data-video-theater>
+          <div class="vt-head">
+            <div class="vt-head-text">
+              <span class="widget-tag" data-i18n="b1.vid.tag">&#9654; Video Penjelasan &middot; Narasi Inggris &amp; Caption Kustom ID/EN</span>
+              <h3 data-i18n="b1.vid.h">Eksponen &amp; Logaritma: Bahasa Pertumbuhan &amp; Dualitas Invers</h3>
+              <p data-i18n="b1.vid.p">Tonton ringkasan visual berdurasi <strong>2 menit 26 detik</strong> dalam bahasa Inggris bergaya kuliah Cambridge. Atur caption sesukamu di bawah video: <strong>Bilingual (ID + EN)</strong>, <strong>Bahasa Indonesia</strong>, <strong>English</strong>, atau nonaktifkan.</p>
+            </div>
+          </div>
+
+          <div class="vt-toolbar" aria-label="Pengaturan caption video">
+            <div class="vt-ctrl-group">
+              <span class="vt-ctrl-lbl" data-i18n="b1.vid.capLbl">Caption:</span>
+              <div class="vt-pills" role="group">
+                <button type="button" class="vt-pill active" data-cap-mode="dual" data-i18n="b1.vid.mDual">ID + EN</button>
+                <button type="button" class="vt-pill" data-cap-mode="id">ID</button>
+                <button type="button" class="vt-pill" data-cap-mode="en">EN</button>
+                <button type="button" class="vt-pill" data-cap-mode="off" data-i18n="b1.vid.mOff">Off</button>
+              </div>
+            </div>
+            <div class="vt-ctrl-group">
+              <span class="vt-ctrl-lbl" data-i18n="b1.vid.posLbl">Tampilan:</span>
+              <div class="vt-pills" role="group">
+                <button type="button" class="vt-pill active" data-cap-pos="panel" data-i18n="b1.vid.posPanel">Panel</button>
+                <button type="button" class="vt-pill" data-cap-pos="overlay" data-i18n="b1.vid.posOver">Overlay</button>
+              </div>
+            </div>
+            <div class="vt-ctrl-group">
+              <span class="vt-ctrl-lbl" data-i18n="b1.vid.sizeLbl">Teks:</span>
+              <div class="vt-pills" role="group">
+                <button type="button" class="vt-pill" data-cap-size="sm">S</button>
+                <button type="button" class="vt-pill active" data-cap-size="md">M</button>
+                <button type="button" class="vt-pill" data-cap-size="lg">L</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="vt-stage" data-pos="panel" data-size="md">
+            <video id="bab1-video" class="vt-video" controls preload="metadata" playsinline poster="assets/bab1-video-poster.png">
+              <source src="assets/bab1-exponents-logarithms.mp4" type="video/mp4">
+              <track kind="subtitles" srclang="en" label="English" src="assets/captions-en.vtt">
+              <track kind="subtitles" srclang="id" label="Bahasa Indonesia" src="assets/captions-id.vtt">
+            </video>
+            <div class="vt-caption-box" id="vt-caption-box" aria-live="polite">
+              <p class="vt-cap-idle" data-i18n="b1.vid.idle">Tekan tombol Putar (&#9654;) &mdash; caption sinkron ID &amp; EN akan muncul otomatis di sini.</p>
+            </div>
+          </div>
+
+          <div class="vt-chapters" id="vt-chapters" aria-label="Lompat ke adegan video"></div>
+
+          <div class="vt-transcript-wrap">
+            <button type="button" class="vt-transcript-toggle" id="vt-transcript-toggle" aria-expanded="false" data-i18n="b1.vid.trBtn">Buka Transkrip Lengkap Bilingual (16 Segmen) &darr;</button>
+            <div class="vt-transcript-list" id="vt-transcript-list" hidden></div>
+          </div>
+        </div>
 
         <div class="box cambridge">
           <span class="box-label" data-i18n="b1.s1.objL">Capaian Pembelajaran (Nasional) &amp; Cambridge Objectives</span>
@@ -894,8 +951,8 @@
 
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
-<script src="i18n/common.js?v=20261206"></script>
-<script src="i18n/bab1.js?v=20261206"></script>
-<script src="script.js?v=20261206"></script>
+<script src="i18n/common.js?v=20261207b"></script>
+<script src="i18n/bab1.js?v=20261207b"></script>
+<script src="script.js?v=20261207b"></script>
 </body>
 </html>

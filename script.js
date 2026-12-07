@@ -113,6 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initOsnPlanner();
   initOsnArena();
   initChecklist();
+  initVideoTheater();
   initGlosarium();
   initKatex();
 });
@@ -1642,4 +1643,206 @@ function initGlosarium() {
   overlay.addEventListener('click', close);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && drawer.classList.contains('open')) close(); });
   window.addEventListener('ka:langchange', () => { if (drawer.classList.contains('open')) renderDrawer(); });
+}
+
+/* ==========================================================================
+   14. TEATER VIDEO PENJELASAN BILINGUAL (CUSTOM CAPTION ID / EN / DUAL)
+   ========================================================================== */
+function initVideoTheater() {
+  const theater = document.querySelector('[data-video-theater]');
+  if (!theater) return;
+  const video = document.getElementById('bab1-video');
+  const stage = theater.querySelector('.vt-stage');
+  const capBox = document.getElementById('vt-caption-box');
+  const chapWrap = document.getElementById('vt-chapters');
+  const trToggle = document.getElementById('vt-transcript-toggle');
+  const trList = document.getElementById('vt-transcript-list');
+  if (!video || !stage || !capBox) return;
+
+  const PREF_KEY = 'kam-video-cap-v1';
+  const pref = Object.assign({ mode: 'dual', pos: 'panel', size: 'md' }, KAStore.get(PREF_KEY, {}));
+
+  let data = null;
+  let activeCueId = -1;
+  let activeSceneId = -1;
+
+  function fmtMMSS(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function syncNativeTracks(isFullscreen) {
+    const tracks = video.textTracks;
+    if (!tracks) return;
+    for (let i = 0; i < tracks.length; i++) {
+      const tr = tracks[i];
+      if (!isFullscreen || pref.mode === 'off') {
+        tr.mode = 'hidden';
+      } else if (pref.mode === 'en') {
+        tr.mode = tr.language === 'en' ? 'showing' : 'hidden';
+      } else {
+        // Mode 'id' atau 'dual' pada native fullscreen menampilkan caption Bahasa Indonesia
+        tr.mode = tr.language === 'id' ? 'showing' : 'hidden';
+      }
+    }
+  }
+
+  function applyPrefs() {
+    KAStore.set(PREF_KEY, pref);
+    stage.setAttribute('data-pos', pref.pos);
+    stage.setAttribute('data-size', pref.size);
+    capBox.hidden = pref.mode === 'off';
+
+    theater.querySelectorAll('[data-cap-mode]').forEach(b => b.classList.toggle('active', b.dataset.capMode === pref.mode));
+    theater.querySelectorAll('[data-cap-pos]').forEach(b => b.classList.toggle('active', b.dataset.capPos === pref.pos));
+    theater.querySelectorAll('[data-cap-size]').forEach(b => b.classList.toggle('active', b.dataset.capSize === pref.size));
+
+    const fs = !!(document.fullscreenElement || document.webkitFullscreenElement);
+    syncNativeTracks(fs);
+    renderLiveCaption(true);
+  }
+
+  function renderLiveCaption(force) {
+    if (pref.mode === 'off') {
+      capBox.hidden = true;
+      return;
+    }
+    capBox.hidden = false;
+    const t = video.currentTime || 0;
+    const enUI = isEn();
+
+    if (!data || !data.cues) {
+      capBox.innerHTML = `<p class="vt-cap-idle">${enUI ? 'Press Play (&#9654;) &mdash; synchronized EN &amp; ID captions will appear live here.' : 'Tekan tombol Putar (&#9654;) &mdash; caption sinkron ID &amp; EN akan muncul otomatis di sini.'}</p>`;
+      return;
+    }
+
+    const cue = data.cues.find(c => t >= c.start && t <= c.end + 0.18) || null;
+    const newId = cue ? cue.id : 0;
+
+    // Perbarui adegan aktif
+    const sc = data.scenes.find(s => t >= s.start && t < s.end) || data.scenes[0];
+    if (sc && sc.scene !== activeSceneId) {
+      activeSceneId = sc.scene;
+      if (chapWrap) {
+        chapWrap.querySelectorAll('.vt-chap-btn').forEach(b => {
+          b.classList.toggle('active', Number(b.dataset.scene) === activeSceneId);
+        });
+      }
+    }
+
+    if (!force && newId === activeCueId) return;
+    activeCueId = newId;
+
+    if (trList) {
+      trList.querySelectorAll('.vt-tr-item').forEach(row => {
+        row.classList.toggle('active', Number(row.dataset.cueId) === activeCueId);
+      });
+    }
+
+    if (!cue) {
+      if (t < 0.65 && video.paused) {
+        capBox.innerHTML = `<p class="vt-cap-idle">${enUI ? 'Press Play (&#9654;) &mdash; synchronized EN &amp; ID captions will appear live here.' : 'Tekan tombol Putar (&#9654;) &mdash; caption sinkron ID &amp; EN akan muncul otomatis di sini.'}</p>`;
+      } else {
+        capBox.innerHTML = `<p class="vt-cap-idle">&hellip;</p>`;
+      }
+      return;
+    }
+
+    if (pref.mode === 'dual') {
+      capBox.innerHTML =
+        `<div class="vt-cap-line en"><span class="vt-cap-badge">EN</span><span>${cue.en}</span></div>` +
+        `<div class="vt-cap-line id"><span class="vt-cap-badge gold">ID</span><span>${cue.id_text}</span></div>`;
+    } else if (pref.mode === 'en') {
+      capBox.innerHTML =
+        `<div class="vt-cap-line en"><span class="vt-cap-badge">EN</span><span>${cue.en}</span></div>`;
+    } else if (pref.mode === 'id') {
+      capBox.innerHTML =
+        `<div class="vt-cap-line id"><span class="vt-cap-badge gold">ID</span><span>${cue.id_text}</span></div>`;
+    }
+  }
+
+  function renderChaptersAndTranscript() {
+    if (!data) return;
+    const enUI = isEn();
+
+    if (chapWrap) {
+      chapWrap.innerHTML = data.scenes.map(s => `
+        <button type="button" class="vt-chap-btn ${s.scene === activeSceneId ? 'active' : ''}" data-scene="${s.scene}" data-seek="${s.start}">
+          <span>${enUI ? s.en : s.id}</span>
+          <span class="vt-chap-time">${fmtMMSS(s.start)}</span>
+        </button>
+      `).join('');
+      chapWrap.querySelectorAll('[data-seek]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          video.currentTime = parseFloat(btn.dataset.seek) || 0;
+          video.play().catch(() => {});
+          renderLiveCaption(true);
+        });
+      });
+    }
+
+    if (trList) {
+      trList.innerHTML = data.cues.map(c => `
+        <button type="button" class="vt-tr-item ${c.id === activeCueId ? 'active' : ''}" data-cue-id="${c.id}" data-seek="${c.start}">
+          <span class="vt-tr-ts">${fmtMMSS(c.start)}</span>
+          <span>
+            <span class="vt-tr-en"><strong>EN:</strong> ${c.en}</span>
+            <span class="vt-tr-id"><strong>ID:</strong> ${c.id_text}</span>
+          </span>
+        </button>
+      `).join('');
+      trList.querySelectorAll('[data-seek]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          video.currentTime = parseFloat(btn.dataset.seek) || 0;
+          video.play().catch(() => {});
+          renderLiveCaption(true);
+        });
+      });
+    }
+  }
+
+  // Event listeners kontrol kustom
+  theater.querySelectorAll('[data-cap-mode]').forEach(btn => {
+    btn.addEventListener('click', () => { pref.mode = btn.dataset.capMode; applyPrefs(); });
+  });
+  theater.querySelectorAll('[data-cap-pos]').forEach(btn => {
+    btn.addEventListener('click', () => { pref.pos = btn.dataset.capPos; applyPrefs(); });
+  });
+  theater.querySelectorAll('[data-cap-size]').forEach(btn => {
+    btn.addEventListener('click', () => { pref.size = btn.dataset.capSize; applyPrefs(); });
+  });
+
+  if (trToggle && trList) {
+    trToggle.addEventListener('click', () => {
+      const willOpen = trList.hidden;
+      trList.hidden = !willOpen;
+      trToggle.setAttribute('aria-expanded', String(willOpen));
+    });
+  }
+
+  video.addEventListener('timeupdate', () => renderLiveCaption(false));
+  video.addEventListener('seeked', () => renderLiveCaption(true));
+  video.addEventListener('loadedmetadata', () => syncNativeTracks(false));
+  document.addEventListener('fullscreenchange', () => syncNativeTracks(!!document.fullscreenElement));
+  video.addEventListener('webkitbeginfullscreen', () => syncNativeTracks(true));
+  video.addEventListener('webkitendfullscreen', () => syncNativeTracks(false));
+
+  window.addEventListener('ka:langchange', () => {
+    renderChaptersAndTranscript();
+    renderLiveCaption(true);
+  });
+
+  // Muat metadata cue bilingual
+  fetch('assets/video-cues.json')
+    .then(r => r.json())
+    .then(json => {
+      data = json;
+      renderChaptersAndTranscript();
+      applyPrefs();
+    })
+    .catch(() => {
+      applyPrefs();
+    });
 }

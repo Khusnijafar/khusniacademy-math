@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:09.232
+Selamat datang di Khusni Academy. Eksponen dan logaritma bukan dua topik terpisah — keduanya adalah dua sisi dari satu koin matematika yang sama.
+
+2
+00:00:09.682 --> 00:00:19.600
+Eksponen bertanya: kalikan basis sebanyak c kali, berapa hasilnya? Logaritma membaliknya: pangkat berapakah yang menghasilkan bilangan tujuan kita?
+
+3
+00:00:20.450 --> 00:00:28.998
+Dalam pendekatan Cambridge, kita tidak menghafal aturan pangkat secara buta. Setiap hukum lahir dari satu prinsip: menjaga hukum penjumlahan pangkat tetap utuh.
+
+4
+00:00:29.448 --> 00:00:40.991
+Amati saat pangkat dua turun bertahap: 8, 4, 2 — membagi 2 di tiap langkah memaksa 2⁰ = 1, dan pangkat negatif menjadi kebalikannya (1/aⁿ).
+
+5
+00:00:41.441 --> 00:00:47.702
+Sedangkan pangkat pecahan menjembatani eksponen dengan bentuk akar, menghubungkan a^(1/n) langsung ke akar pangkat n dari a.
+
+6
+00:00:48.552 --> 00:00:54.787
+Beberapa akar, seperti √2, adalah bilangan irasional (surd) yang desimalnya tak pernah berhenti dan tak pernah berulang.
+
+7
+00:00:55.237 --> 00:01:04.017
+Alih-alih membulatkannya, matematika Cambridge mempertahankan nilai eksak — mengeluarkan faktor kuadrat dari √72 menjadi 6√2.
+
+8
+00:01:04.467 --> 00:01:11.576
+Saat bentuk akar berada di penyebut, mengalikannya dengan sekawan melenyapkan akar secara bersih lewat selisih dua kuadrat.
+
+9
+00:01:12.426 --> 00:01:18.999
+Saat variabel berpindah ke posisi pangkat, kita memasuki dunia pelipatgandaan cepat: pertumbuhan dan peluruhan eksponensial.
+
+10
+00:01:19.449 --> 00:01:29.018
+Bila basis lebih dari 1 (a > 1), kuantitas berlipat ganda cepat — dari pembelahan bakteri dan bunga majemuk hingga kertas dilipat 42 kali melampaui Bulan.
+
+11
+00:01:29.468 --> 00:01:38.607
+Ketika 0 < a < 1, kurva meluruh halus mendekati asimtot datar (y = 0), memodelkan waktu paruh radioaktif dan penyusutan aset.
+
+12
+00:01:39.457 --> 00:01:45.973
+Sekarang saksikan kebenaran visual paling elegan di bab ini: dualitas invers terhadap garis cermin y = x.
+
+13
+00:01:46.423 --> 00:01:56.398
+Karena logaritma membalik eksponen, mencerminkan setiap titik pada y = 2ˣ terhadap y = x langsung membentuk kurva y = log₂(x).
+
+14
+00:01:56.848 --> 00:02:04.822
+Titik (0, 1) bercermin menjadi (1, 0), asimtot datar y = 0 berubah tegak (x = 0), dan domain bertukar tempat sempurna dengan range.
+
+15
+00:02:05.672 --> 00:02:15.822
+Dalam Cambridge A-Level, logaritma juga meluruskan data melengkung y = Abˣ menjadi garis lurus ln y = ln A + (ln b)x, menyingkap konstanta dari gradien & titik potong.
+
+16
+00:02:16.272 --> 00:02:24.936
+Sekarang jelajahi 3 laboratorium interaktif di bawah, uji intuisimu, dan bawa fondasi ini melesat menuju OSN Matematika.

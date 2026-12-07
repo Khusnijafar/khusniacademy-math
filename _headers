@@ -14,3 +14,9 @@
 
 /i18n/*
   Cache-Control: public, max-age=3600, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=86400, must-revalidate
+
+/assets/*.vtt
+  Content-Type: text/vtt; charset=utf-8

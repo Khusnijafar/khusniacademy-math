@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:09.232
+Welcome to Khusni Academy. Exponents and logarithms are not two separate topics — they are two faces of the very same mathematical coin.
+
+2
+00:00:09.682 --> 00:00:19.600
+An exponent asks: multiply a base c times, what value do we get? A logarithm reverses that question: which exponent produces our target number?
+
+3
+00:00:20.450 --> 00:00:28.998
+In the Cambridge approach, we never memorize exponent rules blindly. Every law flows from one principle: keeping index addition unbroken.
+
+4
+00:00:29.448 --> 00:00:40.991
+Watch what happens as we step down powers of two: 8, 4, 2 — dividing by 2 each time forces 2⁰ = 1, and negative powers to become reciprocals.
+
+5
+00:00:41.441 --> 00:00:47.702
+And fractional powers bridge exponents with roots, linking a^(1/n) directly to the n-th root of a.
+
+6
+00:00:48.552 --> 00:00:54.787
+Some roots, like √2, are irrational surds whose decimals never terminate or repeat.
+
+7
+00:00:55.237 --> 00:01:04.017
+Rather than rounding them away, Cambridge mathematics preserves exact form — pulling square factors out of √72 to reveal 6√2.
+
+8
+00:01:04.467 --> 00:01:11.576
+And when a surd sits in a denominator, multiplying by its conjugate clears the root cleanly via a difference of two squares.
+
+9
+00:01:12.426 --> 00:01:18.999
+When the variable moves into the exponent, we enter the realm of rapid compounding: exponential growth and decay.
+
+10
+00:01:19.449 --> 00:01:29.018
+Whenever the base exceeds 1 (a > 1), quantities multiply relentlessly — from bacterial division and compound interest to folding paper 42 times past the Moon.
+
+11
+00:01:29.468 --> 00:01:38.607
+When 0 < a < 1, the curve decays smoothly toward a horizontal asymptote (y = 0), modeling radioactive half-life and depreciation.
+
+12
+00:01:39.457 --> 00:01:45.973
+Now behold the most elegant visual truth of this chapter: inverse duality across the mirror line y = x.
+
+13
+00:01:46.423 --> 00:01:56.398
+Because logarithms undo exponents, reflecting every point on y = 2ˣ across y = x traces the exact curve y = log₂(x).
+
+14
+00:01:56.848 --> 00:02:04.822
+(0, 1) reflects to (1, 0), the horizontal asymptote y = 0 turns vertical (x = 0), and domain trades places perfectly with range.
+
+15
+00:02:05.672 --> 00:02:15.822
+In Cambridge A-Level math, logarithms also straighten curved data y = Abˣ into ln y = ln A + (ln b)x, revealing constants from gradient and intercept.
+
+16
+00:02:16.272 --> 00:02:24.936
+Now explore the 3 interactive laboratories below, test your intuition, and take these foundations all the way to the OSN Mathematics Olympiad.
