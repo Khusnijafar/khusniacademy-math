@@ -114,6 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initOsnArena();
   initChecklist();
   initVideoTheater();
+  initLiteYouTube();
   initGlosarium();
   initKatex();
 });
@@ -1845,4 +1846,45 @@ function initVideoTheater() {
     .catch(() => {
       applyPrefs();
     });
+}
+
+/* ==========================================================================
+   15. LITE YOUTUBE EMBED (CAMBRIDGE & OSN VIDEO REFERENSI)
+   ========================================================================== */
+function initLiteYouTube() {
+  const cards = Array.from(document.querySelectorAll('.yt-ref-card[data-yt-id]'));
+  if (!cards.length) return;
+
+  cards.forEach(card => {
+    const vid = card.getAttribute('data-yt-id');
+    const title = card.getAttribute('data-yt-title') || 'YouTube Math Video';
+    const stage = card.querySelector('.yt-stage');
+    if (!vid || !stage) return;
+
+    function renderPoster() {
+      if (stage.dataset.loaded === '1') return;
+      const en = isEn();
+      stage.innerHTML = `
+        <button type="button" class="yt-poster-btn" aria-label="${(en ? 'Play video: ' : 'Putar video: ') + title.replace(/"/g, '&quot;')}">
+          <img class="yt-poster-img" src="https://i.ytimg.com/vi/${vid}/hqdefault.jpg" alt="${title.replace(/"/g, '&quot;')}" loading="lazy">
+          <span class="yt-poster-veil">
+            <span class="yt-play-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <span class="yt-play-hint">${en ? 'Play Video · CC Captions Available' : 'Putar Video · Subtitle CC Tersedia'}</span>
+          </span>
+        </button>
+      `;
+      const btn = stage.querySelector('.yt-poster-btn');
+      if (btn) {
+        btn.addEventListener('click', () => {
+          stage.dataset.loaded = '1';
+          stage.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&rel=0&cc_load_policy=1" title="${title.replace(/"/g, '&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+        });
+      }
+    }
+
+    renderPoster();
+    window.addEventListener('ka:langchange', renderPoster);
+  });
 }

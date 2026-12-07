@@ -89,6 +89,8 @@
     'b1.s2.w1': '<strong>$(a + b)^n \\neq a^n + b^n$:</strong> Exponents distribute over <em>products and quotients</em>, never sums! $(2 + 3)^2 = 25 \\neq 4 + 9 = 13$.',
     'b1.s2.w2': '<strong>$-3^2$ vs $(-3)^2$:</strong> Exponentiation binds tighter than unary negation: $-3^2 = -(3^2) = -9$, whereas $(-3)^2 = 9$.',
     'b1.s2.w3': '<strong>$(a^m)^n$ vs $a^{m^n}$:</strong> $(2^3)^2 = 2^6 = 64$, whereas $2^{3^2} = 2^9 = 512$ (power towers evaluate top-down!).',
+    'b1.yt2.badge': 'Cambridge IGCSE 0580 Reference &middot; English',
+    'b1.yt2.desc': 'Complete revision of every Cambridge IGCSE index law &mdash; zero, negative, and fractional indices alongside exam-style manipulation.',
 
     // Section 3
     'b1.s3.h': '3. Surds, Irrationality Proof &amp; Rationalising the Denominator',
@@ -105,6 +107,8 @@
     'b1.lab1.tag': 'Interactive Lab 01',
     'b1.lab1.h': 'Surd Simplifier &amp; Conjugate Rationaliser',
     'b1.lab1.p': 'Pick any integer $N$ to inspect its prime factorization and watch square pairs exit the radical visually, or switch to <strong>Conjugate Rationalisation</strong> to trace $(p+\\sqrt{q})(p-\\sqrt{q}) = p^2 - q$ step by step.',
+    'b1.yt3.badge': 'Cambridge IGCSE 0580 Reference &middot; English',
+    'b1.yt3.desc': 'Structured walkthrough aligned with the updated Cambridge 0580 syllabus on simplifying surds, surd algebra, and rationalising denominators.',
 
     // Section 4
     'b1.s4.h': '4. Exponential Functions, Growth &amp; Decay Modelling',
@@ -124,6 +128,8 @@
     'b1.lab2.tag': 'Interactive Lab 02',
     'b1.lab2.h': 'Exponential Growth &amp; Decay Laboratory',
     'b1.lab2.p': 'Explore real scenarios (Bacteria, Compound Interest, Carbon-14 Decay, Asset Depreciation, or $e^x$), adjust initial value $N_0$ and growth factor $a$, and scrub time $t$ to inspect doubling time ($T_2$) or half-life ($T_{1/2}$) live.',
+    'b1.yt4.badge': 'Cambridge IGCSE Reference &middot; English',
+    'b1.yt4.desc': 'Visual breakdown of population growth, compound interest, and exponential decay problems tailored to Cambridge IGCSE examinations.',
 
     // Section 5
     'b1.s5.h': '5. Logarithms: Inverse of Exponents, Proofs &amp; Cambridge Linearisation',
@@ -150,6 +156,10 @@
     'b1.t2.c4': 'Gradient ($m$) &amp; Intercept ($c$)',
     'b1.t2.r1c': '$\\ln y$ against $x$ (semi-log)',
     'b1.t2.r2c': '$\\lg y$ against $\\lg x$ (log-log)',
+    'b1.yt5a.badge': 'Cambridge A-Level 9709 &middot; Pure 2 &amp; 3',
+    'b1.yt5a.desc': 'Comprehensive walkthrough of logarithm definitions, product/quotient/power rules, change of base, and solving exponential equations.',
+    'b1.yt5b.badge': 'Cambridge A-Level 9709 &middot; Linearisation',
+    'b1.yt5b.desc': 'Step-by-step Cambridge past-paper tutorial converting $y = Ab^x$ into straight-line form to extract constants from gradient and intercept.',
 
     // Section 6
     'b1.s6.h': '6. Graph Duality of $y = a^x$ and $y = \\log_a x$',
@@ -157,6 +167,8 @@
     'b1.lab3.tag': 'Interactive Lab 03 &middot; Signature Lab',
     'b1.lab3.h': 'Duality Lab: $y = a^x$ &amp; $y = \\log_a x$',
     'b1.lab3.p': 'Adjust <strong>base $a$</strong> and probe point $x_0$ to watch $(x_0, a^{x_0})$ reflect perpendicularly across $y = x$ to $(a^{x_0}, x_0)$. Try the <strong>$a = 0.5$</strong> preset and see both curves intersect right ON $y = x$!',
+    'b1.yt6.badge': 'Graphing Reference &middot; English (Eddie Woo)',
+    'b1.yt6.desc': 'Crystal-clear classroom explanation of fundamental $y = a^x$ curves, asymptotes, and inverse reflection symmetry of $y = \\log_a x$ across $y = x$.',
 
     // Section 7
     'b1.s7.h': '7. Olympiad Bridge: OSN Mathematics from Chapter 1',
@@ -167,6 +179,8 @@
     'b1.s7.l3': '<strong>Legendre’s Formula ($v_p(n!)$):</strong> The exact power of prime $p$ dividing $n!$ is $\\sum_{k \\ge 1} \\left\\lfloor \\dfrac{n}{p^k} \\right\\rfloor$ &mdash; the key to counting trailing zeros of $n!$.',
     'b1.s7.l4': '<strong>AM–GM on Exponentials:</strong> Since $a^x &gt; 0$, $a^x + a^{-x} \\ge 2\\sqrt{a^x \\cdot a^{-x}} = 2$ holds for all real $x$, with equality only at $x = 0$.',
     'b1.s7.more': 'Continue full proof training in the OSN Mathematics Hub &rarr;',
+    'b1.yt7.badge': 'Conceptual &amp; Olympiad Enrichment &middot; 3Blue1Brown',
+    'b1.yt7.desc': 'An elegant visual insight uniting powers, roots, and logarithms into one symmetric triangle &mdash; essential viewing before Olympiad algebra.',
 
     // Section 8
     'b1.s8.h': '8. Structured Worked Walkthroughs (National, Cambridge &amp; OSN)',

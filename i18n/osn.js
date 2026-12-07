@@ -40,6 +40,18 @@
     'osn.p4.p': 'Counting &amp; bijections, <strong>Pigeonhole Principle</strong>, inclusion–exclusion, <strong>invariants &amp; monovariants</strong>, extremal principle, strategic games, and introductory graph theory.',
     'osn.p4.t': '<span>Pigeonhole</span><span>Invariants</span><span>Extremal</span><span>Graph Theory</span>',
 
+    'osn.vid.eye': '&#9654; Curated Video Lectures &middot; English',
+    'osn.vid.h': 'Olympiad Video References Across All 4 OSN Pillars',
+    'osn.vid.p': 'One world-class English lecture for each Olympiad pillar (AoPS, Numberphile, AMC Geometry &amp; Mathologer) &mdash; click to play inline with CC captions.',
+    'osn.yt1.b': 'Pillar 1 &middot; Algebra (AoPS)',
+    'osn.yt1.d': 'Official AM–GM Inequality introduction by the founder of AoPS: proving the arithmetic–geometric mean bound and equality conditions.',
+    'osn.yt2.b': 'Pillar 2 &middot; Number Theory (Numberphile)',
+    'osn.yt2.d': 'Engaging exploration of Fermat’s Little Theorem ($a^{p-1} \\equiv 1 \\pmod p$), primality testing, and modular arithmetic.',
+    'osn.yt3.b': 'Pillar 3 &middot; Geometry (AMC 10/12)',
+    'osn.yt3.d': 'Structured lecture on inscribed angles, cyclic quadrilaterals, and Power of a Point &mdash; the backbone of Olympiad Geometry.',
+    'osn.yt4.b': 'Pillar 4 &middot; Combinatorics (Mathologer)',
+    'osn.yt4.d': 'Seven stunning proofs built on Dirichlet’s Pigeonhole Principle, from introductory combinatorics to surprising gems.',
+
     'osn.rm.eye': 'Official Puspresnas Selection Ladder',
     'osn.rm.h2': 'Pathway from School to the IMO',
     'osn.rm.p': 'Understand each stage’s format so your preparation matches reality &mdash; OSN-K rewards crisp numerical accuracy, while OSN-P and Nationals demand airtight written proofs.',
