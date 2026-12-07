@@ -1,7 +1,7 @@
 // ==========================================================================
 // KHUSNI ACADEMY · MATEMATIKA — i18n/common.js
 // Terjemahan antarmuka bersama (ID <-> EN), metadata halaman, dan
-// Kamus Istilah Matematika Bilingual (56 istilah Nasional <-> Cambridge <-> OSN).
+// Kamus Istilah Matematika Bilingual (72 istilah Nasional <-> Cambridge <-> OSN).
 // ==========================================================================
 
 (function () {
@@ -17,6 +17,7 @@
     'nav.materi': 'Curriculum',
     'nav.avail': 'Grade X (Phase E) &mdash; Available Now',
     'nav.ch01': '<strong>Ch. 01 &middot; Exponents &amp; Logarithms</strong><em>Laws of indices, surds, exponential growth/decay &amp; logarithms + 3 Labs</em>',
+    'nav.ch02': '<strong>Ch. 02 &middot; Sequences &amp; Series</strong><em>Arithmetic, geometric, sum to infinity, sigma notation &amp; telescoping + 3 Labs</em>',
     'nav.soonLabel': 'Next Phases (Grade X)',
     'nav.ch02Soon': 'Ch. 02 &middot; Sequences &amp; Series <i>Soon</i>',
     'nav.ch03Soon': 'Ch. 03 &middot; Vectors &amp; Operations <i>Soon</i>',
@@ -48,6 +49,7 @@
     'foot.desc': 'A free bilingual High School Mathematics portal blending Indonesia’s National Curriculum with Cambridge rigor and Math Olympiad (OSN) preparation &mdash; crafted with proofs, history, and interactive visual labs.',
     'foot.col1': 'High School Curriculum',
     'foot.ch01': 'Ch. 01 (Grade X) &middot; Exponents &amp; Logarithms',
+    'foot.ch02': 'Ch. 02 (Grade X) &middot; Sequences &amp; Series',
     'foot.ch02Soon': 'Ch. 02 (Grade X) &middot; Sequences &amp; Series (Soon)',
     'foot.ch03Soon': 'Ch. 03 (Grade X) &middot; Vectors &amp; Trigonometry (Soon)',
     'foot.xiSoon': 'Grades XI &amp; XII &middot; Upcoming Phases',
@@ -71,6 +73,10 @@
       title: 'Grade X Ch. 01: Exponents & Logarithms (National · Cambridge) | Khusni Academy',
       desc: 'Complete Grade 10 Exponents & Logarithms lesson with first-principles proofs, surds & rationalisation, exponential growth/decay, Cambridge linearisation, 3 interactive labs, and 24 tiered questions.'
     },
+    bab2: {
+      title: 'Grade X Ch. 02: Sequences & Series (National · Cambridge) | Khusni Academy',
+      desc: 'Complete Grade 10 Sequences & Series lesson (National Curriculum · Cambridge IGCSE 0580 / Add Math 0606 / AS Level 9709 Pure 1): AP, GP, convergent sum to infinity, sigma notation, 3 interactive labs, 7 Cambridge videos, and 24 tiered questions.'
+    },
     osn: {
       title: 'OSN Mathematics Hub (OSN-K to IMO) — Strategy, Planner & Proof Arena | Khusni Academy',
       desc: 'Complete Indonesian National Math Olympiad (OSN) roadmap: 4 core pillars, interactive study planner, medalist bookshelf, 8 proof problems with progressive hints, and readiness checklist.'
@@ -81,7 +87,7 @@
     }
   };
 
-  // 56 Istilah Inti Matematika Bilingual (Kurikulum Nasional <-> Cambridge <-> OSN)
+  // 72 Istilah Inti Matematika Bilingual (Kurikulum Nasional <-> Cambridge <-> OSN)
   window.KA_GLOSARIUM = [
     // --- EKSPONEN / INDICES ---
     { cat: 'eksponen', id: 'Eksponen / Pangkat', en: 'Exponent / Index / Power', sym: 'aⁿ',
@@ -261,6 +267,56 @@
       noteEn: 'Exact one-to-one pairing between two sets proving they have identical cardinality.' },
     { cat: 'osn', id: 'Deret / Produk Teleskopik', en: 'Telescoping Sum / Product', sym: 'Σ (a_k − a_{k+1})',
       noteId: 'Penjumlahan atau perkalian panjang di mana suku-suku tengah saling meniadakan, menyisakan ujung saja.',
-      noteEn: 'Long sum or product where intermediate terms cancel pairwise, leaving only boundary terms.' }
+      noteEn: 'Long sum or product where intermediate terms cancel pairwise, leaving only boundary terms.' },
+
+    // --- BARISAN & DERET / SEQUENCES & SERIES (16 istilah Bab 2) ---
+    { cat: 'barisan', id: 'Barisan', en: 'Sequence / Progression', sym: 'u₁, u₂, u₃, …',
+      noteId: 'Daftar terurut bilangan menurut aturan tertentu yang dipisahkan koma; fungsi dari bilangan asli ke bilangan real.',
+      noteEn: 'An ordered list of numbers following a rule, separated by commas; a function on positive integers.' },
+    { cat: 'barisan', id: 'Deret', en: 'Series', sym: 'u₁ + u₂ + … + uₙ',
+      noteId: 'Hasil penjumlahan beruntun dari suku-suku suatu barisan bilangan.',
+      noteEn: 'The sum of the consecutive terms of a sequence.' },
+    { cat: 'barisan', id: 'Barisan Aritmetika', en: 'Arithmetic Progression (AP)', sym: 'uₙ = a + (n−1)d',
+      noteId: 'Barisan dengan selisih (beda) tetap antar dua suku berurutan; pertumbuhan bersifat linear.',
+      noteEn: 'A sequence with a constant common difference between consecutive terms; linear growth.' },
+    { cat: 'barisan', id: 'Beda (Selisih Tetap)', en: 'Common Difference', sym: 'd (atau b) = uₙ₊₁ − uₙ',
+      noteId: 'Konstanta penjumlahan tetap pada AP; ditulis b di buku Indonesia dan d di Cambridge 0606/9709.',
+      noteEn: 'Constant step added between consecutive terms in an AP; written d in Cambridge syllabuses.' },
+    { cat: 'barisan', id: 'Barisan Geometri', en: 'Geometric Progression (GP)', sym: 'uₙ = a · r^(n−1)',
+      noteId: 'Barisan dengan pengali (rasio) tetap antar suku berurutan; versi diskrit dari fungsi eksponen.',
+      noteEn: 'A sequence with a constant multiplicative ratio between consecutive terms; discrete exponential.' },
+    { cat: 'barisan', id: 'Rasio (Pengali Tetap)', en: 'Common Ratio', sym: 'r = uₙ₊₁ / uₙ',
+      noteId: 'Faktor pengali tetap antar suku GP; bila r < 0 maka tanda suku-suku berganti-ganti.',
+      noteEn: 'Constant multiplier between successive GP terms; when r < 0, terms alternate in sign.' },
+    { cat: 'barisan', id: 'Jumlah Parsial ke-n', en: 'nth Partial Sum', sym: 'Sₙ = Σ_{k=1}^n u_k',
+      noteId: 'Total penjumlahan n suku pertama suatu deret; digunakan untuk memulihkan uₙ = Sₙ − Sₙ₋₁.',
+      noteEn: 'The sum of the first n terms of a series; allows recovering uₙ = Sₙ − Sₙ₋₁.' },
+    { cat: 'barisan', id: 'Deret Tak Hingga Konvergen', en: 'Convergent Infinite Series', sym: 'S∞ = a/(1−r), |r| < 1',
+      noteId: 'Deret tak hingga yang jumlah parsialnya mendekati satu nilai real berhingga (untuk GP syaratnya |r| < 1).',
+      noteEn: 'An infinite series whose partial sums approach a finite real limit (for GP, strictly |r| < 1).' },
+    { cat: 'barisan', id: 'Deret Divergen', en: 'Divergent Series', sym: '|r| ≥ 1 (tak berlimit)',
+      noteId: 'Deret yang jumlah parsialnya meledak ke ±∞ atau terus berosilasi tanpa batas tunggal.',
+      noteEn: 'A series whose partial sums grow without bound or oscillate indefinitely without a limit.' },
+    { cat: 'barisan', id: 'Notasi Sigma', en: 'Sigma Notation', sym: 'Σ_{k=m}^n f(k)',
+      noteId: 'Simbol ringkas standar Cambridge AS Level untuk menuliskan penjumlahan berindeks dari k = m hingga n.',
+      noteEn: 'Compact notation for indexed sums from lower bound k = m to upper bound n.' },
+    { cat: 'barisan', id: 'Relasi Rekursif', en: 'Recurrence Relation', sym: 'uₙ₊₁ = f(uₙ)',
+      noteId: 'Aturan yang mendefinisikan suku berikutnya berdasarkan satu atau beberapa suku sebelumnya.',
+      noteEn: 'Rule defining each term of a sequence as a function of one or more preceding terms.' },
+    { cat: 'barisan', id: 'Pemulihan Suku dari Sₙ', en: 'Recovering uₙ from Sₙ', sym: 'uₙ = Sₙ − Sₙ₋₁ (n ≥ 2)',
+      noteId: 'Identitas universal untuk menemukan rumus suku ke-n jika diketahui rumus jumlah Sₙ; selalu uji n = 1!',
+      noteEn: 'Universal identity for finding the nth term from the sum formula; always verify u₁ = S₁!' },
+    { cat: 'barisan', id: 'Rata-rata Aritmetika & Geometri', en: 'Arithmetic & Geometric Mean', sym: '(p+r)/2 & √(pr)',
+      noteId: 'Suku tengah tiga suku AP adalah (p+r)/2, sedangkan suku tengah tiga suku GP positif adalah √(pr).',
+      noteEn: 'The middle of three AP terms is (p+r)/2; the middle of three positive GP terms is √(pr).' },
+    { cat: 'barisan', id: 'Deret Aritmetika-Geometri (AGP)', en: 'Arithmetico-Geometric Series', sym: 'Σ k · r^k',
+      noteId: 'Deret campuran perkalian suku AP dan GP; diselesaikan dengan teknik geser-dan-kurangkan (S − rS).',
+      noteEn: 'Hybrid series multiplying AP and GP terms; evaluated via shift-and-subtract (S − rS).' },
+    { cat: 'barisan', id: 'Barisan Fibonacci', en: 'Fibonacci Sequence', sym: 'Fₙ = Fₙ₋₁ + Fₙ₋₂',
+      noteId: 'Barisan rekursif 1, 1, 2, 3, 5, 8, 13, … di mana tiap suku adalah jumlah dua suku sebelumnya.',
+      noteEn: 'Recursive sequence 1, 1, 2, 3, 5, 8, 13, … where every term is the sum of the two before it.' },
+    { cat: 'barisan', id: 'Rasio Emas', en: 'Golden Ratio (φ)', sym: 'φ = (1 + √5)/2 ≈ 1.618',
+      noteId: 'Limit rasio dua suku Fibonacci berurutan Fₙ₊₁ / Fₙ saat n → ∞; akar positif φ² = φ + 1.',
+      noteEn: 'Limit of consecutive Fibonacci ratios Fₙ₊₁ / Fₙ as n → ∞; positive root of φ² = φ + 1.' }
   ];
 })();

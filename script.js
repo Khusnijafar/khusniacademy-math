@@ -1,9 +1,9 @@
 // ==========================================================================
 // KHUSNI ACADEMY · MATEMATIKA SMA — script.js
-// Mesin bilingual ID/EN + KaTeX, tema terang/gelap, Kamus Istilah 56 entri,
-// navigasi & scrollspy, 3 Laboratorium Matematika Interaktif (Bentuk Akar,
-// Pertumbuhan/Peluruhan, Dualitas a^x & log_a x), Kuis 4 Tingkat, serta
-// OSN Study Planner, Arena Pembuktian, dan Checklist Kesiapan.
+// Mesin bilingual ID/EN + KaTeX, tema terang/gelap, Kamus Istilah 72 entri,
+// navigasi & scrollspy, 6 Laboratorium Matematika Interaktif (Bab 1: Akar,
+// Eksponen, Dualitas; Bab 2: AP vs GP, S_∞ & Bola Memantul, Sigma & Teleskopik),
+// Kuis 4 Tingkat, serta OSN Study Planner, Arena Pembuktian, dan Checklist.
 // ==========================================================================
 
 'use strict';
@@ -110,6 +110,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initSurdLab();
   initExpModelLab();
   initExpLogDualityLab();
+  initApGpLab();
+  initInfSeriesLab();
+  initSigmaLab();
   initOsnPlanner();
   initOsnArena();
   initChecklist();
@@ -1534,7 +1537,7 @@ function initChecklist() {
 }
 
 /* ==========================================================================
-   13. KAMUS ISTILAH MATEMATIKA BILINGUAL (DRAWER 56 ENTITIES)
+   13. KAMUS ISTILAH MATEMATIKA BILINGUAL (DRAWER 72 ENTRIES)
    ========================================================================== */
 function initGlosarium() {
   const triggers = Array.from(document.querySelectorAll('.glos-btn'));
@@ -1559,6 +1562,7 @@ function initGlosarium() {
     { id: 'akar', idLbl: 'Bentuk Akar', enLbl: 'Surds' },
     { id: 'fungsi', idLbl: 'Fungsi', enLbl: 'Functions' },
     { id: 'logaritma', idLbl: 'Logaritma', enLbl: 'Logarithms' },
+    { id: 'barisan', idLbl: 'Barisan & Deret', enLbl: 'Sequences' },
     { id: 'cambridge', idLbl: 'Cambridge', enLbl: 'Cambridge' },
     { id: 'osn', idLbl: 'OSN MTK', enLbl: 'OSN Math' }
   ];
@@ -1887,4 +1891,959 @@ function initLiteYouTube() {
     renderPoster();
     window.addEventListener('ka:langchange', renderPoster);
   });
+}
+
+/* ==========================================================================
+   16. BAB 2 LAB 01: PERBANDINGAN BARISAN ARITMETIKA (AP) VS GEOMETRI (GP)
+   ========================================================================== */
+function initApGpLab() {
+  const mount = document.getElementById('mount-apgp');
+  if (!mount) return;
+
+  const PRESETS = {
+    linexp: { a: 2, d: 3, r: 1.5, n: 8 },
+    apdown: { a: 20, d: -3, r: 0.85, n: 9 },
+    altgp:  { a: 12, d: -2, r: -0.8, n: 10 },
+    convgp: { a: 16, d: -1.5, r: 0.6, n: 10 }
+  };
+
+  let curPreset = 'linexp';
+  let aVal = PRESETS.linexp.a;
+  let dVal = PRESETS.linexp.d;
+  let rVal = PRESETS.linexp.r;
+  let nVal = PRESETS.linexp.n;
+
+  function applyPreset(key) {
+    const p = PRESETS[key];
+    if (!p) return;
+    curPreset = key;
+    aVal = p.a; dVal = p.d; rVal = p.r; nVal = p.n;
+    buildUI();
+  }
+
+  function buildUI() {
+    const en = isEn();
+    const labels = en
+      ? { linexp: 'Linear vs Exponential', apdown: 'Decreasing AP (d < 0)', altgp: 'Alternating GP (r = −0.8)', convgp: 'Convergent GP (r = 0.6)' }
+      : { linexp: 'Linear vs Eksponensial', apdown: 'AP Menurun (d < 0)', altgp: 'GP Berganti Tanda (r = −0,8)', convgp: 'GP Konvergen (r = 0,6)' };
+
+    mount.innerHTML = `
+      <div class="preset-row">
+        ${Object.keys(PRESETS).map(k =>
+          `<button type="button" class="preset-btn ${curPreset === k ? 'active' : ''}" data-apgp="${k}">${labels[k]}</button>`
+        ).join('')}
+      </div>
+      <div class="lab-grid">
+        <div class="widget-canvas-wrap">
+          <canvas class="widget-canvas" id="apgp-canvas"></canvas>
+        </div>
+        <div class="lab-controls">
+          <div class="ctrl-group">
+            <div class="ctrl-top"><span class="ctrl-label">${en ? 'First Term a' : 'Suku Pertama a'}</span><span class="ctrl-val" id="ag-a-v">a = ${fmtNum(aVal, 1)}</span></div>
+            <input type="range" class="ctrl-range" id="ag-a" min="1" max="24" step="1" value="${aVal}">
+          </div>
+          <div class="ctrl-group">
+            <div class="ctrl-top"><span class="ctrl-label">${en ? 'Common Difference d (AP)' : 'Beda d (Aritmetika)'}</span><span class="ctrl-val" id="ag-d-v">d = ${fmtNum(dVal, 1)}</span></div>
+            <input type="range" class="ctrl-range" id="ag-d" min="-6" max="8" step="0.5" value="${dVal}">
+          </div>
+          <div class="ctrl-group">
+            <div class="ctrl-top"><span class="ctrl-label">${en ? 'Common Ratio r (GP)' : 'Rasio r (Geometri)'}</span><span class="ctrl-val" id="ag-r-v">r = ${fmtNum(rVal, 2)}</span></div>
+            <input type="range" class="ctrl-range" id="ag-r" min="-1.4" max="1.9" step="0.05" value="${rVal}">
+          </div>
+          <div class="ctrl-group">
+            <div class="ctrl-top"><span class="ctrl-label">${en ? 'Number of Terms n' : 'Banyak Suku n'}</span><span class="ctrl-val" id="ag-n-v">n = ${nVal}</span></div>
+            <input type="range" class="ctrl-range" id="ag-n" min="4" max="12" step="1" value="${nVal}">
+          </div>
+        </div>
+      </div>
+      <div class="readout" id="ag-readout"></div>
+      <div class="lab-steps" id="ag-terms"></div>
+    `;
+
+    mount.querySelectorAll('[data-apgp]').forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.apgp)));
+    document.getElementById('ag-a').addEventListener('input', e => { curPreset = ''; aVal = parseFloat(e.target.value); syncPresetBtns(); draw(); });
+    document.getElementById('ag-d').addEventListener('input', e => { curPreset = ''; dVal = parseFloat(e.target.value); syncPresetBtns(); draw(); });
+    document.getElementById('ag-r').addEventListener('input', e => { curPreset = ''; rVal = parseFloat(e.target.value); syncPresetBtns(); draw(); });
+    document.getElementById('ag-n').addEventListener('input', e => { curPreset = ''; nVal = parseInt(e.target.value, 10); syncPresetBtns(); draw(); });
+    draw();
+  }
+
+  function syncPresetBtns() {
+    mount.querySelectorAll('[data-apgp]').forEach(b => b.classList.toggle('active', b.dataset.apgp === curPreset));
+  }
+
+  function draw() {
+    const en = isEn();
+    const apTerms = [];
+    const gpTerms = [];
+    for (let k = 1; k <= nVal; k++) {
+      apTerms.push(aVal + (k - 1) * dVal);
+      gpTerms.push(aVal * Math.pow(rVal, k - 1));
+    }
+    const apLast = apTerms[nVal - 1];
+    const gpLast = gpTerms[nVal - 1];
+    const apSum = (nVal / 2) * (2 * aVal + (nVal - 1) * dVal);
+    const gpSum = Math.abs(rVal - 1) < 1e-6
+      ? nVal * aVal
+      : aVal * (Math.pow(rVal, nVal) - 1) / (rVal - 1);
+
+    const av = document.getElementById('ag-a-v');
+    const dv = document.getElementById('ag-d-v');
+    const rv = document.getElementById('ag-r-v');
+    const nv = document.getElementById('ag-n-v');
+    if (av) av.textContent = 'a = ' + fmtNum(aVal, 1);
+    if (dv) dv.textContent = 'd = ' + (dVal > 0 ? '+' : '') + fmtNum(dVal, 1);
+    if (rv) rv.textContent = 'r = ' + fmtNum(rVal, 2);
+    if (nv) nv.textContent = 'n = ' + nVal;
+
+    const ro = document.getElementById('ag-readout');
+    if (ro) {
+      ro.innerHTML = `
+        <div><span>${en ? `AP Term u<sub>${nVal}</sub>` : `Suku AP u<sub>${nVal}</sub>`}</span><strong>${fmtNum(apLast, 2)}</strong></div>
+        <div><span>${en ? `AP Sum S<sub>${nVal}</sub>` : `Deret AP S<sub>${nVal}</sub>`}</span><strong>${fmtNum(apSum, 2)}</strong></div>
+        <div><span>${en ? `GP Term v<sub>${nVal}</sub>` : `Suku GP v<sub>${nVal}</sub>`}</span><strong class="gold">${fmtNum(gpLast, 2)}</strong></div>
+        <div><span>${en ? `GP Sum S<sub>${nVal}</sub>` : `Deret GP S<sub>${nVal}</sub>`}</span><strong class="gold">${fmtNum(gpSum, 2)}</strong></div>
+      `;
+    }
+
+    const termsBox = document.getElementById('ag-terms');
+    if (termsBox) {
+      const showCnt = Math.min(6, nVal);
+      const apStr = apTerms.slice(0, showCnt).map(v => fmtNum(v, 1)).join(', ') + (nVal > showCnt ? ', …' : '');
+      const gpStr = gpTerms.slice(0, showCnt).map(v => fmtNum(v, 2)).join(', ') + (nVal > showCnt ? ', …' : '');
+      const gpStatus = Math.abs(rVal) < 1
+        ? (en ? 'Convergent GP (|r| < 1)' : 'GP Konvergen (|r| < 1)')
+        : (rVal < 0
+          ? (en ? 'Alternating Divergent GP' : 'GP Divergen Berganti Tanda')
+          : (Math.abs(rVal - 1) < 1e-6 ? (en ? 'Constant GP (r = 1)' : 'GP Konstan (r = 1)') : (en ? 'Exponentially Growing GP' : 'GP Tumbuh Eksponensial')));
+      const dSign = dVal >= 0 ? '+' : '';
+      termsBox.innerHTML = `
+        <div class="lab-steps-title">${en ? 'First Terms Comparison & Behaviour' : 'Perbandingan Suku Awal & Karakter Barisan'}</div>
+        <div style="font-family:var(--font-mono);font-size:0.84rem;line-height:1.75;">
+          <div><strong style="color:var(--signal);">AP (${dSign}${fmtNum(dVal, 1)}):</strong> ${apStr}</div>
+          <div><strong style="color:var(--medal);">GP (&times;${fmtNum(rVal, 2)}):</strong> ${gpStr} &nbsp;<span style="color:var(--chalk-mute);">[${gpStatus}]</span></div>
+        </div>
+      `;
+    }
+
+    const canvas = document.getElementById('apgp-canvas');
+    if (!canvas) return;
+    const W = 500, H = 315;
+    const ctx = setupCanvas(canvas, W, H);
+    const C = getThemeColors();
+
+    ctx.fillStyle = C.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const pad = { l: 54, r: 22, t: 36, b: 38 };
+    const pw = W - pad.l - pad.r;
+    const ph = H - pad.t - pad.b;
+
+    const allVals = apTerms.concat(gpTerms, [0]);
+    let yMin = Math.min.apply(null, allVals);
+    let yMax = Math.max.apply(null, allVals);
+    if (Math.abs(yMax - yMin) < 1e-3) { yMax += 5; yMin -= 5; }
+    const margin = (yMax - yMin) * 0.14;
+    yMax += margin;
+    yMin = yMin < 0 ? yMin - margin : Math.min(0, yMin);
+
+    const tx = k => pad.l + ((k - 1) / Math.max(1, nVal - 1)) * pw;
+    const ty = y => pad.t + ph - ((y - yMin) / (yMax - yMin)) * ph;
+    const y0Px = ty(0);
+
+    // Grid horizontal
+    ctx.strokeStyle = C.grid;
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 4; i++) {
+      const y = pad.t + (ph * i) / 4;
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      const yv = yMax - ((yMax - yMin) * i) / 4;
+      ctx.fillStyle = C.mute;
+      ctx.font = '500 10px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      const lbl = Math.abs(yv) >= 1000 ? yv.toExponential(1) : fmtNum(yv, Math.abs(yMax - yMin) < 12 ? 1 : 0);
+      ctx.fillText(lbl, pad.l - 7, y + 3.5);
+    }
+
+    // Sumbu y dan garis nol y = 0
+    ctx.strokeStyle = C.axis;
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, pad.t + ph);
+    ctx.moveTo(pad.l, y0Px); ctx.lineTo(W - pad.r, y0Px);
+    ctx.stroke();
+
+    // Ticks k = 1..n
+    ctx.fillStyle = C.mute;
+    ctx.font = '500 10px "JetBrains Mono", monospace';
+    ctx.textAlign = 'center';
+    for (let k = 1; k <= nVal; k++) {
+      ctx.fillText(String(k), tx(k), H - 18);
+    }
+    ctx.fillText(en ? 'Term index k' : 'Indeks suku k', pad.l + pw / 2, H - 4);
+
+    // Garis penghubung AP (putus-putus halus)
+    ctx.save();
+    ctx.setLineDash([4, 4]);
+    ctx.strokeStyle = C.signal;
+    ctx.globalAlpha = 0.55;
+    ctx.lineWidth = 1.6;
+    ctx.beginPath();
+    apTerms.forEach((val, idx) => {
+      const x = tx(idx + 1) - 3.5, y = ty(val);
+      if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+    ctx.restore();
+
+    // Garis penghubung GP (kontinu lembut)
+    ctx.save();
+    ctx.strokeStyle = C.medal;
+    ctx.globalAlpha = 0.6;
+    ctx.lineWidth = 1.8;
+    ctx.beginPath();
+    gpTerms.forEach((val, idx) => {
+      const x = tx(idx + 1) + 3.5, y = ty(val);
+      if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+    ctx.restore();
+
+    // Batang & titik AP (Navy, geser -3.5px) dan GP (Gold, geser +3.5px)
+    for (let i = 0; i < nVal; i++) {
+      const xAp = tx(i + 1) - 3.5;
+      const yAp = ty(apTerms[i]);
+      ctx.strokeStyle = C.signal;
+      ctx.lineWidth = 2.2;
+      ctx.beginPath(); ctx.moveTo(xAp, y0Px); ctx.lineTo(xAp, yAp); ctx.stroke();
+      ctx.beginPath(); ctx.arc(xAp, yAp, 4.4, 0, Math.PI * 2);
+      ctx.fillStyle = C.signal; ctx.fill();
+      ctx.lineWidth = 1.4; ctx.strokeStyle = C.bg; ctx.stroke();
+
+      const xGp = tx(i + 1) + 3.5;
+      const yGp = ty(gpTerms[i]);
+      ctx.strokeStyle = C.medal;
+      ctx.lineWidth = 2.2;
+      ctx.beginPath(); ctx.moveTo(xGp, y0Px); ctx.lineTo(xGp, yGp); ctx.stroke();
+      ctx.beginPath(); ctx.arc(xGp, yGp, 4.4, 0, Math.PI * 2);
+      ctx.fillStyle = C.medal; ctx.fill();
+      ctx.lineWidth = 1.4; ctx.strokeStyle = C.bg; ctx.stroke();
+    }
+
+    // Legenda atas
+    ctx.font = '700 10.5px "JetBrains Mono", monospace';
+    ctx.textAlign = 'left';
+    ctx.fillStyle = C.signal;
+    ctx.fillText(`● AP: a + (k-1)d`, pad.l + 4, 18);
+    ctx.fillStyle = C.medal;
+    ctx.fillText(`● GP: a·r^(k-1)`, pad.l + 150, 18);
+  }
+
+  buildUI();
+  window.addEventListener('ka:langchange', buildUI);
+  window.addEventListener('ka:themechange', draw);
+}
+
+/* ==========================================================================
+   17. BAB 2 LAB 02: KONVERGENSI S_∞ & SIMULATOR BOLA MEMANTUL
+   ========================================================================== */
+function initInfSeriesLab() {
+  const mount = document.getElementById('mount-infseries');
+  if (!mount) return;
+
+  let tab = 'conv'; // 'conv' | 'bounce'
+  // Tab 1 state
+  let aVal = 0.5;
+  let rVal = 0.5;
+  let convPreset = 'zeno';
+  // Tab 2 state
+  let h0Val = 12;
+  let rbVal = 0.75;
+  let bouncePreset = 'tennis';
+
+  const CONV_PRESETS = {
+    zeno: { a: 0.5, r: 0.5 },
+    third: { a: 1, r: 1 / 3 },
+    twothirds: { a: 1, r: 2 / 3 },
+    threeq: { a: 2, r: 0.75 },
+    diverge: { a: 1, r: 1.15 }
+  };
+
+  const BOUNCE_PRESETS = {
+    tennis: { h0: 12, r: 0.75 },
+    basket: { h0: 10, r: 2 / 3 },
+    superball: { h0: 8, r: 0.85 },
+    heavy: { h0: 16, r: 0.4 }
+  };
+
+  function buildUI() {
+    const en = isEn();
+    if (tab === 'conv') {
+      const labels = en
+        ? { zeno: 'Zeno (a=0.5, r=½)', third: 'r = ⅓', twothirds: 'r = ⅔', threeq: 'r = 0.75', diverge: 'Divergent (r = 1.15)' }
+        : { zeno: 'Zeno (a=0,5, r=½)', third: 'r = ⅓', twothirds: 'r = ⅔', threeq: 'r = 0,75', diverge: 'Divergen (r = 1,15)' };
+
+      mount.innerHTML = `
+        <div class="lab-subtabs">
+          <button type="button" class="lab-subtab active" data-inftab="conv">${en ? '1. Sum to Infinity S∞ (|r| < 1)' : '1. Konvergensi S∞ (|r| < 1)'}</button>
+          <button type="button" class="lab-subtab" data-inftab="bounce">${en ? '2. Bouncing Ball Simulator' : '2. Simulator Bola Memantul'}</button>
+        </div>
+        <div class="preset-row">
+          ${Object.keys(CONV_PRESETS).map(k =>
+            `<button type="button" class="preset-btn ${convPreset === k ? 'active' : ''}" data-cpre="${k}">${labels[k]}</button>`
+          ).join('')}
+        </div>
+        <div class="lab-grid">
+          <div class="widget-canvas-wrap">
+            <canvas class="widget-canvas" id="inf-canvas"></canvas>
+          </div>
+          <div class="lab-controls">
+            <div class="ctrl-group">
+              <div class="ctrl-top"><span class="ctrl-label">${en ? 'First Term a' : 'Suku Pertama a'}</span><span class="ctrl-val" id="inf-a-v">a = ${fmtNum(aVal, 2)}</span></div>
+              <input type="range" class="ctrl-range" id="inf-a" min="0.5" max="10" step="0.5" value="${aVal}">
+            </div>
+            <div class="ctrl-group">
+              <div class="ctrl-top"><span class="ctrl-label">${en ? 'Common Ratio r' : 'Rasio r'}</span><span class="ctrl-val" id="inf-r-v">r = ${fmtNum(rVal, 3)}</span></div>
+              <input type="range" class="ctrl-range" id="inf-r" min="0.15" max="1.25" step="0.05" value="${Math.min(1.25, Math.max(0.15, rVal))}">
+            </div>
+            <div class="readout" id="inf-readout"></div>
+          </div>
+        </div>
+      `;
+
+      mount.querySelectorAll('[data-cpre]').forEach(b => b.addEventListener('click', () => {
+        convPreset = b.dataset.cpre;
+        aVal = CONV_PRESETS[convPreset].a;
+        rVal = CONV_PRESETS[convPreset].r;
+        buildUI();
+      }));
+      document.getElementById('inf-a').addEventListener('input', e => { convPreset = ''; aVal = parseFloat(e.target.value); syncConvBtns(); drawConv(); });
+      document.getElementById('inf-r').addEventListener('input', e => { convPreset = ''; rVal = parseFloat(e.target.value); syncConvBtns(); drawConv(); });
+      drawConv();
+    } else {
+      const bLabels = en
+        ? { tennis: 'Tennis (h₀=12, r=¾)', basket: 'Basket (h₀=10, r=⅔)', superball: 'Superball (h₀=8, r=0.85)', heavy: 'Heavy (h₀=16, r=0.4)' }
+        : { tennis: 'Tenis (h₀=12, r=¾)', basket: 'Basket (h₀=10, r=⅔)', superball: 'Bola Super (h₀=8, r=0,85)', heavy: 'Bola Berat (h₀=16, r=0,4)' };
+
+      mount.innerHTML = `
+        <div class="lab-subtabs">
+          <button type="button" class="lab-subtab" data-inftab="conv">${en ? '1. Sum to Infinity S∞ (|r| < 1)' : '1. Konvergensi S∞ (|r| < 1)'}</button>
+          <button type="button" class="lab-subtab active" data-inftab="bounce">${en ? '2. Bouncing Ball Simulator' : '2. Simulator Bola Memantul'}</button>
+        </div>
+        <div class="preset-row">
+          ${Object.keys(BOUNCE_PRESETS).map(k =>
+            `<button type="button" class="preset-btn ${bouncePreset === k ? 'active' : ''}" data-bpre="${k}">${bLabels[k]}</button>`
+          ).join('')}
+        </div>
+        <div class="lab-grid">
+          <div class="widget-canvas-wrap">
+            <canvas class="widget-canvas" id="bounce-canvas"></canvas>
+          </div>
+          <div class="lab-controls">
+            <div class="ctrl-group">
+              <div class="ctrl-top"><span class="ctrl-label">${en ? 'Drop Height h₀ (m)' : 'Tinggi Jatuh h₀ (m)'}</span><span class="ctrl-val" id="bo-h-v">${fmtNum(h0Val, 0)} m</span></div>
+              <input type="range" class="ctrl-range" id="bo-h" min="2" max="24" step="1" value="${h0Val}">
+            </div>
+            <div class="ctrl-group">
+              <div class="ctrl-top"><span class="ctrl-label">${en ? 'Rebound Ratio r' : 'Rasio Pantulan r'}</span><span class="ctrl-val" id="bo-r-v">r = ${fmtNum(rbVal, 2)}</span></div>
+              <input type="range" class="ctrl-range" id="bo-r" min="0.25" max="0.85" step="0.05" value="${rbVal}">
+            </div>
+            <div class="readout" id="bo-readout"></div>
+          </div>
+        </div>
+        <div class="lab-steps" id="bo-formula"></div>
+      `;
+
+      mount.querySelectorAll('[data-bpre]').forEach(b => b.addEventListener('click', () => {
+        bouncePreset = b.dataset.bpre;
+        h0Val = BOUNCE_PRESETS[bouncePreset].h0;
+        rbVal = BOUNCE_PRESETS[bouncePreset].r;
+        buildUI();
+      }));
+      document.getElementById('bo-h').addEventListener('input', e => { bouncePreset = ''; h0Val = parseFloat(e.target.value); syncBounceBtns(); drawBounce(); });
+      document.getElementById('bo-r').addEventListener('input', e => { bouncePreset = ''; rbVal = parseFloat(e.target.value); syncBounceBtns(); drawBounce(); });
+      drawBounce();
+    }
+
+    mount.querySelectorAll('[data-inftab]').forEach(b => b.addEventListener('click', () => { tab = b.dataset.inftab; buildUI(); }));
+  }
+
+  function syncConvBtns() {
+    mount.querySelectorAll('[data-cpre]').forEach(b => b.classList.toggle('active', b.dataset.cpre === convPreset));
+  }
+  function syncBounceBtns() {
+    mount.querySelectorAll('[data-bpre]').forEach(b => b.classList.toggle('active', b.dataset.bpre === bouncePreset));
+  }
+
+  function drawConv() {
+    const en = isEn();
+    const conv = Math.abs(rVal) < 0.9999;
+    const sInf = conv ? aVal / (1 - rVal) : Infinity;
+    const N = 14;
+    const sums = [];
+    let acc = 0;
+    for (let k = 0; k < N; k++) {
+      acc += aVal * Math.pow(rVal, k);
+      sums.push(acc);
+    }
+    const s10 = sums[9];
+    const gap = conv ? Math.abs(sInf - s10) : Infinity;
+
+    const av = document.getElementById('inf-a-v');
+    const rv = document.getElementById('inf-r-v');
+    if (av) av.textContent = 'a = ' + fmtNum(aVal, 2);
+    if (rv) rv.textContent = 'r = ' + fmtNum(rVal, 3);
+
+    const ro = document.getElementById('inf-readout');
+    if (ro) {
+      ro.innerHTML = `
+        <div><span>${en ? 'Status' : 'Status Deret'}</span><strong class="${conv ? 'green' : 'claret'}">${conv ? (en ? 'Convergent (|r| < 1)' : 'Konvergen (|r| < 1)') : (en ? 'Divergent (|r| ≥ 1)' : 'Divergen (|r| ≥ 1)')}</strong></div>
+        <div><span>${en ? 'Exact Limit S∞' : 'Limit Eksak S∞'}</span><strong class="${conv ? 'gold' : 'claret'}">${conv ? fmtNum(sInf, 3) : '∞ (Diverges)'}</strong></div>
+        <div><span>${en ? 'Partial Sum S₁₀' : 'Jumlah Parsial S₁₀'}</span><strong>${fmtNum(s10, 3)}</strong></div>
+        <div><span>${en ? 'Remaining Gap' : 'Sisa Jarak ke S∞'}</span><strong>${conv ? fmtNum(gap, 4) : '—'}</strong></div>
+      `;
+    }
+
+    const canvas = document.getElementById('inf-canvas');
+    if (!canvas) return;
+    const W = 500, H = 315;
+    const ctx = setupCanvas(canvas, W, H);
+    const C = getThemeColors();
+
+    ctx.fillStyle = C.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Bagian atas: pita subdivisi geometris
+    const barX = 52, barY = 18, barW = W - 74, barH = 28;
+    ctx.fillStyle = C.paper;
+    ctx.strokeStyle = conv ? C.medal : C.claret;
+    ctx.lineWidth = 1.4;
+    ctx.fillRect(barX, barY, barW, barH);
+    ctx.strokeRect(barX, barY, barW, barH);
+
+    if (conv) {
+      const palette = [C.signal, C.medal, C.green, C.claret];
+      let curX = barX;
+      for (let k = 0; k < 8; k++) {
+        const term = aVal * Math.pow(rVal, k);
+        const w = (term / sInf) * barW;
+        if (w < 1.2) break;
+        ctx.fillStyle = palette[k % palette.length];
+        ctx.globalAlpha = Math.max(0.25, 0.85 - k * 0.08);
+        ctx.fillRect(curX, barY + 1, Math.max(1, w - 1), barH - 2);
+        ctx.globalAlpha = 1;
+        if (w >= 30) {
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '700 9.5px "JetBrains Mono", monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(`u${k + 1}`, curX + w / 2, barY + 18);
+        }
+        curX += w;
+      }
+      ctx.fillStyle = C.mute;
+      ctx.font = '600 9.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText(`S∞ = ${fmtNum(sInf, 2)}`, barX + barW, barY + barH + 13);
+    } else {
+      ctx.fillStyle = 'rgba(124, 45, 64, 0.14)';
+      ctx.fillRect(barX, barY, barW, barH);
+      ctx.fillStyle = C.claret;
+      ctx.font = '700 10.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(en ? 'DIVERGENT (|r| ≥ 1) — NO FINITE LIMIT S∞!' : 'DIVERGEN (|r| ≥ 1) — TIDAK ADA BATAS S∞!', barX + barW / 2, barY + 18);
+    }
+
+    // Grafik jumlah parsial S_1..S_14 di bawah pita
+    const pad = { l: 52, r: 22, t: 72, b: 36 };
+    const pw = W - pad.l - pad.r;
+    const ph = H - pad.t - pad.b;
+    const yMax = conv ? sInf * 1.15 : Math.max(sums[N - 1] * 1.1, aVal * 2);
+
+    const tx = k => pad.l + ((k - 1) / (N - 1)) * pw;
+    const ty = y => pad.t + ph - Math.min(1.04, y / yMax) * ph;
+
+    // Grid
+    ctx.strokeStyle = C.grid;
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 4; i++) {
+      const y = pad.t + (ph * i) / 4;
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      const yv = yMax * (1 - i / 4);
+      ctx.fillStyle = C.mute;
+      ctx.font = '500 10px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText(yv >= 1000 ? yv.toExponential(1) : fmtNum(yv, yMax < 10 ? 2 : 0), pad.l - 7, y + 3.5);
+    }
+
+    // Sumbu
+    ctx.strokeStyle = C.axis;
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, pad.t + ph);
+    ctx.lineTo(W - pad.r, pad.t + ph);
+    ctx.stroke();
+
+    // Ticks x
+    ctx.fillStyle = C.mute;
+    ctx.textAlign = 'center';
+    for (let k = 1; k <= N; k += 2) {
+      ctx.fillText(String(k), tx(k), H - 17);
+    }
+    ctx.fillText(en ? 'Partial sum index n (Sₙ)' : 'Indeks jumlah parsial n (Sₙ)', pad.l + pw / 2, H - 4);
+
+    // Garis asimtot S_inf jika konvergen
+    if (conv) {
+      const yLim = ty(sInf);
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = C.medal;
+      ctx.lineWidth = 1.8;
+      ctx.beginPath(); ctx.moveTo(pad.l, yLim); ctx.lineTo(W - pad.r, yLim); ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = C.medal;
+      ctx.font = '700 10.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText(`y = S∞ = a/(1−r) = ${fmtNum(sInf, 2)}`, W - pad.r - 4, yLim - 6);
+    }
+
+    // Kurva & titik S_n
+    ctx.strokeStyle = conv ? C.signal : C.claret;
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    sums.forEach((sv, idx) => {
+      const x = tx(idx + 1), y = ty(sv);
+      if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    sums.forEach((sv, idx) => {
+      ctx.beginPath();
+      ctx.arc(tx(idx + 1), ty(sv), 3.8, 0, Math.PI * 2);
+      ctx.fillStyle = conv ? C.signal : C.claret;
+      ctx.fill();
+      ctx.lineWidth = 1.3; ctx.strokeStyle = C.bg; ctx.stroke();
+    });
+  }
+
+  function drawBounce() {
+    const en = isEn();
+    const sDown = h0Val / (1 - rbVal);
+    const sUp = (h0Val * rbVal) / (1 - rbVal);
+    const sTotal = sDown + sUp;
+
+    const hv = document.getElementById('bo-h-v');
+    const rv = document.getElementById('bo-r-v');
+    if (hv) hv.textContent = fmtNum(h0Val, 0) + ' m';
+    if (rv) rv.textContent = 'r = ' + fmtNum(rbVal, 2);
+
+    const ro = document.getElementById('bo-readout');
+    if (ro) {
+      ro.innerHTML = `
+        <div><span>${en ? 'Downward Sum' : 'Lintasan Turun'}</span><strong>${fmtNum(sDown, 2)} m</strong></div>
+        <div><span>${en ? 'Upward Sum' : 'Lintasan Naik'}</span><strong>${fmtNum(sUp, 2)} m</strong></div>
+        <div><span>${en ? '1st Rebound h₁' : 'Pantulan ke-1 h₁'}</span><strong>${fmtNum(h0Val * rbVal, 2)} m</strong></div>
+        <div><span>${en ? 'Total Distance' : 'Lintasan Total'}</span><strong class="gold">${fmtNum(sTotal, 2)} m</strong></div>
+      `;
+    }
+
+    const fBox = document.getElementById('bo-formula');
+    if (fBox) {
+      fBox.innerHTML = `
+        <div class="lab-steps-title">${en ? 'Exact Infinite Series Decomposition' : 'Dekomposisi Deret Tak Hingga Eksak'}</div>
+        <div>
+          $$S_{\\text{${en ? 'total' : 'total'}}} = \\underbrace{\\frac{${fmtNum(h0Val, 0)}}{1 - ${fmtNum(rbVal, 2)}}}_{S_{\\text{${en ? 'down' : 'turun'}}} = ${fmtNum(sDown, 2)}} + \\underbrace{\\frac{${fmtNum(h0Val * rbVal, 2)}}{1 - ${fmtNum(rbVal, 2)}}}_{S_{\\text{${en ? 'up' : 'naik'}}} = ${fmtNum(sUp, 2)}} = ${fmtNum(h0Val, 0)} \\cdot \\frac{1 + ${fmtNum(rbVal, 2)}}{1 - ${fmtNum(rbVal, 2)}} = \\mathbf{${fmtNum(sTotal, 2)}\\text{ m}}$$
+        </div>
+      `;
+      renderMath(fBox);
+    }
+
+    const canvas = document.getElementById('bounce-canvas');
+    if (!canvas) return;
+    const W = 500, H = 300;
+    const ctx = setupCanvas(canvas, W, H);
+    const C = getThemeColors();
+
+    ctx.fillStyle = C.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const pad = { l: 48, r: 22, t: 28, b: 36 };
+    const pw = W - pad.l - pad.r;
+    const ph = H - pad.t - pad.b;
+    const floorY = pad.t + ph;
+
+    const ty = h => floorY - (h / (h0Val * 1.12)) * ph;
+
+    // Grid tinggi
+    ctx.strokeStyle = C.grid;
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 4; i++) {
+      const hvGrid = (h0Val * i) / 4;
+      const y = ty(hvGrid);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W - pad.r, y); ctx.stroke();
+      ctx.fillStyle = C.mute;
+      ctx.font = '500 10px "JetBrains Mono", monospace';
+      ctx.textAlign = 'right';
+      ctx.fillText(fmtNum(hvGrid, 0) + 'm', pad.l - 7, y + 3.5);
+    }
+
+    // Lantai
+    ctx.strokeStyle = C.axis;
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(pad.l, floorY); ctx.lineTo(W - pad.r, floorY); ctx.stroke();
+
+    // Hitung lebar horizontal proporsional sqrt(h) (fisika jatuh bebas!)
+    const bounces = 9;
+    const widths = [];
+    let totalW = 0.55; // jatuh awal
+    for (let k = 1; k <= bounces; k++) {
+      const wk = Math.pow(rbVal, k / 2);
+      widths.push(wk);
+      totalW += wk;
+    }
+    const scaleX = (pw * 0.94) / totalW;
+    let curX = pad.l + 10;
+
+    // Jatuh awal dari h0 (setengah parabola)
+    const dropW = 0.55 * scaleX;
+    ctx.strokeStyle = C.signal;
+    ctx.lineWidth = 2.6;
+    ctx.beginPath();
+    for (let s = 0; s <= 30; s++) {
+      const u = s / 30;
+      const x = curX + u * dropW;
+      const h = h0Val * (1 - u * u);
+      if (s === 0) ctx.moveTo(x, ty(h)); else ctx.lineTo(x, ty(h));
+    }
+    ctx.stroke();
+
+    // Bola di titik awal
+    ctx.beginPath(); ctx.arc(curX, ty(h0Val), 6, 0, Math.PI * 2);
+    ctx.fillStyle = C.signal; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = C.bg; ctx.stroke();
+    ctx.fillStyle = C.signal;
+    ctx.font = '700 10.5px "JetBrains Mono", monospace';
+    ctx.textAlign = 'left';
+    ctx.fillText(`h₀ = ${fmtNum(h0Val, 0)}m`, curX + 10, ty(h0Val) + 4);
+
+    curX += dropW;
+
+    // Lengkungan pantulan ke-1..9
+    for (let k = 1; k <= bounces; k++) {
+      const peak = h0Val * Math.pow(rbVal, k);
+      const w = widths[k - 1] * scaleX;
+
+      ctx.strokeStyle = k % 2 === 1 ? C.medal : C.signal;
+      ctx.lineWidth = Math.max(1.5, 2.5 - k * 0.14);
+      ctx.beginPath();
+      for (let s = 0; s <= 32; s++) {
+        const u = s / 32; // 0 -> 1
+        const x = curX + u * w;
+        const h = peak * 4 * u * (1 - u);
+        if (s === 0) ctx.moveTo(x, ty(h)); else ctx.lineTo(x, ty(h));
+      }
+      ctx.stroke();
+
+      // Titik puncak & label untuk 3 pantulan pertama
+      const midX = curX + w / 2;
+      const peakY = ty(peak);
+      ctx.beginPath(); ctx.arc(midX, peakY, 3.2, 0, Math.PI * 2);
+      ctx.fillStyle = C.medal; ctx.fill();
+      if (k <= 3) {
+        ctx.fillStyle = C.medal;
+        ctx.font = '600 9.5px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`h${k}=${fmtNum(peak, 1)}`, midX, peakY - 8);
+      }
+      curX += w;
+    }
+
+    ctx.fillStyle = C.mute;
+    ctx.font = '600 10px "JetBrains Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText(en ? 'Each bounce scales height by factor r (infinite geometric rebounds → rest)' : 'Tiap pantulan dikali rasio r (pantulan tak hingga → diam)', pad.l + pw / 2, H - 10);
+  }
+
+  buildUI();
+  window.addEventListener('ka:langchange', buildUI);
+  window.addEventListener('ka:themechange', () => { if (tab === 'conv') drawConv(); else drawBounce(); });
+}
+
+/* ==========================================================================
+   18. BAB 2 LAB 03: EKSPLORATOR NOTASI SIGMA (Σ) & PEMBATALAN TELESKOPIK
+   ========================================================================== */
+function initSigmaLab() {
+  const mount = document.getElementById('mount-sigma');
+  if (!mount) return;
+
+  let mode = 'gauss'; // 'gauss' | 'odd' | 'squares' | 'tele'
+  let nVal = 6;
+
+  function render() {
+    const en = isEn();
+    const presets = [
+      { id: 'gauss', lbl: en ? 'Gauss: Σ k' : 'Gauss: Σ k' },
+      { id: 'odd', lbl: en ? 'Odd: Σ (2k−1) = n²' : 'Ganjil: Σ (2k−1) = n²' },
+      { id: 'squares', lbl: en ? 'Squares: Σ k²' : 'Kuadrat: Σ k²' },
+      { id: 'tele', lbl: en ? 'Telescoping OSN' : 'Teleskopik OSN' }
+    ];
+
+    let exactStr = '', closedLatex = '', expandLatex = '', lastTerm = '';
+    if (mode === 'gauss') {
+      const val = (nVal * (nVal + 1)) / 2;
+      exactStr = String(val);
+      lastTerm = String(nVal);
+      const terms = [];
+      for (let k = 1; k <= nVal; k++) terms.push(String(k));
+      closedLatex = `\\frac{n(n+1)}{2}`;
+      expandLatex = `\\sum_{k=1}^{${nVal}} k = ${terms.join(' + ')} = \\frac{${nVal}(${nVal + 1})}{2} = \\mathbf{${val}}`;
+    } else if (mode === 'odd') {
+      const val = nVal * nVal;
+      exactStr = String(val);
+      lastTerm = String(2 * nVal - 1);
+      const terms = [];
+      for (let k = 1; k <= nVal; k++) terms.push(String(2 * k - 1));
+      closedLatex = `n^2`;
+      expandLatex = `\\sum_{k=1}^{${nVal}} (2k - 1) = ${terms.join(' + ')} = ${nVal}^2 = \\mathbf{${val}}`;
+    } else if (mode === 'squares') {
+      const val = (nVal * (nVal + 1) * (2 * nVal + 1)) / 6;
+      exactStr = String(val);
+      lastTerm = `${nVal}² = ${nVal * nVal}`;
+      const terms = [];
+      for (let k = 1; k <= nVal; k++) terms.push(`${k}^2`);
+      closedLatex = `\\frac{n(n+1)(2n+1)}{6}`;
+      expandLatex = `\\sum_{k=1}^{${nVal}} k^2 = ${terms.join(' + ')} = \\frac{${nVal}(${nVal + 1})(${2 * nVal + 1})}{6} = \\mathbf{${val}}`;
+    } else {
+      exactStr = `${nVal} / ${nVal + 1} (≈ ${fmtNum(nVal / (nVal + 1), 4)})`;
+      lastTerm = `1 / (${nVal}·${nVal + 1})`;
+      const show = Math.min(nVal, 4);
+      const pairs = [];
+      for (let k = 1; k <= show; k++) pairs.push(`\\left(\\frac{1}{${k}} - \\frac{1}{${k + 1}}\\right)`);
+      if (nVal > show) pairs.push(`\\dots + \\left(\\frac{1}{${nVal}} - \\frac{1}{${nVal + 1}}\\right)`);
+      closedLatex = `1 - \\frac{1}{n+1} = \\frac{n}{n+1}`;
+      expandLatex = `\\sum_{k=1}^{${nVal}} \\frac{1}{k(k+1)} = ${pairs.join(' + ')} = 1 - \\frac{1}{${nVal + 1}} = \\mathbf{\\frac{${nVal}}{${nVal + 1}}}`;
+    }
+
+    mount.innerHTML = `
+      <div class="preset-row">
+        ${presets.map(p =>
+          `<button type="button" class="preset-btn ${mode === p.id ? 'active' : ''}" data-sig="${p.id}">${p.lbl}</button>`
+        ).join('')}
+      </div>
+      <div class="lab-grid">
+        <div class="widget-canvas-wrap">
+          <canvas class="widget-canvas" id="sigma-canvas"></canvas>
+        </div>
+        <div class="lab-controls">
+          <div class="ctrl-group">
+            <div class="ctrl-top">
+              <span class="ctrl-label">${en ? 'Upper Limit n' : 'Batas Atas n'}</span>
+              <span class="ctrl-val">n = ${nVal}</span>
+            </div>
+            <input type="range" class="ctrl-range" id="sig-n" min="2" max="10" step="1" value="${nVal}">
+          </div>
+          <div class="readout">
+            <div><span>${en ? 'Terms Count' : 'Banyak Suku'}</span><strong>${nVal}</strong></div>
+            <div><span>${en ? 'Last Term f(n)' : 'Suku Terakhir f(n)'}</span><strong>${lastTerm}</strong></div>
+            <div><span>${en ? 'Exact Sum' : 'Nilai Eksak'}</span><strong class="gold">${exactStr}</strong></div>
+            <div><span>${en ? 'Closed Formula' : 'Rumus Tertutup'}</span><strong>$${closedLatex}$</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="lab-steps">
+        <div class="lab-steps-title">${en ? 'Live Expansion & Closed-Form Verification' : 'Ekspansi Sigma & Verifikasi Rumus Tertutup'}</div>
+        <div>$$${expandLatex}$$</div>
+      </div>
+    `;
+
+    mount.querySelectorAll('[data-sig]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.sig; render(); }));
+    const sl = document.getElementById('sig-n');
+    if (sl) sl.addEventListener('input', e => { nVal = parseInt(e.target.value, 10); render(); });
+    drawSigma(en);
+    renderMath(mount);
+  }
+
+  function drawSigma(en) {
+    const canvas = document.getElementById('sigma-canvas');
+    if (!canvas) return;
+    const W = 480, H = 280;
+    const ctx = setupCanvas(canvas, W, H);
+    const C = getThemeColors();
+
+    ctx.fillStyle = C.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    if (mode === 'gauss') {
+      // Visualisasi persegi panjang n x (n+1): tangga biru + kembaran emas terbalik
+      const cols = nVal + 1, rows = nVal;
+      const cell = Math.min(24, Math.floor(Math.min(340 / cols, 185 / rows)));
+      const gw = cols * cell, gh = rows * cell;
+      const ox = (W - gw) / 2, oy = 46;
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const isFirst = c <= r;
+          ctx.fillStyle = isFirst ? C.signal : C.medal;
+          ctx.globalAlpha = isFirst ? 0.86 : 0.32;
+          ctx.fillRect(ox + c * cell + 1, oy + r * cell + 1, cell - 2, cell - 2);
+          ctx.globalAlpha = 1;
+        }
+      }
+      ctx.strokeStyle = C.axis;
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(ox, oy, gw, gh);
+
+      ctx.fillStyle = C.signal;
+      ctx.font = '700 11.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(en ? `2 × (1+…+${nVal}) = ${nVal} × ${nVal + 1} rectangle` : `2 × (1+…+${nVal}) = persegi panjang ${nVal} × ${nVal + 1}`, W / 2, 26);
+      ctx.fillStyle = C.mute;
+      ctx.font = '600 10.5px "JetBrains Mono", monospace';
+      ctx.fillText(en ? `Blue staircase = half area = ${(nVal * (nVal + 1)) / 2} unit squares` : `Tangga biru = setengah luas = ${(nVal * (nVal + 1)) / 2} ubin satuan`, W / 2, oy + gh + 24);
+    } else if (mode === 'odd') {
+      // Visualisasi lapisan huruf-L membentuk persegi n x n
+      const cell = Math.min(24, Math.floor(195 / nVal));
+      const size = nVal * cell;
+      const ox = (W - size) / 2, oy = 42;
+      const palette = [C.signal, C.medal, C.green, C.claret];
+
+      for (let r = 0; r < nVal; r++) {
+        for (let c = 0; c < nVal; c++) {
+          const layer = Math.max(r, c);
+          ctx.fillStyle = palette[layer % palette.length];
+          ctx.globalAlpha = 0.25 + ((layer % 2) * 0.45);
+          ctx.fillRect(ox + c * cell + 1, oy + r * cell + 1, cell - 2, cell - 2);
+          ctx.globalAlpha = 1;
+        }
+      }
+      ctx.strokeStyle = C.signal;
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(ox, oy, size, size);
+
+      ctx.fillStyle = C.signal;
+      ctx.font = '700 11.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(en ? `Each L-layer adds (2k−1) tiles → ${nVal}×${nVal} square` : `Tiap lapisan L menambah (2k−1) ubin → persegi ${nVal}×${nVal}`, W / 2, 24);
+      ctx.fillStyle = C.mute;
+      ctx.font = '600 10.5px "JetBrains Mono", monospace';
+      ctx.fillText(`1 + 3 + … + ${2 * nVal - 1} = ${nVal}² = ${nVal * nVal}`, W / 2, oy + size + 24);
+    } else if (mode === 'squares') {
+      // Menara blok kuadrat k^2
+      const pad = { l: 44, r: 20, t: 38, b: 42 };
+      const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+      const maxH = nVal * nVal;
+      const gap = 8;
+      const bw = Math.max(18, (pw - gap * (nVal - 1)) / nVal);
+
+      ctx.strokeStyle = C.axis;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.moveTo(pad.l, pad.t + ph); ctx.lineTo(W - pad.r, pad.t + ph); ctx.stroke();
+
+      for (let k = 1; k <= nVal; k++) {
+        const val = k * k;
+        const bh = (val / maxH) * (ph - 12);
+        const bx = pad.l + (k - 1) * (bw + gap);
+        const by = pad.t + ph - bh;
+        ctx.fillStyle = k % 2 === 1 ? C.signal : C.medal;
+        ctx.globalAlpha = 0.82;
+        ctx.fillRect(bx, by, bw, bh);
+        ctx.globalAlpha = 1;
+
+        ctx.fillStyle = C.text;
+        ctx.font = '700 10px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(String(val), bx + bw / 2, by - 5);
+        ctx.fillStyle = C.mute;
+        ctx.fillText(`${k}²`, bx + bw / 2, pad.t + ph + 16);
+      }
+
+      const tot = (nVal * (nVal + 1) * (2 * nVal + 1)) / 6;
+      ctx.fillStyle = C.signal;
+      ctx.font = '700 11.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(`Σ k² (k = 1..${nVal}) = ${tot}`, W / 2, 22);
+    } else {
+      // Visualisasi rantai pembatalan teleskopik!
+      const truncated = nVal > 4;
+      const showN = truncated ? 3 : nVal;
+      const tokens = [];
+      for (let k = 1; k <= showN; k++) {
+        tokens.push({ txt: `+1/${k}`, k, sign: 1, survive: k === 1 });
+        tokens.push({ txt: `−1/${k + 1}`, k: k + 1, sign: -1, survive: !truncated && k === showN });
+      }
+      if (truncated) {
+        tokens.push({ txt: '…', ellipsis: true });
+        tokens.push({ txt: `+1/${nVal}`, k: nVal, sign: 1, survive: false });
+        tokens.push({ txt: `−1/${nVal + 1}`, k: nVal + 1, sign: -1, survive: true });
+      }
+
+      ctx.fillStyle = C.signal;
+      ctx.font = '700 11.5px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(en ? 'Telescoping Cancellation Chain (Inner Terms Cancel!)' : 'Rantai Pembatalan Teleskopik (Suku Tengah Saling Coret!)', W / 2, 32);
+
+      // Susun dalam 2 baris bila padat, atau 1 baris rapi
+      const boxW = Math.min(54, Math.floor((W - 44) / tokens.length) - 4);
+      const totalRowW = tokens.length * (boxW + 4) - 4;
+      const startX = (W - totalRowW) / 2;
+      const cy = 128;
+
+      tokens.forEach((tk, idx) => {
+        const x = startX + idx * (boxW + 4);
+        if (tk.ellipsis) {
+          ctx.fillStyle = C.mute;
+          ctx.font = '700 15px "JetBrains Mono", monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText('…', x + boxW / 2, cy + 5);
+          return;
+        }
+        ctx.fillStyle = tk.survive ? 'rgba(28, 116, 72, 0.16)' : 'rgba(124, 45, 64, 0.08)';
+        ctx.strokeStyle = tk.survive ? C.green : C.claret;
+        ctx.lineWidth = tk.survive ? 2.2 : 1.1;
+        ctx.fillRect(x, cy - 20, boxW, 40);
+        ctx.strokeRect(x, cy - 20, boxW, 40);
+
+        ctx.fillStyle = tk.survive ? C.green : C.mute;
+        ctx.font = '700 10.5px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(tk.txt, x + boxW / 2, cy + 4);
+
+        // Garis coret merah untuk suku yang saling meniadakan
+        if (!tk.survive) {
+          ctx.strokeStyle = C.claret;
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(x + 5, cy + 13);
+          ctx.lineTo(x + boxW - 5, cy - 13);
+          ctx.stroke();
+        }
+      });
+
+      // Busur pasangan yang saling mencoret
+      ctx.strokeStyle = C.claret;
+      ctx.lineWidth = 1.3;
+      for (let i = 1; i < tokens.length - 1; i++) {
+        const a = tokens[i], b = tokens[i + 1];
+        if (!a.ellipsis && !b.ellipsis && !a.survive && !b.survive && a.sign === -1 && b.sign === 1 && a.k === b.k) {
+          const x1 = startX + i * (boxW + 4) + boxW / 2;
+          const x2 = startX + (i + 1) * (boxW + 4) + boxW / 2;
+          ctx.beginPath();
+          ctx.arc((x1 + x2) / 2, cy - 20, (x2 - x1) / 2, Math.PI, 0);
+          ctx.stroke();
+        }
+      }
+
+      // Ringkasan pemenang hijau di bawah
+      ctx.fillStyle = C.green;
+      ctx.font = '700 12px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(en ? `Only endpoints survive:  1 − 1/${nVal + 1} = ${nVal}/${nVal + 1}` : `Hanya ujung yang tersisa:  1 − 1/${nVal + 1} = ${nVal}/${nVal + 1}`, W / 2, 224);
+      ctx.fillStyle = C.mute;
+      ctx.font = '600 10px "JetBrains Mono", monospace';
+      ctx.fillText(en ? 'As n → ∞, this telescoping series converges cleanly to 1.' : 'Saat n → ∞, deret teleskopik ini konvergen mulus menuju 1.', W / 2, 248);
+    }
+  }
+
+  render();
+  window.addEventListener('ka:langchange', render);
+  window.addEventListener('ka:themechange', () => drawSigma(isEn()));
 }

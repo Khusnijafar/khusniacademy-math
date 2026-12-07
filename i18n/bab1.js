@@ -273,7 +273,7 @@
 
     'b1.pg1s': '&larr; Back to Home',
     'b1.pg1b': 'High School Curriculum Map',
-    'b1.pg2s': 'Olympiad Track &rarr;',
-    'b1.pg2b': '&#9733; OSN Mathematics Hub'
+    'b1.pg2s': 'Next Chapter &rarr;',
+    'b1.pg2b': 'Ch. 02 &middot; Sequences &amp; Series'
   });
 })();

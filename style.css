@@ -1536,6 +1536,8 @@ strong { color: var(--chalk); font-weight: 700; }
   word-break: break-word;
 }
 .readout strong.gold { color: var(--medal); }
+.readout strong.claret { color: var(--claret); }
+.readout strong.green { color: var(--tier-mudah); }
 
 .lab-steps {
   background: var(--ink-parchment);

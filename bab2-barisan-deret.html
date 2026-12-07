@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 02 Kelas X: Barisan &amp; Deret (Kurikulum Nasional · Cambridge) | Khusni Academy</title>
+<meta name="description" content="Materi lengkap Matematika SMA Kelas X Bab 2 Barisan dan Deret (Kurikulum Nasional Fase E) dengan pendekatan Cambridge (IGCSE 0580, Add Math 0606, AS Level 9709 Pure 1): AP, GP, deret tak hingga konvergen, notasi sigma, 3 lab interaktif, 7 video Cambridge, dan 24 soal bertingkat hingga OSN.">
+<meta name="author" content="Khusni Academy">
+<meta name="theme-color" content="#faf8f3">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23162d4c'/%3E%3Ctext x='50' y='69' font-size='56' font-family='Georgia, serif' font-weight='700' fill='%23faf8f3' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>try{if(localStorage.getItem("kam-tema")==="gelap")document.documentElement.setAttribute("data-tema","gelap");var _p=new URLSearchParams(location.search).get("lang"),_b=_p==="en"||_p==="id"?_p:localStorage.getItem("kam-bahasa");if(_b==="en"){document.documentElement.lang="en";document.documentElement.setAttribute("data-bahasa","en");document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending");},450);}}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=20261207d">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body data-page="bab2">
+
+<a class="skip-link" href="#konten" data-i18n="ui.skip">Langsung ke konten</a>
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Beranda</a>
+      <div class="nav-drop">
+        <button class="nav-drop-btn active" type="button" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.materi">Kurikulum</span>
+          <svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <span class="nav-drop-label" data-i18n="nav.avail">Kelas X (Fase E) &mdash; Tersedia</span>
+          <div class="nav-drop-group">
+            <a href="bab1-eksponen-logaritma.html" data-i18n="nav.ch01">
+              <strong>Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+              <em>Hukum pangkat, bentuk akar, pertumbuhan-peluruhan &amp; logaritma + 3 Lab</em>
+            </a>
+            <a class="active" href="bab2-barisan-deret.html" data-i18n="nav.ch02">
+              <strong>Bab 02 &middot; Barisan &amp; Deret</strong>
+              <em>Aritmetika, geometri, deret tak hingga, notasi sigma &amp; teleskopik + 3 Lab</em>
+            </a>
+          </div>
+          <div class="nav-drop-sep"></div>
+          <span class="nav-drop-label" data-i18n="nav.soonLabel">Tahap Berikutnya (Kelas X)</span>
+          <span class="nav-drop-soon" data-i18n="nav.ch03Soon">Bab 03 &middot; Vektor &amp; Operasinya <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch04Soon">Bab 04 &middot; Trigonometri Dasar <i>Segera</i></span>
+          <span class="nav-drop-soon" data-i18n="nav.ch05Soon">Bab 05 &middot; Fungsi Kuadrat &amp; SPLTV <i>Segera</i></span>
+        </div>
+      </div>
+      <a href="osn.html" data-i18n="nav.osn">OSN Matematika</a>
+      <a href="tokoh.html" data-i18n="nav.tokoh">Kisah &amp; Sejarah</a>
+      <a href="index.html#rujukan" data-i18n="nav.ref">Rujukan</a>
+    </div>
+    <div class="nav-cta">
+      <a class="nav-cta-olim" href="osn.html" data-i18n="nav.ctaOsn">&#9733; Fokus OSN MTK</a>
+      <div class="nav-tools">
+        <button class="tool-btn lang-btn" type="button" aria-label="Switch to English" title="Indonesia / English">
+          <span data-bahasa="id" class="aktif">ID</span><span class="lang-sep" aria-hidden="true">/</span><span data-bahasa="en">EN</span>
+        </button>
+        <button class="tool-btn glos-btn" type="button" aria-label="Buka Kamus Istilah Matematika ID–EN" data-i18n-aria="nav.glosAria" title="Kamus Matematika ID ↔ EN">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M9 7h6M9 11h4"/></svg>
+          <span class="glos-btn-lbl" data-i18n="nav.glos">Kamus</span>
+        </button>
+        <button class="tool-btn tema-btn" type="button" aria-pressed="false" aria-label="Aktifkan tema gelap">
+          <svg class="ikon-gelap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="ikon-terang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Buka menu" data-i18n-aria="nav.openMenu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== PAGE HERO ==================== -->
+<header class="page-hero" id="konten">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html" data-i18n="bc.home">Beranda</a><span>/</span>
+      <a href="index.html#materi" data-i18n="bc.kelasX">Kelas X (Fase E)</a><span>/</span>
+      <span data-i18n="b2.bc">Bab 02 &middot; Barisan &amp; Deret</span>
+    </div>
+    <span class="eyebrow" data-i18n="b2.eye">Kelas X &middot; Bab 02 &middot; Kurikulum Nasional &amp; Cambridge</span>
+    <h1 data-i18n="b2.h1">Barisan &amp; Deret: Arsitektur Pola dari Terhingga Menuju Tak Hingga</h1>
+    <p class="hero-sub" data-i18n="b2.sub">Menurunkan rumus Barisan &amp; Deret Aritmetika (AP) dan Geometri (GP) dari prinsip pertama ala Gauss, menaklukkan konvergensi deret tak hingga ($|r| &lt; 1$), menguasai notasi sigma ($\sum$) standar Cambridge AS Level 9709, hingga trik teleskopik OSN Matematika.</p>
+    <div class="syllabus-strip">
+      <span class="syl-pill" data-i18n="b2.syl1">Kurikulum Merdeka · Fase E Bab 2</span>
+      <span class="syl-pill cambridge" data-i18n="b2.syl2">Cambridge IGCSE 0580 &amp; Add Math 0606</span>
+      <span class="syl-pill cambridge" data-i18n="b2.syl3">Cambridge AS Level 9709 (Pure 1)</span>
+      <span class="syl-pill osn" data-i18n="b2.syl4">Jembatan OSN Matematika</span>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== LESSON LAYOUT ==================== -->
+<section class="section">
+  <div class="container lesson-layout">
+    <aside class="lesson-nav" aria-label="Daftar isi Bab 2">
+      <div class="lesson-nav-title" data-i18n="b2.tocTitle">Isi Bab 02 &middot; Kelas X</div>
+      <a href="#pendahuluan" data-i18n="b2.toc1">1. Pendahuluan &amp; Notasi</a>
+      <a href="#aritmetika" data-i18n="b2.toc2">2. Aritmetika (AP)</a>
+      <a href="#geometri" data-i18n="b2.toc3">3. Geometri (GP) &amp; Lab 1</a>
+      <a href="#tak-hingga" data-i18n="b2.toc4">4. Tak Hingga &amp; Lab 2</a>
+      <a href="#sigma-rekursif" data-i18n="b2.toc5">5. Sigma &amp; Lab 3</a>
+      <a href="#jembatan-osn" data-i18n="b2.toc6">6. Jembatan OSN MTK</a>
+      <a href="#bedah-soal" data-i18n="b2.toc7">7. Bedah Soal Cambridge</a>
+      <a href="#latihan" data-i18n="b2.toc8">8. Latihan 4 Tingkat (24)</a>
+      <a href="#paradoks" data-i18n="b2.toc9">9. Paradoks Tak Hingga!</a>
+    </aside>
+
+    <div class="lesson">
+
+      <!-- ==================== 1. PENDAHULUAN & JEMBATAN NOTASI ==================== -->
+      <div class="lesson-section" id="pendahuluan">
+        <div class="epigraph">
+          <blockquote data-i18n="b2.epi.q">&ldquo;Matematika adalah ilmu tentang pola; dan barisan bilangan adalah cara paling jernih untuk melihat apakah keteraturan itu terus tumbuh, berlipat, atau menuju satu batas yang tenang.&rdquo;</blockquote>
+          <cite data-i18n="b2.epi.c">G. H. Hardy &middot; A Mathematician&rsquo;s Apology (Trinity College, Cambridge, 1940)</cite>
+        </div>
+
+        <h2 data-i18n="b2.s1.h">1. Pendahuluan &amp; Jembatan Notasi Nasional &harr; Cambridge</h2>
+        <p class="drop-cap" data-i18n="b2.s1.p1">Banyak siswa menyamakan <strong>barisan</strong> dan <strong>deret</strong>, padahal keduanya berbeda tegas. <strong>Barisan</strong> (<em>sequence / progression</em>) adalah daftar terurut bilangan yang dipisahkan koma ($u_1, u_2, u_3, \dots$), sedangkan <strong>deret</strong> (<em>series</em>) adalah <em>penjumlahan</em> dari suku-suku barisan tersebut ($S_n = u_1 + u_2 + \dots + u_n$). Jika Bab 1 mengajarkan fungsi eksponen kontinu $f(x) = a^x$, maka Bab 2 adalah versi <em>diskrit</em>-nya ($n \in \mathbb{Z}^+$): langkah tetap melahirkan Aritmetika, sedangkan faktor pengali tetap melahirkan Geometri.</p>
+
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b2.s1.objL">Capaian Pembelajaran (Nasional) &amp; Cambridge Objectives (0606 / 9709)</span>
+          <ul>
+            <li data-i18n="b2.s1.o1"><strong>Membuktikan rumus suku ke-$n$ dan jumlah $n$ suku pertama</strong> untuk Barisan Aritmetika (AP) dan Barisan Geometri (GP) dari prinsip pertama.</li>
+            <li data-i18n="b2.s1.o2"><strong>Menentukan syarat konvergensi ($|r| &lt; 1$)</strong> dan menghitung jumlah deret geometri tak hingga $S_\infty = \dfrac{a}{1-r}$ pada lintasan bola memantul &amp; desimal berulang.</li>
+            <li data-i18n="b2.s1.o3"><strong>Pendekatan Cambridge AS Level 9709:</strong> Menguasai <strong>Notasi Sigma ($\sum$)</strong>, barisan rekursif, serta memulihkan suku ke-$n$ dari rumus jumlah via $u_n = S_n - S_{n-1}$.</li>
+            <li data-i18n="b2.s1.o4"><strong>Jembatan OSN Matematika:</strong> Menyelesaikan deret teleskopik, deret aritmetika-geometri (AGP), serta memanfaatkan sifat logaritma yang menghubungkan GP dengan AP.</li>
+          </ul>
+        </div>
+
+        <h3 data-i18n="b2.s1.notH">Jembatan Notasi: Buku Indonesia vs Standar Cambridge</h3>
+        <div class="table-wrap">
+          <table class="math-table">
+            <thead>
+              <tr>
+                <th data-i18n="b2.t1.c1">Konsep</th>
+                <th data-i18n="b2.t1.c2">Kurikulum Nasional (ID)</th>
+                <th data-i18n="b2.t1.c3">Cambridge (0606 / 9709)</th>
+                <th data-i18n="b2.t1.c4">Catatan Penting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="b2.t1.r1a">Suku ke-$n$</td>
+                <td>$U_n$</td>
+                <td>$u_n$ atau $T_n$</td>
+                <td data-i18n="b2.t1.r1d">Di Cambridge 9709 lazim ditulis $u_n$ (huruf kecil) atau $T_n$ (<em>term</em>).</td>
+              </tr>
+              <tr>
+                <td data-i18n="b2.t1.r2a">Beda (selisih tetap)</td>
+                <td>$b$ &nbsp;($U_n = a + (n-1)b$)</td>
+                <td>$d$ &nbsp;($u_n = a + (n-1)d$)</td>
+                <td data-i18n="b2.t1.r2d">Huruf $d$ berasal dari <em>common difference</em>; di bab ini kita pakai $d$ sambil mengingat $d \equiv b$.</td>
+              </tr>
+              <tr>
+                <td data-i18n="b2.t1.r3a">Rasio (pengali tetap)</td>
+                <td>$r$ &nbsp;($U_n = a r^{n-1}$)</td>
+                <td>$r$ &nbsp;($u_n = a r^{n-1}$)</td>
+                <td data-i18n="b2.t1.r3d">Sama persis di kedua kurikulum (<em>common ratio</em>).</td>
+              </tr>
+              <tr>
+                <td data-i18n="b2.t1.r4a">Barisan Aritmetika / Geometri</td>
+                <td data-i18n="b2.t1.r4b">Barisan Aritmetika / Geometri</td>
+                <td><em>AP</em> / <em>GP</em> (<em>Progression</em>)</td>
+                <td data-i18n="b2.t1.r4d">Soal ujian Cambridge sering menyingkat langsung: &ldquo;An AP has first term $a$&hellip;&rdquo;</td>
+              </tr>
+              <tr>
+                <td data-i18n="b2.t1.r5a">Jumlah Tak Hingga</td>
+                <td>$S_\infty = \dfrac{a}{1-r}$</td>
+                <td>$S_\infty = \dfrac{a}{1-r},\; |r| &lt; 1$</td>
+                <td data-i18n="b2.t1.r5d">Cambridge hampir selalu menanyakan syarat <em>&ldquo;State the condition for convergence&rdquo;</em>: $|r| &lt; 1$ (bukan hanya $r &lt; 1$!).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- VIDEO REFERENSI CAMBRIDGE OVERVIEW -->
+        <div class="yt-ref-card reveal" data-yt-id="Nc7fG_PsYlY" data-yt-title="6.2 Arithmetic and Geometric Sequences & Series | Cambridge A-Level Pure Mathematics P1 (9709)">
+          <div class="yt-ref-bar">
+            <span class="yt-ref-badge" data-i18n="b2.yt1.badge">Pengantar Cambridge A-Level 9709 &middot; Pure 1</span>
+            <a class="yt-ext-link" href="https://www.youtube.com/watch?v=Nc7fG_PsYlY" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          </div>
+          <div class="yt-stage"></div>
+          <div class="yt-ref-meta">
+            <h4>Arithmetic and Geometric Sequences &amp; Series | Cambridge 9709 P1</h4>
+            <span class="yt-ref-channel">exam-mate Cambridge A-Level</span>
+            <p data-i18n="b2.yt1.desc">Gambaran menyeluruh silabus Cambridge AS Level Pure 1 mengenai perbedaan barisan vs deret serta struktur AP dan GP.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 2. BARISAN & DERET ARITMETIKA (AP) ==================== -->
+      <div class="lesson-section" id="aritmetika">
+        <h2 data-i18n="b2.s2.h">2. Barisan &amp; Deret Aritmetika (<em>Arithmetic Progressions</em>)</h2>
+        <p data-i18n="b2.s2.p1">Barisan aritmetika adalah barisan dengan <strong>selisih (beda) tetap</strong> $d$ di antara setiap dua suku berurutan: $u_{n+1} - u_n = d$. Mulai dari suku pertama $a$, untuk melangkah sampai ke suku ke-$n$ kita hanya melompat sebanyak $(n - 1)$ kali sebesar $d$, sehingga langsung diperoleh $u_n = a + (n - 1)d$ &mdash; tak lain sebuah <strong>fungsi linear</strong> dalam $n$!</p>
+
+        <div class="story-box">
+          <span class="story-kicker" data-i18n="b2.s2.sk">&#10022; Kisah Pembuktian &middot; Trik Gauss Usia 8 Tahun</span>
+          <h4 data-i18n="b2.s2.sh">Menjumlahkan $1 + 2 + \dots + 100$ dalam Tiga Detik</h4>
+          <p data-i18n="b2.s2.sp1">Ketika guru sekolah dasar menghukum kelasnya menjumlahkan bilangan $1$ hingga $100$, Carl Friedrich Gauss cilik tak menghitung satu per satu. Ia menuliskan deret itu maju dan mundur lalu memasangkannya dari ujung ke ujung: $(1 + 100) + (2 + 99) + \dots + (100 + 1)$ &mdash; menghasilkan $100$ pasangan yang nilainya sama-sama $101$, lalu dibagi dua: $\frac{100 \times 101}{2} = 5050$!</p>
+          <p data-i18n="b2.s2.sp2">Trik berpasangan inilah <strong>bukti universal</strong> rumus jumlah deret aritmetika $S_n$:</p>
+        </div>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b2.s2.proofL">Pembuktian &amp; Rumus Inti Aritmetika (AP)</span>
+          $$S_n = a + (a+d) + \dots + l \qquad \text{dan} \qquad S_n = l + (l-d) + \dots + a$$
+          $$\text{Jumlahkan keduanya:}\quad 2S_n = \underbrace{(a + l) + (a + l) + \dots + (a + l)}_{n\text{ pasang}} = n(a + l)$$
+          $$u_n = a + (n - 1)d \qquad\qquad S_n = \frac{n}{2}(a + l) = \frac{n}{2}\bigl(2a + (n - 1)d\bigr)$$
+        </div>
+
+        <div class="box example">
+          <span class="box-label" data-i18n="b2.s2.exL">Contoh &middot; Sifat Suku Tengah &amp; Tiga Suku Berurutan</span>
+          <p data-i18n="b2.s2.ex1"><strong>Sifat Emas AP:</strong> Tiga bilangan $p, q, r$ membentuk barisan aritmetika jika dan hanya jika $q - p = r - q \iff \mathbf{2q = p + r}$ (suku tengah adalah <em>rata-rata aritmetika</em> dua tetangganya). Akibatnya, untuk $n$ ganjil, $S_n = n \cdot U_{\text{tengah}}$!</p>
+          <p data-i18n="b2.s2.ex2"><strong>Contoh cepat:</strong> Jika $S_7 = 84$, tanpa mengetahui $a$ maupun $d$, kita langsung tahu $U_4 = \dfrac{84}{7} = 12$!</p>
+        </div>
+
+        <!-- VIDEO REFERENSI CAMBRIDGE: ARITHMETIC PROGRESSIONS -->
+        <div class="yt-ref-card reveal" data-yt-id="ZyW80DaHrFo" data-yt-title="CIE AS Level Math 9709 - Arithmetic Progressions">
+          <div class="yt-ref-bar">
+            <span class="yt-ref-badge" data-i18n="b2.yt2.badge">Referensi Cambridge AS Level 9709 &middot; English</span>
+            <a class="yt-ext-link" href="https://www.youtube.com/watch?v=ZyW80DaHrFo" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          </div>
+          <div class="yt-stage"></div>
+          <div class="yt-ref-meta">
+            <h4>CIE AS Level Math 9709 &mdash; Arithmetic Progressions</h4>
+            <span class="yt-ref-channel">GCE A Level Maths 9709</span>
+            <p data-i18n="b2.yt2.desc">Pembahasan lugas standar ujian Cambridge 9709 Pure 1 mengenai penurunan rumus AP, penyusunan persamaan simultan $(a, d)$, dan soal aplikasi.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 3. BARISAN & DERET GEOMETRI (GP) & LAB 1 ==================== -->
+      <div class="lesson-section" id="geometri">
+        <h2 data-i18n="b2.s3.h">3. Barisan &amp; Deret Geometri (<em>Geometric Progressions</em>)</h2>
+        <p data-i18n="b2.s3.p1">Jika aritmetika melangkah dengan <em>penjumlahan</em> tetap ($+d$), maka barisan geometri melangkah dengan <strong>perkalian rasio tetap</strong> ($\times r$): $\dfrac{u_{n+1}}{u_n} = r$ ($r \neq 0$). Inilah versi diskrit dari fungsi eksponen pada Bab 1, dengan suku ke-$n$ bernilai $u_n = a r^{n-1}$.</p>
+
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b2.s3.prL">Pembuktian Cambridge · Metode Geser &amp; Kurangkan (Shift &amp; Subtract)</span>
+          <p data-i18n="b2.s3.pr1">Tulis $S_n = a + ar + ar^2 + \dots + ar^{n-1}$, lalu kalikan kedua ruas dengan rasio $r$:</p>
+          $$r S_n = ar + ar^2 + ar^3 + \dots + ar^n$$
+          <p data-i18n="b2.s3.pr2">Kurangkan persamaan kedua dari pertama &mdash; seluruh suku tengah saling melenyapkan (<strong>efek teleskopik!</strong>), menyisakan ujung depan dan ujung belakang:</p>
+          $$(1 - r) S_n = a - a r^n = a(1 - r^n) \implies S_n = \frac{a(1 - r^n)}{1 - r} = \frac{a(r^n - 1)}{r - 1} \quad (r \neq 1)$$
+        </div>
+
+        <div class="box warn">
+          <span class="box-label" data-i18n="b2.s3.wL">Awas, Jebakan Klasik GP!</span>
+          <ul>
+            <li data-i18n="b2.s3.w1"><strong>Rasio negatif ($r &lt; 0$):</strong> Suku-suku GP akan <em>berganti tanda</em> (positif, negatif, positif, &hellip;). Jangan lupa bahwa $u_5 / u_3 = r^2 = 9$ memberi <strong>dua</strong> kemungkinan: $r = 3$ atau $r = -3$, kecuali soal menyebut &ldquo;semua suku positif&rdquo;!</li>
+            <li data-i18n="b2.s3.w2"><strong>Sifat tiga suku GP:</strong> $p, q, r$ membentuk GP $\iff \mathbf{q^2 = pr}$ ($q$ adalah <em>rata-rata geometris</em> dari $p$ dan $r$).</li>
+          </ul>
+        </div>
+
+        <!-- LAB 1: PERBANDINGAN ARITMETIKA VS GEOMETRI -->
+        <div class="widget-card reveal" id="widget-apgp">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b2.lab1.tag">Laboratorium Interaktif 01</span>
+            <h3 data-i18n="b2.lab1.h">Laboratorium Perbandingan Barisan Aritmetika (AP) vs Geometri (GP)</h3>
+            <p data-i18n="b2.lab1.p">Amati perbedaan karakter linear ($+d$, biru navy) dengan eksponensial ($\times r$, emas antik). Coba preset <strong>Berganti Tanda ($r = -0{,}8$)</strong> atau <strong>Peluruhan Konvergen ($r = 0{,}6$)</strong> untuk melihat perilaku suku dan jumlah parsial $S_n$ secara serempak.</p>
+          </div>
+          <div class="widget-body" id="mount-apgp">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+
+        <!-- VIDEO REFERENSI CAMBRIDGE 0606: AP & GP -->
+        <div class="yt-ref-card reveal" data-yt-id="BRP_Vu-o7m4" data-yt-title="Arithmetic & Geometric Progressions | Cambridge IGCSE Additional Mathematics 0606">
+          <div class="yt-ref-bar">
+            <span class="yt-ref-badge" data-i18n="b2.yt3.badge">Referensi Cambridge IGCSE Add Math 0606 &middot; English</span>
+            <a class="yt-ext-link" href="https://www.youtube.com/watch?v=BRP_Vu-o7m4" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          </div>
+          <div class="yt-stage"></div>
+          <div class="yt-ref-meta">
+            <h4>Arithmetic &amp; Geometric Progressions | Cambridge Add Math 0606</h4>
+            <span class="yt-ref-channel">Ace The Exam Cambridge IGCSE O &amp; A Levels</span>
+            <p data-i18n="b2.yt3.desc">Latihan langsung membedakan dan memadukan pola AP dan GP pada tipe soal ujian Cambridge Additional Mathematics 0606.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 4. DERET GEOMETRI TAK HINGGA & LAB 2 ==================== -->
+      <div class="lesson-section" id="tak-hingga">
+        <h2 data-i18n="b2.s4.h">4. Deret Geometri Tak Hingga Konvergen ($S_\infty$)</h2>
+        <p data-i18n="b2.s4.p1">Mungkinkah kita menjumlahkan <em>tak terhingga banyaknya</em> bilangan positif namun hasilnya tetap berhingga? Ya! Kuncinya ada pada suku $r^n$ dalam rumus $S_n = \dfrac{a(1 - r^n)}{1 - r}$:</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b2.s4.fL">Syarat Konvergensi &amp; Rumus Jumlah Tak Hingga</span>
+          $$\text{Jika } |r| &lt; 1 \text{ (yaitu } -1 &lt; r &lt; 1\text{), maka saat } n \to \infty,\quad r^n \to 0$$
+          $$S_\infty = \lim_{n \to \infty} \frac{a(1 - r^n)}{1 - r} = \frac{a}{1 - r} \qquad (|r| &lt; 1)$$
+        </div>
+
+        <p data-i18n="b2.s4.p2">Jika $|r| \ge 1$, maka $r^n$ tidak menuju nol (bisa meledak ke $\infty$ atau berosilasi seperti $(-1)^n$) sehingga deret disebut <strong>divergen</strong> dan <strong>rumus $\frac{a}{1-r}$ haram dipakai</strong>! Di Kurikulum Nasional dan Cambridge, dua aplikasi klasik $S_\infty$ adalah <strong>desimal berulang</strong> ($0{,}\overline{36} = \frac{36/100}{1 - 1/100} = \frac{4}{11}$) dan <strong>lintasan bola memantul</strong>:</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b2.s4.ballL">Lintasan Total Bola Memantul dari Tinggi $h_0$ dengan Rasio Pantulan $r$</span>
+          $$S_{\text{turun}} = \frac{h_0}{1 - r} \qquad S_{\text{naik}} = \frac{h_0 r}{1 - r} \qquad S_{\text{total}} = S_{\text{turun}} + S_{\text{naik}} = h_0 \cdot \frac{1 + r}{1 - r}$$
+        </div>
+
+        <!-- LAB 2: DERET TAK HINGGA & SIMULATOR BOLA MEMANTUL -->
+        <div class="widget-card reveal" id="widget-infseries">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b2.lab2.tag">Laboratorium Interaktif 02 &middot; Signature Lab</span>
+            <h3 data-i18n="b2.lab2.h">Laboratorium Konvergensi $S_\infty$ &amp; Simulator Bola Memantul</h3>
+            <p data-i18n="b2.lab2.p">Buktikan secara visual mengapa $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \dots = 1$ dan lihat apa yang terjadi jika $r \ge 1$ (divergen!), lalu beralih ke tab <strong>Bola Memantul</strong> untuk mengamati lintasan turun &amp; naik hingga berhenti.</p>
+          </div>
+          <div class="widget-body" id="mount-infseries">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+
+        <!-- 2 VIDEO REFERENSI: CAMBRIDGE CONVERGENCE + TED-ED ZENO -->
+        <div class="yt-grid-2">
+          <div class="yt-ref-card reveal" data-yt-id="1mK_dioX8II" data-yt-title="12.5 Geometric Progression Convergence Sum to Infinity | Cambridge IGCSE Additional Mathematics">
+            <div class="yt-ref-bar">
+              <span class="yt-ref-badge" data-i18n="b2.yt4a.badge">Cambridge Add Math 0606 &middot; Convergence</span>
+              <a class="yt-ext-link" href="https://www.youtube.com/watch?v=1mK_dioX8II" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+            </div>
+            <div class="yt-stage"></div>
+            <div class="yt-ref-meta">
+              <h4>Geometric Progression: Convergence &amp; Sum to Infinity (0606)</h4>
+              <span class="yt-ref-channel">exam-mate Cambridge IGCSE</span>
+              <p data-i18n="b2.yt4a.desc">Penjelasan padat tentang syarat $|r| &lt; 1$, batas konvergensi variabel $x$, dan soal pilihan ujian Cambridge 0606.</p>
+            </div>
+          </div>
+
+          <div class="yt-ref-card reveal" data-yt-id="EfqVnj-sgcc" data-yt-title="What is Zeno's Dichotomy Paradox? — Colm Kelleher (TED-Ed)">
+            <div class="yt-ref-bar">
+              <span class="yt-ref-badge gold" data-i18n="b2.yt4b.badge">Intuisi Konseptual &middot; TED-Ed</span>
+              <a class="yt-ext-link" href="https://www.youtube.com/watch?v=EfqVnj-sgcc" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+            </div>
+            <div class="yt-stage"></div>
+            <div class="yt-ref-meta">
+              <h4>What is Zeno&rsquo;s Dichotomy Paradox?</h4>
+              <span class="yt-ref-channel">TED-Ed &middot; Colm Kelleher</span>
+              <p data-i18n="b2.yt4b.desc">Animasi memikat tentang bagaimana deret tak hingga $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \dots = 1$ memecahkan paradoks Yunani berusia 2.400 tahun.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 5. NOTASI SIGMA, REKURSIF & LAB 3 ==================== -->
+      <div class="lesson-section" id="sigma-rekursif">
+        <h2 data-i18n="b2.s5.h">5. Notasi Sigma ($\sum$), Relasi Rekursif &amp; $u_n = S_n - S_{n-1}$</h2>
+        <p data-i18n="b2.s5.p1">Dalam Kurikulum Cambridge AS Level 9709, penulisan deret panjang diringkas elegan menggunakan huruf kapital Yunani <strong>Sigma</strong> ($\sum$):</p>
+
+        <div class="box formula">
+          <span class="box-label" data-i18n="b2.s5.fL">Notasi Sigma &amp; Sifat Linearitas</span>
+          $$\sum_{k=m}^{n} f(k) = f(m) + f(m+1) + \dots + f(n) \qquad (\text{banyak suku} = n - m + 1)$$
+          $$\sum_{k=1}^{n} \bigl(c \cdot a_k + b_k\bigr) = c\sum_{k=1}^{n} a_k + \sum_{k=1}^{n} b_k \qquad\qquad \sum_{k=1}^{n} c = n \cdot c$$
+        </div>
+
+        <h3 data-i18n="b2.s5.unH">Memulihkan $u_n$ dari Rumus Jumlah $S_n$ (Favorit Cambridge 9709!)</h3>
+        <p data-i18n="b2.s5.unP">Karena $S_n = u_1 + u_2 + \dots + u_{n-1} + u_n = S_{n-1} + u_n$, maka berlaku identitas universal untuk <em>semua</em> jenis deret (bukan cuma AP/GP!):</p>
+        <div class="box cambridge">
+          <span class="box-label" data-i18n="b2.s5.unL">Teorema Pemulihan Suku ke-$n$</span>
+          $$u_1 = S_1 \qquad \text{dan} \qquad u_n = S_n - S_{n-1} \quad (\text{untuk } n \ge 2)$$
+          <p style="margin-top:0.45rem;" data-i18n="b2.s5.unNote"><strong>Cek penting ala Cambridge:</strong> Selalu periksa apakah rumus $u_n$ yang lahir dari $S_n - S_{n-1}$ cocok dengan $S_1$ saat $n = 1$! Jika $S_n = 2n^2 + 3n + 5$ (ada konstanta $+5$ sehingga $S_0 \neq 0$), maka $u_1 = 10$ tetapi pola $n \ge 2$ memberi $4n + 1$ ($= 5$ saat $n=1$) &mdash; artinya barisan itu baru aritmetika mulai suku ke-2!</p>
+        </div>
+
+        <!-- LAB 3: EKSPLORATOR NOTASI SIGMA & DERET TELESKOPIK -->
+        <div class="widget-card reveal" id="widget-sigma">
+          <div class="widget-head">
+            <span class="widget-tag" data-i18n="b2.lab3.tag">Laboratorium Interaktif 03</span>
+            <h3 data-i18n="b2.lab3.h">Eksplorator Notasi Sigma ($\sum$) &amp; Pembatalan Teleskopik</h3>
+            <p data-i18n="b2.lab3.p">Pilih 4 deret klasik (Gauss $\sum k$, Ganjil $\sum (2k-1) = n^2$, Kuadrat $\sum k^2$, atau Teleskopik OSN $\sum \frac{1}{k(k+1)}$), lalu geser batas atas $n$ untuk melihat ekspansi suku, bukti geometris, dan efek saling mencoret secara langsung.</p>
+          </div>
+          <div class="widget-body" id="mount-sigma">
+            <p data-i18n="w.fallback">Aktifkan JavaScript untuk memainkan laboratorium interaktif ini.</p>
+          </div>
+        </div>
+
+        <!-- VIDEO REFERENSI: TLMATHS SIGMA NOTATION -->
+        <div class="yt-ref-card reveal" data-yt-id="kV0fj4-z_8Q" data-yt-title="A-Level Maths: D3-03 Sigma Notation: Examples of Evaluating Series — TLMaths">
+          <div class="yt-ref-bar">
+            <span class="yt-ref-badge" data-i18n="b2.yt5.badge">Referensi A-Level Maths &middot; TLMaths</span>
+            <a class="yt-ext-link" href="https://www.youtube.com/watch?v=kV0fj4-z_8Q" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          </div>
+          <div class="yt-stage"></div>
+          <div class="yt-ref-meta">
+            <h4>A-Level Maths: Sigma Notation &mdash; Examples of Evaluating Series</h4>
+            <span class="yt-ref-channel">TLMaths &middot; Jack Brown</span>
+            <p data-i18n="b2.yt5.desc">Cara praktis membaca batas bawah $k = m$ (tidak selalu mulai dari $1$!) dan mengevaluasi deret sigma secara cepat dan bebas salah hitung.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 6. JEMBATAN OSN MATEMATIKA ==================== -->
+      <div class="lesson-section" id="jembatan-osn">
+        <h2 data-i18n="b2.s6.h">6. Jembatan ke OSN Matematika dari Bab 2</h2>
+        <p data-i18n="b2.s6.p1">Barisan dan deret adalah taman bermain favorit pembuat soal OSN-K hingga OSN Nasional. Empat teknik berikut akan melompatkan kemampuan aljabarmu jauh melampaui buku paket:</p>
+
+        <div class="box olim-box">
+          <span class="box-label" data-i18n="b2.s6.bL">&#9733; 4 Senjata Olimpiade Berbasis Barisan &amp; Deret</span>
+          <ul>
+            <li data-i18n="b2.s6.l1"><strong>Deret Teleskopik (Pecahan Parsial &amp; Akar):</strong> Pecah $\dfrac{1}{k(k+1)} = \dfrac{1}{k} - \dfrac{1}{k+1}$ atau rasionalkan $\dfrac{1}{\sqrt{k}+\sqrt{k+1}} = \sqrt{k+1} - \sqrt{k}$ agar seluruh suku tengah saling memusnahkan!</li>
+            <li data-i18n="b2.s6.l2"><strong>Deret Aritmetika-Geometri (AGP):</strong> Untuk menjumlahkan $S = \sum k r^k$, terapkan jurus <em>geser-dan-kurangkan</em> ($S - rS$) hingga berubah menjadi deret geometri biasa!</li>
+            <li data-i18n="b2.s6.l3"><strong>Jembatan Bab 1 &harr; Bab 2 (Logaritma &amp; GP):</strong> Jika $a, b, c &gt; 0$ membentuk GP, maka $\log a, \log b, \log c$ membentuk <strong>AP</strong> (dan sebaliknya, jika eksponen membentuk AP, nilai pangkatnya membentuk GP!).</li>
+            <li data-i18n="b2.s6.l4"><strong>Identitas Pangkat Terkenal:</strong> $\sum_{k=1}^{n} k = \dfrac{n(n+1)}{2}$, $\;\sum_{k=1}^{n} k^2 = \dfrac{n(n+1)(2n+1)}{6}$, dan keajaiban $\sum_{k=1}^{n} k^3 = \left[\dfrac{n(n+1)}{2}\right]^2$.</li>
+          </ul>
+          <p style="margin-top:0.8rem;"><a href="osn.html" data-i18n="b2.s6.more" style="color:var(--medal);font-weight:700;text-decoration:underline;text-underline-offset:3px;">Lanjutkan latihan 4 pilar di Pusat OSN Matematika &rarr;</a></p>
+        </div>
+
+        <!-- VIDEO REFERENSI: TELESCOPING SERIES -->
+        <div class="yt-ref-card reveal" data-yt-id="XVkdhU6nJbo" data-yt-title="Telescoping Series — The Organic Chemistry Tutor">
+          <div class="yt-ref-bar">
+            <span class="yt-ref-badge gold" data-i18n="b2.yt6.badge">Teknik Olimpiade &middot; Telescoping Series (EN)</span>
+            <a class="yt-ext-link" href="https://www.youtube.com/watch?v=XVkdhU6nJbo" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          </div>
+          <div class="yt-stage"></div>
+          <div class="yt-ref-meta">
+            <h4>Telescoping Series &mdash; Partial Fractions &amp; Sum Evaluation</h4>
+            <span class="yt-ref-channel">The Organic Chemistry Tutor</span>
+            <p data-i18n="b2.yt6.desc">Panduan jernih memecah pecahan parsial agar deret panjang saling mencoret &mdash; teknik wajib yang hampir tiap tahun muncul di OSN-K Aljabar.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 7. BEDAH SOAL TERSTRUKTUR ==================== -->
+      <div class="lesson-section" id="bedah-soal">
+        <h2 data-i18n="b2.s7.h">7. Bedah Soal Terstruktur (Nasional, Cambridge &amp; OSN)</h2>
+        <p data-i18n="b2.s7.p">Coba kerjakan dulu di kertas coretan sebelum membuka langkah penyelesaian di bawah setiap soal.</p>
+
+        <!-- Kasus 1 -->
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge" data-i18n="b2.wt1.b">Kasus 1 &middot; Kurikulum Nasional Kontekstual (Bola Memantul)</span></div>
+          <p class="wt-problem" data-i18n="b2.wt1.q">Sebuah bola tenis dijatuhkan tegak lurus dari ketinggian $h_0 = 12\text{ m}$. Setiap kali menyentuh lantai, bola memantul setinggi $\dfrac{3}{4}$ dari ketinggian sebelumnya. Tentukan panjang seluruh lintasan bola sampai berhenti.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.wt1.sol">
+            <ol>
+              <li>Pisahkan gerak <strong>turun</strong> dan gerak <strong>naik</strong> (karena pantulan pertama hanya terjadi setelah jatuh pertama!).</li>
+              <li>Lintasan turun: $12 + 9 + \frac{27}{4} + \dots \implies S_{\text{turun}} = \dfrac{12}{1 - 3/4} = 48\text{ m}$.</li>
+              <li>Lintasan naik: $9 + \frac{27}{4} + \dots \implies S_{\text{naik}} = \dfrac{9}{1 - 3/4} = 36\text{ m}$.</li>
+              <li>Total panjang lintasan $= 48 + 36 = \mathbf{84\text{ m}}$ (cek rumus ringkas: $12 \cdot \frac{1+3/4}{1-3/4} = 12 \times 7 = 84\text{ m}$).</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 2 -->
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b2.wt2.b">Kasus 2 &middot; Gaya Cambridge Add Math 0606 (Gabungan AP &amp; GP)</span></div>
+          <p class="wt-problem" data-i18n="b2.wt2.q">Tiga bilangan berbeda $x, y, z$ membentuk barisan aritmetika dengan jumlah $18$. Jika $z$ ditambah $3$, ketiga bilangan $x,\; y,\; z+3$ membentuk barisan geometri. Tentukan semua kemungkinan triple $(x, y, z)$.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.wt2.sol">
+            <ol>
+              <li>Tulis tiga suku AP secara simetris: $6 - d,\; 6,\; 6 + d$ (karena jumlahnya $3y = 18 \implies y = 6$ dan $d \neq 0$).</li>
+              <li>Syarat GP pada $(6-d),\; 6,\; (9+d)$: $6^2 = (6 - d)(9 + d) \implies 36 = 54 - 3d - d^2 \implies d^2 + 3d - 18 = 0$.</li>
+              <li>Faktorkan: $(d + 6)(d - 3) = 0 \implies d = 3$ atau $d = -6$.</li>
+              <li>Diperoleh dua solusi valid: $\mathbf{(3, 6, 9)}$ (GP: $3, 6, 12$) dan $\mathbf{(12, 6, 0)}$ (GP: $12, 6, 3$).</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 3 -->
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b2.wt3.b">Kasus 3 &middot; Gaya Cambridge AS Level 9709 Pure 1 ($S_n \to u_n$)</span></div>
+          <p class="wt-problem" data-i18n="b2.wt3.q">Jumlah $n$ suku pertama suatu deret diberikan oleh $S_n = 3n^2 + 2n$. Tunjukkan bahwa barisan tersebut merupakan barisan aritmetika (<em>Show that it is an AP</em>), lalu nyatakan suku pertama $a$ dan beda $d$.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.wt3.sol">
+            <ol>
+              <li>Hitung $u_1 = S_1 = 3(1)^2 + 2(1) = 5$.</li>
+              <li>Untuk $n \ge 2$: $u_n = S_n - S_{n-1} = (3n^2 + 2n) - \bigl[3(n-1)^2 + 2(n-1)\bigr] = (3n^2 + 2n) - (3n^2 - 4n + 1) = 6n - 1$.</li>
+              <li>Periksa $n = 1$: $6(1) - 1 = 5 = u_1$, jadi $u_n = 6n - 1$ berlaku untuk semua $n \ge 1$.</li>
+              <li>Cek beda: $u_n - u_{n-1} = (6n - 1) - (6n - 7) = \mathbf{6}$ (konstan, tak bergantung $n$). Terbukti AP dengan $\mathbf{a = 5}$ dan $\mathbf{d = 6}$. $\blacksquare$</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Kasus 4 -->
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge gold" data-i18n="b2.wt4.b">Kasus 4 &middot; Gaya OSN-K (Deret Aritmetika-Geometri Tak Hingga)</span></div>
+          <p class="wt-problem" data-i18n="b2.wt4.q">Tentukan nilai eksak dari deret tak hingga $S = \dfrac{1}{2} + \dfrac{2}{4} + \dfrac{3}{8} + \dfrac{4}{16} + \dots = \sum_{k=1}^{\infty} \dfrac{k}{2^k}$.</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.wt.btn">Lihat Langkah Penyelesaian &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.wt4.sol">
+            <ol>
+              <li>Kalikan kedua ruas dengan rasio penyebut $\frac{1}{2}$:<br>
+              $S = \frac{1}{2} + \frac{2}{4} + \frac{3}{8} + \frac{4}{16} + \dots$<br>
+              $\frac{1}{2}S = \phantom{\frac{1}{2} + {}} \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \dots$</li>
+              <li>Kurangkan baris kedua dari baris pertama secara sejajar: $\dfrac{1}{2}S = \dfrac{1}{2} + \dfrac{1}{4} + \dfrac{1}{8} + \dfrac{1}{16} + \dots$.</li>
+              <li>Ruas kanan adalah deret geometri tak hingga dengan $a = \frac{1}{2}, r = \frac{1}{2}$, bernilai $\dfrac{1/2}{1 - 1/2} = 1$.</li>
+              <li>Jadi $\dfrac{1}{2}S = 1 \implies \mathbf{S = 2}$.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 8. ARENA LATIHAN 4 TINGKAT (24 SOAL) ==================== -->
+      <div class="lesson-section" id="latihan">
+        <h2 data-i18n="b2.s8.h">8. Arena Latihan Bertingkat (24 Soal &middot; Tersimpan Otomatis)</h2>
+        <p data-i18n="b2.s8.p">Uji pemahamanmu dari <strong>Dasar (Kurikulum Nasional)</strong>, <strong>Cambridge Core</strong>, <strong>Cambridge Extended (0606/9709)</strong>, hingga <strong>OSN Matematika</strong>. Seluruh jawaban tersimpan otomatis.</p>
+
+        <div class="quiz-arena" data-quiz-group="bab2">
+          <div class="tier-tabs" role="tablist">
+            <button class="tier-tab active" type="button" data-tier="dasar" data-i18n="quiz.tier1"><span class="dot"></span>Dasar (6)</button>
+            <button class="tier-tab" type="button" data-tier="menengah" data-i18n="quiz.tier2"><span class="dot"></span>Cambridge Core (6)</button>
+            <button class="tier-tab" type="button" data-tier="mahir" data-i18n="quiz.tier3"><span class="dot"></span>Cambridge Extended (6)</button>
+            <button class="tier-tab" type="button" data-tier="osn" data-i18n="quiz.tier4"><span class="dot"></span>OSN Matematika (6)</button>
+          </div>
+
+          <!-- TIER 1: DASAR -->
+          <div class="tier-panel active" data-tier-panel="dasar">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-d1">
+              <div class="quiz-head"><span class="quiz-number">01</span><p class="quiz-question" data-i18n="q2.d1.q">Suku ke-$20$ dari barisan aritmetika $5, 9, 13, 17, \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$77$</button>
+                <button class="quiz-option" data-option="B">$81$</button>
+                <button class="quiz-option" data-option="C">$85$</button>
+                <button class="quiz-option" data-option="D">$80$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d1.fb"><strong class="fb-status"></strong>Dengan $a = 5$ dan $d = 4$, maka $u_{20} = 5 + (20 - 1)\cdot 4 = 5 + 76 = 81$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-d2">
+              <div class="quiz-head"><span class="quiz-number">02</span><p class="quiz-question" data-i18n="q2.d2.q">Jumlah $15$ suku pertama dari deret aritmetika $3 + 7 + 11 + \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$435$</button>
+                <button class="quiz-option" data-option="B">$450$</button>
+                <button class="quiz-option" data-option="C">$465$</button>
+                <button class="quiz-option" data-option="D">$495$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d2.fb"><strong class="fb-status"></strong>$S_{15} = \frac{15}{2}\bigl(2(3) + 14(4)\bigr) = \frac{15}{2}(62) = 15 \times 31 = 465$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b2-d3">
+              <div class="quiz-head"><span class="quiz-number">03</span><p class="quiz-question" data-i18n="q2.d3.q">Suku ke-$7$ dari barisan geometri $2, 6, 18, \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$486$</button>
+                <button class="quiz-option" data-option="B">$729$</button>
+                <button class="quiz-option" data-option="C">$972$</button>
+                <button class="quiz-option" data-option="D">$1.458$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d3.fb"><strong class="fb-status"></strong>Dengan $a = 2$ dan $r = 3$, maka $u_7 = 2 \cdot 3^{7-1} = 2 \cdot 729 = 1.458$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-d4">
+              <div class="quiz-head"><span class="quiz-number">04</span><p class="quiz-question" data-i18n="q2.d4.q">Jumlah $5$ suku pertama deret geometri $4 + 8 + 16 + \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$124$</button>
+                <button class="quiz-option" data-option="B">$128$</button>
+                <button class="quiz-option" data-option="C">$64$</button>
+                <button class="quiz-option" data-option="D">$252$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d4.fb"><strong class="fb-status"></strong>$S_5 = 4\cdot\frac{2^5 - 1}{2 - 1} = 4(31) = 124$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-d5">
+              <div class="quiz-head"><span class="quiz-number">05</span><p class="quiz-question" data-i18n="q2.d5.q">Jumlah tak hingga dari deret geometri konvergen $12 + 6 + 3 + \frac{3}{2} + \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$18$</button>
+                <button class="quiz-option" data-option="B">$24$</button>
+                <button class="quiz-option" data-option="C">$36$</button>
+                <button class="quiz-option" data-option="D">$22{,}5$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d5.fb"><strong class="fb-status"></strong>$a = 12$ dan $r = \frac{1}{2}$ ($|r| &lt; 1$), maka $S_\infty = \frac{12}{1 - 1/2} = 24$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-d6">
+              <div class="quiz-head"><span class="quiz-number">06</span><p class="quiz-question" data-i18n="q2.d6.q">Nilai dari $\displaystyle\sum_{k=1}^{5} (2k + 1)$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$25$</button>
+                <button class="quiz-option" data-option="B">$30$</button>
+                <button class="quiz-option" data-option="C">$35$</button>
+                <button class="quiz-option" data-option="D">$40$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.d6.fb"><strong class="fb-status"></strong>Jabarkan untuk $k = 1..5$: $3 + 5 + 7 + 9 + 11 = 35$.</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q2.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya!</div>
+          </div>
+
+          <!-- TIER 2: CAMBRIDGE CORE -->
+          <div class="tier-panel" data-tier-panel="menengah">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-m1">
+              <div class="quiz-head"><span class="quiz-number">07</span><p class="quiz-question" data-i18n="q2.m1.q">Suatu barisan aritmetika memiliki $u_4 = 17$ dan $u_{10} = 41$. Nilai suku pertama $a$ dan beda $d$ berturut-turut adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$a = 5,\; d = 4$</button>
+                <button class="quiz-option" data-option="B">$a = 4,\; d = 5$</button>
+                <button class="quiz-option" data-option="C">$a = 1,\; d = 4$</button>
+                <button class="quiz-option" data-option="D">$a = 5,\; d = 6$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m1.fb"><strong class="fb-status"></strong>$u_{10} - u_4 = 6d = 41 - 17 = 24 \implies d = 4$. Substitusi ke $a + 3(4) = 17 \implies a = 5$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b2-m2">
+              <div class="quiz-head"><span class="quiz-number">08</span><p class="quiz-question" data-i18n="q2.m2.q">Sebuah auditorium memiliki $12$ baris kursi: baris pertama berisi $20$ kursi, dan setiap baris di belakangnya bertambah $4$ kursi. Total seluruh kursi adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$440$</button>
+                <button class="quiz-option" data-option="B">$480$</button>
+                <button class="quiz-option" data-option="C">$528$</button>
+                <button class="quiz-option" data-option="D">$504$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m2.fb"><strong class="fb-status"></strong>$S_{12} = \frac{12}{2}\bigl(2(20) + 11(4)\bigr) = 6(40 + 44) = 6 \times 84 = 504$ kursi.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-m3">
+              <div class="quiz-head"><span class="quiz-number">09</span><p class="quiz-question" data-i18n="q2.m3.q">Suku ke-$2$ dan suku ke-$5$ barisan geometri berturut-turut adalah $6$ dan $48$. Suku ke-$8$ barisan itu adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$192$</button>
+                <button class="quiz-option" data-option="B">$384$</button>
+                <button class="quiz-option" data-option="C">$768$</button>
+                <button class="quiz-option" data-option="D">$256$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m3.fb"><strong class="fb-status"></strong>$r^3 = u_5 / u_2 = 48/6 = 8 \implies r = 2$, dan $u_8 = u_5 \cdot r^3 = 48 \times 8 = 384$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-m4">
+              <div class="quiz-head"><span class="quiz-number">10</span><p class="quiz-question" data-i18n="q2.m4.q">Bentuk pecahan eksak paling sederhana dari desimal berulang $0{,}\overline{36} = 0{,}363636\dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{9}{25}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{3}{8}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{4}{11}$</button>
+                <button class="quiz-option" data-option="D">$\dfrac{12}{33}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m4.fb"><strong class="fb-status"></strong>Tulis sebagai GP tak hingga: $a = 0{,}36$ dan $r = 0{,}01$, maka $S_\infty = \frac{36/100}{99/100} = \frac{36}{99} = \frac{4}{11}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-m5">
+              <div class="quiz-head"><span class="quiz-number">11</span><p class="quiz-question" data-i18n="q2.m5.q">Agar deret geometri $1 + (2x - 1) + (2x - 1)^2 + \dots$ konvergen, nilai $x$ harus memenuhi&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$-1 &lt; x &lt; 1$</button>
+                <button class="quiz-option" data-option="B">$0 &lt; x &lt; 1$</button>
+                <button class="quiz-option" data-option="C">$x &lt; 1$</button>
+                <button class="quiz-option" data-option="D">$0 \le x \le 1$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m5.fb"><strong class="fb-status"></strong>Syarat konvergensi $|r| &lt; 1 \iff -1 &lt; 2x - 1 &lt; 1 \iff 0 &lt; 2x &lt; 2 \iff 0 &lt; x &lt; 1$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b2-m6">
+              <div class="quiz-head"><span class="quiz-number">12</span><p class="quiz-question" data-i18n="q2.m6.q">Bola dijatuhkan dari ketinggian $10\text{ m}$ dan memantul $\dfrac{2}{3}$ dari tinggi sebelumnya. Panjang lintasan total bola sampai berhenti adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$30\text{ m}$</button>
+                <button class="quiz-option" data-option="B">$40\text{ m}$</button>
+                <button class="quiz-option" data-option="C">$60\text{ m}$</button>
+                <button class="quiz-option" data-option="D">$50\text{ m}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.m6.fb"><strong class="fb-status"></strong>$S_{\text{total}} = h_0 \cdot \frac{1 + r}{1 - r} = 10 \cdot \frac{5/3}{1/3} = 50\text{ m}$ ($30\text{ m}$ turun + $20\text{ m}$ naik).</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q2.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya!</div>
+          </div>
+
+          <!-- TIER 3: CAMBRIDGE EXTENDED (0606 / 9709) -->
+          <div class="tier-panel" data-tier-panel="mahir">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-h1">
+              <div class="quiz-head"><span class="quiz-number">13</span><p class="quiz-question" data-i18n="q2.h1.q">[Cambridge 9709] Jumlah $n$ suku pertama suatu deret adalah $S_n = 2n^2 + 5n$. Rumus suku ke-$n$ ($u_n$) adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$4n + 3$</button>
+                <button class="quiz-option" data-option="B">$4n + 5$</button>
+                <button class="quiz-option" data-option="C">$2n + 5$</button>
+                <button class="quiz-option" data-option="D">$4n + 1$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h1.fb"><strong class="fb-status"></strong>$u_n = S_n - S_{n-1} = (2n^2+5n) - [2(n-1)^2+5(n-1)] = (2n^2+5n)-(2n^2+n-3) = 4n+3$ (cek $n=1$: $7 = S_1$).</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-h2">
+              <div class="quiz-head"><span class="quiz-number">14</span><p class="quiz-question" data-i18n="q2.h2.q">[Cambridge 9709] Deret geometri bersuku positif memiliki $u_1 + u_2 = 12$ dan $S_\infty = 16$. Nilai rasio $r$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{1}{4}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{3}{4}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{1}{2}$</button>
+                <button class="quiz-option" data-option="D">$\dfrac{1}{3}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h2.fb"><strong class="fb-status"></strong>$a(1+r) = 12$ dan $a = 16(1-r) \implies 16(1-r^2) = 12 \implies 1 - r^2 = \frac{3}{4} \implies r^2 = \frac{1}{4}$. Karena semua suku positif, $r = \frac{1}{2}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-h3">
+              <div class="quiz-head"><span class="quiz-number">15</span><p class="quiz-question" data-i18n="q2.h3.q">[Cambridge 0606] Tiga suku berurutan barisan aritmetika adalah $k+1,\; 2k+1,\; 4k-2$. Nilai $k$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$2$</button>
+                <button class="quiz-option" data-option="B">$3$</button>
+                <button class="quiz-option" data-option="C">$4$</button>
+                <button class="quiz-option" data-option="D">$5$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h3.fb"><strong class="fb-status"></strong>Gunakan sifat AP $2u_2 = u_1 + u_3$: $2(2k+1) = (k+1) + (4k-2) \implies 4k+2 = 5k-1 \implies k = 3$ (suku: $4, 7, 10$).</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b2-h4">
+              <div class="quiz-head"><span class="quiz-number">16</span><p class="quiz-question" data-i18n="q2.h4.q">[Cambridge 9709] Nilai eksak dari $\displaystyle\sum_{k=1}^{10} (3k - 2) + \sum_{k=1}^{4} 2^k$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$155$</button>
+                <button class="quiz-option" data-option="B">$165$</button>
+                <button class="quiz-option" data-option="C">$170$</button>
+                <button class="quiz-option" data-option="D">$175$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h4.fb"><strong class="fb-status"></strong>Deret AP pertama: $\frac{10}{2}(1 + 28) = 145$. Deret GP kedua: $2 + 4 + 8 + 16 = 30$. Jumlahnya $145 + 30 = 175$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-h5">
+              <div class="quiz-head"><span class="quiz-number">17</span><p class="quiz-question" data-i18n="q2.h5.q">[Cambridge 9709] Barisan rekursif memenuhi $u_1 = 3$ dan $u_{n+1} = 2u_n - 1$. Nilai $u_5$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$17$</button>
+                <button class="quiz-option" data-option="B">$31$</button>
+                <button class="quiz-option" data-option="C">$33$</button>
+                <button class="quiz-option" data-option="D">$65$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h5.fb"><strong class="fb-status"></strong>Hitung bertahap: $u_1=3,\; u_2=5,\; u_3=9,\; u_4=17,\; u_5=2(17)-1=33$ (rumus tertutupnya $u_n = 2^n + 1$).</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-h6">
+              <div class="quiz-head"><span class="quiz-number">18</span><p class="quiz-question" data-i18n="q2.h6.q">[Cambridge 0606] Deret aritmetika memiliki $a = 50$ dan $d = -3$. Banyak suku $n$ yang membuat jumlah $S_n$ bernilai <strong>maksimum</strong> adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$n = 17$</button>
+                <button class="quiz-option" data-option="B">$n = 16$</button>
+                <button class="quiz-option" data-option="C">$n = 18$</button>
+                <button class="quiz-option" data-option="D">$n = 34$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.h6.fb"><strong class="fb-status"></strong>$S_n$ maksimum tepat pada suku positif terakhir: $u_n = 50 - 3(n-1) &gt; 0 \implies 53 &gt; 3n \implies n \le 17$ ($u_{17} = 2$, $u_{18} = -1$).</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q2.done"><strong>Tingkat ini selesai!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan ke tab tingkat berikutnya!</div>
+          </div>
+
+          <!-- TIER 4: OSN MATEMATIKA -->
+          <div class="tier-panel" data-tier-panel="osn">
+            <div class="tier-meta">
+              <span class="tier-score"><span data-i18n="quiz.score">Skor</span>: <b data-score-val>0 / 6</b></span>
+              <div class="tier-progress"><i data-prog-bar></i></div>
+              <button class="tier-reset" type="button" data-tier-reset data-i18n="quiz.reset">&#8635; Ulangi</button>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-o1">
+              <div class="quiz-head"><span class="quiz-number">19</span><p class="quiz-question" data-i18n="q2.o1.q">[OSN-K · Teleskopik] Nilai eksak dari $\dfrac{1}{1\cdot 2} + \dfrac{1}{2\cdot 3} + \dfrac{1}{3\cdot 4} + \dots + \dfrac{1}{99\cdot 100}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{98}{99}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{99}{100}$</button>
+                <button class="quiz-option" data-option="C">$\dfrac{100}{101}$</button>
+                <button class="quiz-option" data-option="D">$1$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o1.fb"><strong class="fb-status"></strong>Pecah $\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}$. Suku tengah saling mencoret, tersisa $1 - \frac{1}{100} = \frac{99}{100}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="C" data-qid="b2-o2">
+              <div class="quiz-head"><span class="quiz-number">20</span><p class="quiz-question" data-i18n="q2.o2.q">[OSN-K · Akar Teleskopik] Nilai dari $\dfrac{1}{\sqrt{1}+\sqrt{2}} + \dfrac{1}{\sqrt{2}+\sqrt{3}} + \dots + \dfrac{1}{\sqrt{99}+\sqrt{100}}$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$10$</button>
+                <button class="quiz-option" data-option="B">$11$</button>
+                <button class="quiz-option" data-option="C">$9$</button>
+                <button class="quiz-option" data-option="D">$99$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o2.fb"><strong class="fb-status"></strong>Rasionalkan tiap suku menjadi $\sqrt{k+1} - \sqrt{k}$: $(\sqrt{2}-1)+(\sqrt{3}-\sqrt{2})+\dots+(\sqrt{100}-\sqrt{99}) = 10 - 1 = 9$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-o3">
+              <div class="quiz-head"><span class="quiz-number">21</span><p class="quiz-question" data-i18n="q2.o3.q">[OSN-K · Bab 1 &harr; Bab 2] Jika $\log_2 a,\; \log_2 b,\; \log_2 c$ membentuk barisan aritmetika, maka $a, b, c$ pasti membentuk&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A" data-i18n="q2.o3.oA">Barisan geometri</button>
+                <button class="quiz-option" data-option="B" data-i18n="q2.o3.oB">Barisan aritmetika juga</button>
+                <button class="quiz-option" data-option="C" data-i18n="q2.o3.oC">Barisan harmonik</button>
+                <button class="quiz-option" data-option="D" data-i18n="q2.o3.oD">Barisan konstan saja</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o3.fb"><strong class="fb-status"></strong>Syarat AP: $2\log_2 b = \log_2 a + \log_2 c \implies \log_2(b^2) = \log_2(ac) \implies b^2 = ac$, yang merupakan definisi tepat barisan geometri!</div>
+            </div>
+
+            <div class="quiz-card" data-answer="D" data-qid="b2-o4">
+              <div class="quiz-head"><span class="quiz-number">22</span><p class="quiz-question" data-i18n="q2.o4.q">[OSN-K] Nilai dari deret bilangan ganjil $1 + 3 + 5 + \dots + 2025$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$1012^2$</button>
+                <button class="quiz-option" data-option="B">$2025^2$</button>
+                <button class="quiz-option" data-option="C">$1013 \times 1014$</button>
+                <button class="quiz-option" data-option="D">$1013^2$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o4.fb"><strong class="fb-status"></strong>Banyak suku $n$ memenuhi $2n - 1 = 2025 \implies n = 1013$. Jumlah $n$ bilangan ganjil pertama selalu sama dengan $n^2 = 1013^2$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="B" data-qid="b2-o5">
+              <div class="quiz-head"><span class="quiz-number">23</span><p class="quiz-question" data-i18n="q2.o5.q">[OSN-P · AGP] Nilai eksak deret tak hingga $\dfrac{1}{3} + \dfrac{2}{9} + \dfrac{3}{27} + \dfrac{4}{81} + \dots$ adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$\dfrac{1}{2}$</button>
+                <button class="quiz-option" data-option="B">$\dfrac{3}{4}$</button>
+                <button class="quiz-option" data-option="C">$1$</button>
+                <button class="quiz-option" data-option="D">$\dfrac{2}{3}$</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o5.fb"><strong class="fb-status"></strong>Hitung $S - \frac{1}{3}S = \frac{1}{3} + \frac{1}{9} + \frac{1}{27} + \dots = \frac{1/3}{2/3} = \frac{1}{2} \implies \frac{2}{3}S = \frac{1}{2} \implies S = \frac{3}{4}$.</div>
+            </div>
+
+            <div class="quiz-card" data-answer="A" data-qid="b2-o6">
+              <div class="quiz-head"><span class="quiz-number">24</span><p class="quiz-question" data-i18n="q2.o6.q">[OSN-K · Simetri AP] Jika jumlah $9$ suku pertama suatu barisan aritmetika adalah $108$, maka nilai suku ke-$5$ ($u_5$) adalah&hellip;</p></div>
+              <div class="quiz-options">
+                <button class="quiz-option" data-option="A">$12$</button>
+                <button class="quiz-option" data-option="B">$18$</button>
+                <button class="quiz-option" data-option="C">$9$</button>
+                <button class="quiz-option" data-option="D" data-i18n="q2.o6.oD">Tidak dapat ditentukan</button>
+              </div>
+              <div class="quiz-feedback" hidden data-i18n="q2.o6.fb"><strong class="fb-status"></strong>Karena $u_5$ tepat di tengah $u_1 \dots u_9$, pasangan simetris memberi $S_9 = 9 \cdot u_5 = 108 \implies u_5 = 12$!</div>
+            </div>
+
+            <div class="tier-complete" hidden data-i18n="q2.doneOsn"><strong>Brilian! Seluruh soal Olimpiade Bab 2 tuntas!</strong> Skor akhirmu <span data-final>0 / 6</span>. Lanjutkan tantangan ke <a href="osn.html#arena-osn" style="color:var(--signal);font-weight:700;text-decoration:underline;">Arena Bukti OSN Matematika &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 9. PARADOKS & FALASI TAK HINGGA ==================== -->
+      <div class="lesson-section" id="paradoks">
+        <h2 data-i18n="b2.s9.h">9. Paradoks &amp; Falasi Tak Hingga (<em>Watch the Convergence!</em>)</h2>
+        <p data-i18n="b2.s9.p">Ketakhinggaan bisa menjebak siapa saja yang lupa memeriksa syarat $|r| &lt; 1$. Coba bongkar tiga misteri klasik berikut:</p>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b2.p1.b">Falasi 01 &middot; &ldquo;Bukti&rdquo; bahwa $1 + 2 + 4 + 8 + \dots = -1$</span></div>
+          <p class="wt-problem" data-i18n="b2.p1.q">Misalkan $S = 1 + 2 + 4 + 8 + \dots$. Maka $2S = 2 + 4 + 8 + \dots = S - 1$, sehingga $S = -1$! Padahal kita menjumlahkan bilangan positif semua. Di mana kesalahannya?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.p.btn">Bongkar Kesalahan &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.p1.ans">
+            <strong>Manipulasi $2S = S - 1$ mengasumsikan $S$ adalah bilangan real berhingga!</strong> Karena $r = 2$ melanggar syarat konvergensi $|r| &lt; 1$, deret ini <em>divergen</em> menuju $+\infty$ &mdash; dan operasi $\infty - \infty$ tidak terdefinisi.
+          </div>
+        </div>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge claret" data-i18n="b2.p2.b">Falasi 02 &middot; Deret Grandi: $1 - 1 + 1 - 1 + \dots = 0$, $1$, atau $\frac{1}{2}$?</span></div>
+          <p class="wt-problem" data-i18n="b2.p2.q">Dengan kurung $(1-1)+(1-1)+\dots = 0$. Dengan kurung $1+(-1+1)+(-1+1)+\dots = 1$. Pakai rumus $S_\infty = \frac{1}{1-(-1)} = \frac{1}{2}$! Mana yang benar?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.p.btn">Bongkar Kesalahan &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.p2.ans">
+            <strong>Tidak satu pun dalam penjumlahan klasik!</strong> Di sini $r = -1$, sehingga $|r| = 1$ (tepat di batas luar $|r| &lt; 1$). Jumlah parsialnya berosilasi $1, 0, 1, 0, \dots$ tanpa pernah mendekati satu nilai tetap, sehingga deret ini <strong>divergen</strong> dan tidak boleh dikelompokkan sembarangan.
+          </div>
+        </div>
+
+        <div class="walkthrough-card">
+          <div class="wt-head"><span class="wt-badge gold" data-i18n="b2.p3.b">Paradoks 03 &middot; Zeno: Mungkinkah Menempuh Jarak $1\text{ m}$ Lewat Tak Hingga Langkah?</span></div>
+          <p class="wt-problem" data-i18n="b2.p3.q">Untuk berjalan $1\text{ m}$, kamu harus menempuh $\frac{1}{2}\text{ m}$, lalu $\frac{1}{4}\text{ m}$, lalu $\frac{1}{8}\text{ m}$, dan seterusnya tanpa habis. Zeno menyimpulkan gerak itu mustahil. Bagaimana deret geometri menjawab Zeno?</p>
+          <button type="button" class="btn btn-outline btn-sm reveal-toggle-btn" data-i18n="b2.p3.btn">Ungkap Jawaban Matematis &rarr;</button>
+          <div class="wt-solution" hidden data-i18n="b2.p3.ans">
+            <strong>Banyak langkah yang tak hingga tidak berarti total waktunya tak hingga!</strong> Jika kelajuanmu konstan $1\text{ m/s}$, waktu tiap potong juga mengecil dengan rasio $r = \frac{1}{2}$: $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \dots = \dfrac{1/2}{1 - 1/2} = \mathbf{1\text{ detik}}$ pas!
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGER -->
+      <nav class="lesson-pager" aria-label="Navigasi antar bab">
+        <a class="pager-card" href="bab1-eksponen-logaritma.html">
+          <span data-i18n="b2.pg1s">&larr; Bab Sebelumnya</span>
+          <strong data-i18n="b2.pg1b">Bab 01 &middot; Eksponen &amp; Logaritma</strong>
+        </a>
+        <a class="pager-card next" href="osn.html">
+          <span data-i18n="b2.pg2s">Jalur Prestasi &rarr;</span>
+          <strong data-i18n="b2.pg2b">&#9733; Pusat Fokus OSN Matematika</strong>
+        </a>
+      </nav>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">K</span>Khusni Academy<span class="brand-sub" data-i18n="brand.sub">Matematika</span></a>
+        <p data-i18n="foot.desc">Ruang belajar Matematika SMA bilingual (Kurikulum Nasional &middot; Pendekatan Cambridge) dan persiapan OSN Matematika &mdash; dirancang dengan ketelitian pembuktian, sejarah gagasan, dan laboratorium visual.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4 data-i18n="foot.col1">Kurikulum SMA</h4>
+          <a href="bab1-eksponen-logaritma.html" data-i18n="foot.ch01">Bab 01 (X) &middot; Eksponen &amp; Logaritma</a>
+          <a href="bab2-barisan-deret.html" data-i18n="foot.ch02">Bab 02 (X) &middot; Barisan &amp; Deret</a>
+          <span data-i18n="foot.ch03Soon">Bab 03 (X) &middot; Vektor &amp; Trigonometri (Segera)</span>
+          <span data-i18n="foot.xiSoon">Kelas XI &amp; XII &middot; Tahap Berikutnya</span>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col2">Olimpiade &amp; Pengayaan</h4>
+          <a href="osn.html" data-i18n="foot.osn">Pusat OSN Matematika (OSN&ndash;IMO)</a>
+          <a href="osn.html#osn-planner" data-i18n="foot.planner">Perencana Jadwal OSN</a>
+          <a href="osn.html#arena-osn" data-i18n="foot.arena">Arena Soal Pembuktian OSN</a>
+          <a href="tokoh.html" data-i18n="foot.tokoh">Kisah &amp; Sejarah Matematika</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="foot.col3">Tentang</h4>
+          <span>Khusni Academy &middot; Matematika</span>
+          <span data-i18n="foot.free">Gratis &amp; Bilingual (ID &amp; EN)</span>
+          <a href="https://khusniacademy.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="foot.phys">Portal Fisika SMA &rarr;</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Khusni Academy.</span>
+      <span data-i18n="foot.tagline">Menalar dengan jernih, membuktikan dengan elegan.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" aria-label="Kembali ke atas" data-i18n-aria="ui.backTop">&uarr;</button>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script src="i18n/common.js?v=20261207d"></script>
+<script src="i18n/bab2.js?v=20261207d"></script>
+<script src="script.js?v=20261207d"></script>
+</body>
+</html>
